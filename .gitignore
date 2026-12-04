@@ -1,0 +1,51 @@
+# ---- Full texts (copyright) and coding aids built from them; the corpus, screening, and audit records are published
+papers/pdf/
+papers/fetch_*
+papers/*.log
+papers/MANUAL_DOWNLOAD.md
+papers/corpus.csv
+papers/screen/excerpts_*.md
+papers/audit/audit_excerpts*.md
+papers/audit/MISSING_FULLTEXT.md
+papers/audit/CODING_TODO.md
+papers/audit/audit_sheet.csv
+papers/audit/audit_sheet_coder1_*.csv
+papers/audit/audit_sheet_pre_replacement2.csv
+txt/
+
+# ---- Processed 1-minute traces (330 MB): rebuilt with src/data/fetch_*.py and checked against data/CHECKSUMS.sha256;
+#      the 30-minute slot traces in data/slots/ are published
+data/midc/
+data/indoor/
+data/thermal/
+data/raw*/
+data/*.log
+
+# ---- Internal notes, status logs, and scoping; the protocol with its dated amendments and the adjudication records are published
+PAPER6_SCOPING.md
+docs/*
+!docs/PART1_PROTOCOL.md
+!docs/ADJUDICATION_SCREENING.md
+!docs/ADJUDICATION_AUDIT.md
+!docs/ADJUDICATION_STREAM3.md
+
+# ---- Caches and run logs
+results/sens/cache/
+results/sens/run.log
+results/*.log
+papers/recall/known_items.json
+
+# ---- Manuscript sources and builds (not public before publication); the figures in draft/figs/ are published
+draft/*
+!draft/figs/
+draft/figs/*.tex
+draft/figs/*.png
+paper_tools/
+
+# ---- Python and editor clutter
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

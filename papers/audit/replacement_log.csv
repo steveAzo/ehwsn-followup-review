@@ -1,0 +1,12 @@
+date,n,action,stratum,reason
+2026-11-23,55,removed,S5.3 | 2018-2020,excluded at adjudication (protocol change 3)
+2026-11-23,307,added,S5.3 | 2018-2020,replaces n 55 (seeded rank 16)
+2026-11-24,3,removed,S5.2 | 2018-2020,Springer book chapter; not available to the first author's institution and no open copy
+2026-11-24,183,skipped,S5.2 | 2018-2020,"next in seeded order; Springer LNCS chapter, same access barrier as n 3"
+2026-11-24,386,removed,S4.3 | 2021-2023,Springer book chapter; not available to the first author's institution and no open copy
+2026-11-24,114,added,S5.2 | 2018-2020,"replaces n 3 (seeded rank 7); journal paper, full text requested from the first author"
+2026-11-24,531,added,S4.3 | 2021-2023,"replaces n 386 (seeded rank 6); IEEE conference paper, full text requested from the first author"
+2026-12-04,114,removed,S5.2 | 2018-2020,full text not available to the first author's institution (Springer journal) and no open copy
+2026-12-04,4,added,S5.2 | 2018-2020,replaces n 114 (seeded rank 8)
+2026-12-04,726,removed,S5.3 | 2024-2026,the only full text obtained is a different document; the correct full text is not available
+2026-12-04,919,added,S5.3 | 2024-2026,replaces n 726 (seeded rank 10)

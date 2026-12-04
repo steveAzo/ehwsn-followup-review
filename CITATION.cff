@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, data, or these results, please cite the archive (and the paper, once published)."
+title: "ehwsn-followup-review: code, data, and results for 'Energy-Harvesting Wireless Sensor Networks since 2018: A Systematic Follow-up Review, Evidence Audit, and Independent Re-evaluation'"
+version: v1.0.0
+date-released: 2026-12-04
+license: MIT
+repository-code: "https://github.com/steveAzo/ehwsn-followup-review"
+authors:
+  - family-names: Azongo
+    given-names: Stephen Kwaku
+    affiliation: "Department of Computer Science, University of Ghana"
+  - family-names: Adu-Manu
+    given-names: Kofi Sarpong
+    affiliation: "Department of Computer Science, University of Ghana"
+keywords:
+  - energy harvesting
+  - wireless sensor networks
+  - systematic review
+  - reproducibility
+  - power management
+  - energy prediction

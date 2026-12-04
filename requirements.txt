@@ -1,0 +1,10 @@
+# Python 3.13.5. Versions used for every result.
+numpy==2.3.3
+pandas==2.3.3
+scipy==1.17.1
+scikit-learn==1.8.0
+lightgbm==4.6.0
+pyarrow==26.0.0
+matplotlib==3.10.8
+pymupdf==1.28.2
+tabulate==0.10.0

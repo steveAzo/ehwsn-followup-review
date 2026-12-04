@@ -1,0 +1,239 @@
+n,id,year,F1 section,stratum,rank,sampled,full_text,title
+302,W3120333128,2020,N-learning,N-learning | 2018-2020,1,True,no,Reinforcement Learning for Power Management of Batteryless Sensing Systems
+301,W3111854426,2020,N-learning,N-learning | 2018-2020,2,True,no,Reinforcement Learning Framework for Delay Sensitive Energy Harvesting Wireless Sensor Networks
+123,W2965337314,2019,N-learning,N-learning | 2018-2020,3,True,yes,Autonomous Management of Energy-Harvesting IoT Nodes Using Deep Reinforcement Learning
+191,W2917892872,2019,N-learning,N-learning | 2018-2020,4,True,yes,Reinforcement Learning to Minimize Age of Information with an Energy Harvesting Sensor with HARQ and Sensing Cost
+227,W2971847049,2020,N-learning,N-learning | 2018-2020,5,True,yes,ACES: Automatic Configuration of Energy Harvesting Sensors with Reinforcement Learning
+82,W2888584885,2018,N-learning,N-learning | 2018-2020,6,True,yes,Reinforcement Learning Approach for RF-Powered Cognitive Radio Network with Ambient Backscatter
+118,W2980459100,2019,N-learning,N-learning | 2018-2020,7,False,yes,Ambient Backscatter: A Novel Method to Defend Jamming Attacks for Wireless Networks
+160,W2964098968,2019,N-learning,N-learning | 2018-2020,8,False,yes,Learning-Based Computation Offloading for IoT Devices With Energy Harvesting
+79,W2786137637,2018,N-learning,N-learning | 2018-2020,9,False,yes,RLMan: An Energy Manager Based on Reinforcement Learning for Energy Harvesting Wireless Sensor Networks
+190,W2996343649,2019,N-learning,N-learning | 2018-2020,10,False,yes,Reinforcement Learning (RL)-Based Energy Efficient Resource Allocation for Energy Harvesting-Powered Wireless Body Area Network
+228,W2883087722,2020,N-learning,N-learning | 2018-2020,11,False,yes,Accelerated Structure-Aware Reinforcement Learning for Delay-Sensitive Energy Harvesting Wireless Sensors
+182,W3006238732,2019,N-learning,N-learning | 2018-2020,12,False,no,Power Management of Wireless Sensor Nodes with Coordinated Distributed Reinforcement Learning
+83,W2963083073,2018,N-learning,N-learning | 2018-2020,13,False,yes,Reinforcement Learning-Based Multiaccess Control and Battery Prediction With Energy Harvesting in IoT Systems
+85,W2902867577,2018,N-learning,N-learning | 2018-2020,14,False,yes,Scaling configuration of energy harvesting sensors with reinforcement learning
+129,W2995203797,2019,N-learning,N-learning | 2018-2020,15,False,no,Collaborative duty cycling strategies in energy harvesting sensor networks
+559,W4221165734,2022,N-learning,N-learning | 2021-2023,1,True,yes,tinyMAN: Lightweight Energy Manager using Reinforcement Learning for Energy Harvesting Wearable IoT Devices
+496,W4224314376,2022,N-learning,N-learning | 2021-2023,2,True,no,Dynamic Energy Management for Perpetual Operation of Energy Harvesting Wireless Sensor Node Using Fuzzy Q-Learning
+493,W4312581534,2022,N-learning,N-learning | 2021-2023,3,True,no,Cooperative Reinforcement Learning Mechanism in Clustered Energy Harvesting Wireless Sensor Networks
+535,W4211067547,2022,N-learning,N-learning | 2021-2023,4,True,yes,Reinforcement-Learning-Based Resource Allocation for Energy-Harvesting-Aided D2D Communications in IoT Networks
+547,W4293771025,2022,N-learning,N-learning | 2021-2023,5,True,yes,Status update control based on reinforcement learning in energy harvesting sensor networks
+575,W4390098488,2023,N-learning,N-learning | 2021-2023,6,False,no,Age-of-Information Minimization for Energy Harvesting Sensor in Non-Stationary Environment
+407,W3149137603,2021,N-learning,N-learning | 2021-2023,7,False,no,Maximizing network throughput by cooperative reinforcement learning in clustered solar-powered wireless sensor networks
+404,W7150951633,2021,N-learning,N-learning | 2021-2023,8,False,yes,Lightweight Highly-Adaptive Reinforcement Learning Method for Energy-Harvesting IoT Applications
+355,W3083841247,2021,N-learning,N-learning | 2021-2023,9,False,yes,AoI Minimization in Status Update Control With Energy Harvesting Sensors
+509,W4293731088,2022,N-learning,N-learning | 2021-2023,10,False,no,Intelligent Trajectory Design for Mobile Energy Harvesting and Data Transmission
+604,W4388838065,2023,N-learning,N-learning | 2021-2023,11,False,yes,Energy Management in a Cooperative Energy Harvesting Wireless Sensor Network
+420,W4210642890,2021,N-learning,N-learning | 2021-2023,12,False,no,Power Usage of Energy Harvesting Sensors with a Drone Sink: A Reinforcement Learning Based Approach
+366,W3170489175,2021,N-learning,N-learning | 2021-2023,13,False,yes,Design and Comparison of Reward Functions in Reinforcement Learning for Energy Management of Sensor Nodes
+785,W4417128936,2025,N-learning,N-learning | 2024-2026,1,True,no,DRL-Driven Workload Offloading for Energy-Efficient Solar-Powered Wireless Sensor Networks
+883,W7155489152,2026,N-learning,N-learning | 2024-2026,2,True,no,DEEP REINFORCEMENT LEARNING FRAMEWORK FOR SUSTAINABLE ENERGY OPTIMIZATION IN WIRELESS SENSOR NETWORKS
+931,W7214701881,2026,N-learning,N-learning | 2024-2026,3,True,no,TINYRLAM: A Resource-Efficient Reinforcement Learning Agent for Adaptive Energy Management in Energy-Harvesting Wireless Sensor Networks
+791,W4414651078,2025,N-learning,N-learning | 2024-2026,4,True,no,EcoWild: Reinforcement Learning for Energy-Aware Wildfire Detection in Remote Environments
+786,W7125590110,2025,N-learning,N-learning | 2024-2026,5,True,no,Deep Reinforcement Learning for Optimized Energy Harvesting in Wireless Sensor Networks
+884,W7203539725,2026,N-learning,N-learning | 2024-2026,6,False,no,DRL-EH-WuRMesh: Deep Reinforcement Learning-Driven Energy Harvesting for Adaptive QoS-Aware IEEE 802.11ba Wake-Up Radio Mesh Networks
+917,W7135391233,2026,N-learning,N-learning | 2024-2026,7,False,no,Perpetual edge intelligence: adaptive hybrid energy harvesting and reinforcement-learning-based TinyML for autonomous IoT sensors
+824,W7117370839,2025,N-learning,N-learning | 2024-2026,8,False,yes,Pareto Set Learning for Multi-Objective Reinforcement Learning Applied to Autoadaptive Duty Cycle in Medical Wearable Technology
+743,W4405961304,2024,N-learning,N-learning | 2024-2026,9,False,yes,Reinforcement learning for energy optimization in IoT based landslide early warning systems
+922,W7152601799,2026,N-learning,N-learning | 2024-2026,10,False,no,Reinforcement Learning Based Energy Harvesting and Data Aggregation in Wireless Sensor Networks
+691,W4402824316,2024,N-learning,N-learning | 2024-2026,11,False,yes,Deep Reinforcement Learning for Energy-efficient Selection of Embedded Services at the Edge
+926,W7163358982,2026,N-learning,N-learning | 2024-2026,12,False,no,Safety-Constrained Reinforcement Learning for Energy-Aware Transmission Scheduling in Seismic Wireless Sensor Networks
+89,W2897716887,2018,S4.2,S4.2 | 2018-2020,1,True,yes,Solar energy prediction and task scheduling for wireless sensor nodes based on long short term memory
+113,W3017459695,2019,S4.2,S4.2 | 2018-2020,2,True,yes,Accuracy Improvement of Predictive Neural Networks for Managing Energy in Solar Powered Wireless Sensor Nodes
+148,W2914440135,2019,S4.2,S4.2 | 2018-2020,3,True,yes,Energy management in harvesting enabled sensing nodes: Prediction and control
+220,W3010301623,2020,S4.2,S4.2 | 2018-2020,4,False,yes,A Solar Altitude Angle Model for Efficient Solar Energy Predictions
+16,W2796164071,2018,S4.2,S4.2 | 2018-2020,5,False,yes,Adaptive LINE-P: An Adaptive Linear Energy Prediction Model for Wireless Sensor Network Nodes
+296,W3008599514,2020,S4.2,S4.2 | 2018-2020,6,False,yes,Prediction of Harvested Energy for Wireless Sensor Node
+99,W2996255444,2019,S4.2,S4.2 | 2018-2020,7,False,no,"A Hybrid Prediction Model for Solar Radiation Based on Long Short-Term Memory, Empirical Mode Decomposition, and Solar Profiles for Energy Harvesting Wireless Sensor Networks"
+640,W4388492870,2023,S4.2,S4.2 | 2021-2023,1,True,no,Plus-profile energy harvested prediction and adaptive energy management for solar-powered wireless sensor networks
+632,W4366200495,2023,S4.2,S4.2 | 2021-2023,2,True,no,Online Machine Learning for 1-Day-Ahead Prediction of Indoor Photovoltaic Energy
+501,W4286209077,2022,S4.2,S4.2 | 2021-2023,3,True,no,Energy Prediction and Energy Management in Kinetic Energy-Harvesting Wireless Sensors Network for Industry 4.0
+537,W4280566532,2022,S4.2,S4.2 | 2021-2023,4,True,yes,Robustness of predictive energy harvesting systems: Analysis and adaptive prediction scaling
+470,W4296252587,2022,S4.2,S4.2 | 2021-2023,5,False,yes,ASARIMA: An Adaptive Harvested Power Prediction Model for Solar Energy Harvesting Sensor Networks
+476,W4285029839,2022,S4.2,S4.2 | 2021-2023,6,False,yes,Ambient Source and Energy Prediction for Energy-Aware Task Scheduling in IoT
+661,W4382540921,2023,S4.2,S4.2 | 2021-2023,7,False,no,Uncertainty-aware Energy Harvest Prediction and Management for IoT Devices
+329,W3165017588,2021,S4.2,S4.2 | 2021-2023,8,False,no,A Composite Moving Average Algorithm for Predicting Energy in Solar Powered Wireless Sensor Nodes
+471,W4283209013,2022,S4.2,S4.2 | 2021-2023,9,False,no,Accurate Onboard Predictions for Indoor Energy Harvesting using Random Forests
+529,W4311218044,2022,S4.2,S4.2 | 2021-2023,10,False,no,Predicting Renewable Energy Resources using Machine Learning for Wireless Sensor Networks
+690,W4390494342,2024,S4.2,S4.2 | 2024-2026,1,True,no,Deep Learning-Assisted Energy Prediction Modeling for Energy Harvesting in Wireless Cognitive Radio Devices
+804,W7125528817,2025,S4.2,S4.2 | 2024-2026,2,True,no,Enhancing the Performance of Energy-Harvesting Wireless Sensor Networks through Machine Learning-based Energy Prediction
+877,W7212305500,2026,S4.2,S4.2 | 2024-2026,3,False,no,Application of Machine Learning Methods for Energy Harvesting Forecasting by Biomechanical Sensor Networks in Smart Clothing Concept
+858,W7164859856,2026,S4.2,S4.2 | 2024-2026,4,False,no,A Bilevel Deep Learning Optimization Framework for Joint Energy Harvesting Prediction and Energy-Aware Scheduling in IoT-Based Wireless Sensor Networks
+18,W2917380713,2018,S4.3,S4.3 | 2018-2020,1,True,yes,Adaptive energy management for solar energy harvesting wireless sensor nodes
+137,W2998289720,2019,S4.3,S4.3 | 2018-2020,2,True,no,Development of an Event-Priority-Driven Dissemination (EPDD) Management Algorithm for Self-powered Sensor Node
+96,W2791885538,2018,S4.3,S4.3 | 2018-2020,3,True,yes,Transmission scheduling for remote state estimation and control with an energy harvesting sensor
+173,W3169264526,2019,S4.3,S4.3 | 2018-2020,4,True,yes,Novel Design of Energy Control Algorithm used in Solar Powered Batteryless Energy Harvesting System to power Wireless Sensor Node
+262,W3003555761,2020,S4.3,S4.3 | 2018-2020,5,True,yes,Energy per Operation Optimization for Energy-Harvesting Wearable IoT Devices
+313,W4316014411,2020,S4.3,S4.3 | 2018-2020,6,True,no,Solving Complex Data-Streaming Problems by Applying Economic-Based Principles to Mobile and Wireless Resource Constraint Networks
+149,W2914008618,2019,S4.3,S4.3 | 2018-2020,7,True,no,Energy- and Mobility-Aware Scheduling for Perpetual Trajectory Tracking
+122,W2954806527,2019,S4.3,S4.3 | 2018-2020,8,False,yes,Autonomous Energy Management System Achieving Piezoelectric Energy Harvesting in Wireless Sensors
+184,W2964207323,2019,S4.3,S4.3 | 2018-2020,9,False,yes,REAP: Runtime Energy-Accuracy Optimization for Energy Harvesting IoT Devices
+276,W3032708903,2020,S4.3,S4.3 | 2018-2020,10,False,no,Leontief-Based Data Cleaning Workload Distribution Strategy for EH-MWSN
+2,W2901518517,2018,S4.3,S4.3 | 2018-2020,11,False,no,A Joint Transmission Power Control and Duty-Cycle Approach for Smart Healthcare System
+65,W2909920339,2018,S4.3,S4.3 | 2018-2020,12,False,no,Momentum: Power-neutral Performance Scaling with Intrinsic MPPT for Energy Harvesting Computing Systems
+211,W2945039717,2019,S4.3,S4.3 | 2018-2020,13,False,no,Tumbler: Energy Efficient Task Scheduling for Dual-Channel Solar-Powered Sensor Nodes
+258,W3006364168,2020,S4.3,S4.3 | 2018-2020,14,False,no,Energy Management in a Multi-Source Energy Harvesting IoT System
+62,W2884568488,2018,S4.3,S4.3 | 2018-2020,15,False,no,MPC for Online Power Control in Energy Harvesting Sensor Networks
+320,W3104087926,2020,S4.3,S4.3 | 2018-2020,16,False,no,Uniform thresholding based transmission policy for energy harvesting wireless sensor nodes in fading channel
+410,W3138242729,2021,S4.3,S4.3 | 2021-2023,1,True,yes,Most Efficient Sensor Network Protocol for a Permanent Natural Disaster Monitoring System
+345,W3176623229,2021,S4.3,S4.3 | 2021-2023,2,True,no,Adaptive power management of energy autonomous structural health monitoring systems for wind turbines
+649,W4376877336,2023,S4.3,S4.3 | 2021-2023,3,True,no,Self-triggered Control with Energy Harvesting Sensor Nodes
+371,W3135207254,2021,S4.3,S4.3 | 2021-2023,4,True,yes,ECO: Enabling Energy-Neutral IoT Devices Through Runtime Allocation of Harvested Energy
+386,W3133878177,2021,S4.3,S4.3 | 2021-2023,5,replaced,no,Enhancing the Performance of an Energy Harvesting Wireless Sensor Node Using Markov Decision Process
+531,W4313122879,2022,S4.3,S4.3 | 2021-2023,6,True,no,Ranking of Sensor Nodes by Optimizing Sensor Data in Energy Harvesting Wireless Sensor Network
+524,W4313133204,2022,S4.3,S4.3 | 2021-2023,7,False,no,PPAASS: Practical Power-Aware Duty Cycle Algorithm for Solar Energy Harvesting Sensors
+599,W4388498011,2023,S4.3,S4.3 | 2021-2023,8,False,no,EN‐DADA: Node task assignment algorithm for energy harvesting wireless multimedia sensor networks
+381,W3162395908,2021,S4.3,S4.3 | 2021-2023,9,False,yes,Energy management for age of information control in solar-powered IoT end devices
+533,W4310520224,2022,S4.3,S4.3 | 2021-2023,10,False,no,Real-Time Scheduling of DAG Tasks in Self-Powered Sensors with Scavenged Energy
+659,W4391742181,2023,S4.3,S4.3 | 2021-2023,11,False,no,Transmission Scheduling for Multi-Subsystem WNCS with Energy Harvesting Based on LQ Cost
+415,W3182486628,2021,S4.3,S4.3 | 2021-2023,12,False,no,Optimal Power Management for Energy Harvesting Systems with A Backup Power Source
+713,W7220623615,2024,S4.3,S4.3 | 2024-2026,1,True,yes,Enhancing Reliability and Sustainability of Green Communication in Next-Generation Wireless Systems through Energy Harvesting
+759,W4405149119,2024,S4.3,S4.3 | 2024-2026,2,True,yes,Wake-Up Radios Quality of Service Adjustment by Leveraging RF Energy Harvesting
+895,W7132850640,2026,S4.3,S4.3 | 2024-2026,3,True,no,Energy-aware dynamic programming scheduler for TinyML workloads on energy-harvesting CubeSat-IoT platforms: a comprehensive system modelling and performance analysis
+741,W4394577734,2024,S4.3,S4.3 | 2024-2026,4,True,yes,Recognition of Energy Harvesting Techniques for Enhanced Operation in WSN Using IoT with Deep Learning
+927,W7204083671,2026,S4.3,S4.3 | 2024-2026,5,True,no,Signal‐Aware Energy Harvesting and Scheduling Framework for Rechargeable Industrial Wireless Sensor Networks
+890,W7128694374,2026,S4.3,S4.3 | 2024-2026,6,True,yes,Energy Management and Wakeup for IoT Networks Powered by Energy Harvesting
+920,W7165481216,2026,S4.3,S4.3 | 2024-2026,7,True,yes,Predictive power management for intermittent IoT devices using lightweight machine learning under uncertain energy harvest
+835,W4415969782,2025,S4.3,S4.3 | 2024-2026,8,True,no,Revisiting a Classical Real-Time Scheduler for Energy Harvesting Computing Devices
+800,W4412513823,2025,S4.3,S4.3 | 2024-2026,9,False,no,Energy-Aware Duty Cycle Management for Solar-Powered IoT Devices
+782,W4416236005,2025,S4.3,S4.3 | 2024-2026,10,False,yes,Context-Aware Management of IoT Nodes: Balancing Informational Value with Energy Usage
+718,W4400485144,2024,S4.3,S4.3 | 2024-2026,11,False,no,Handling Power Depletion in Energy Harvesting IoT Devices
+811,W4410203877,2025,S4.3,S4.3 | 2024-2026,12,False,no,GSAgri: Green and Secure Agriculture through efficient task offloading and scheduling under IoT-enabled energy-harvesting multi-access edge computing framework
+810,W4406501748,2025,S4.3,S4.3 | 2024-2026,13,False,no,Fuzzy energy management strategies for energy harvesting IoT nodes based on a digital twin concept
+807,W7208679881,2025,S4.3,S4.3 | 2024-2026,14,False,yes,Evoluční fuzzy pravidla pro adaptivní řízení spotřeby energie v IoT senzorech
+674,W4390542648,2024,S4.3,S4.3 | 2024-2026,15,False,no,A novel energy optimization framework to enhance the performance of sensor nodes in Industry 4.0
+915,W7204772139,2026,S4.3,S4.3 | 2024-2026,16,False,no,Optimal processor management for priority-driven schedulers with energy harvesting
+682,W4403601543,2024,S4.3,S4.3 | 2024-2026,17,False,no,An efficient dynamic sampling method for energy harvesting body sensor node
+907,W7123341109,2026,S4.3,S4.3 | 2024-2026,18,False,no,Lifelong Federated Learning with Dynamic Regularization for Concept Drift Resilience in Energy-Harvesting WSNs
+53,W2907049466,2018,S5.2,S5.2 | 2018-2020,1,True,no,Joint Power-Rate-Slot Resource Allocation in Energy Harvesting-Powered Wireless Body Area Networks
+3,W2885477421,2018,S5.2,S5.2 | 2018-2020,2,replaced,no,A Preamble Sampling Scheme Based MAC Protocol for Energy Harvesting Wireless Sensor Networks
+11,W2902366138,2018,S5.2,S5.2 | 2018-2020,3,True,no,A Wake-Up Radio-Based MAC Protocol for Autonomous Wireless Sensor Networks
+200,W2982232230,2019,S5.2,S5.2 | 2018-2020,4,True,yes,Slot Self-Allocation Based MAC Protocol for Energy Harvesting Nano-Networks
+101,W2944605805,2019,S5.2,S5.2 | 2018-2020,5,True,no,A Power-based Pipelined-forwarding MAC Protocol for Energy Harvesting Wireless Sensor Networks
+183,W2958777543,2019,S5.2,S5.2 | 2018-2020,6,skipped,no,Probe-Polling: A Polling Based MAC Protocol for Energy Harvesting Wireless Sensor Networks
+114,W2989996871,2019,S5.2,S5.2 | 2018-2020,7,replaced,no,Adaptive MAC Protocol for Solar Energy Harvesting Based Wireless Sensor Networks in Agriculture
+4,W2884415156,2018,S5.2,S5.2 | 2018-2020,8,True,no,A QoS MAC protocol for prioritized data in energy harvesting wireless sensor networks
+155,W2298737782,2019,S5.2,S5.2 | 2018-2020,9,False,yes,Fair Scheduling for Data Collection in Mobile Sensor Networks with Energy Harvesting
+74,W2892276220,2018,S5.2,S5.2 | 2018-2020,10,False,yes,RE-HARP: RF Energy Harvesting MAC Protocol to Prolong Life Time of CRSNs
+164,W2973753830,2019,S5.2,S5.2 | 2018-2020,11,False,no,MLMAC-HEAP: A Multi-Layer MAC Protocol for Wireless Sensor Networks Powered by Ambient Energy Harvesting
+283,W3102739863,2020,S5.2,S5.2 | 2018-2020,12,False,no,Minimizing Age of Information in Energy Harvesting Wireless Sensor Networks
+616,W4388427881,2023,S5.2,S5.2 | 2021-2023,1,True,no,Intelligent Clustering for Energy Harvesting Cognitive Wireless Sensor Networks
+342,W3169910287,2021,S5.2,S5.2 | 2021-2023,2,True,yes,A mobility‐aware cluster‐based MAC protocol for radio‐ frequency energy harvesting cognitive wireless sensor networks
+548,W4284883760,2022,S5.2,S5.2 | 2021-2023,3,True,no,The PSL MAC Protocol for Accumulated Data Processing in the Energy‐Harvesting Wireless Sensor Network
+451,W3135672116,2021,S5.2,S5.2 | 2021-2023,4,True,no,WUR-TS: Semi-Passive Wake-Up Radio Receiver Based Time Synchronization Method for Energy Harvesting Wireless Networks
+627,W4321021855,2023,S5.2,S5.2 | 2021-2023,5,True,no,Machine Learning Prediction Based Adaptive Duty Cycle MAC Protocol for Solar Energy Harvesting Wireless Sensor Networks
+436,W7213774241,2021,S5.2,S5.2 | 2021-2023,6,True,yes,Slotted ALOHA para redes sem fio com recursos escassos e energizadas via sinais de radiofrequência
+500,W4293057803,2022,S5.2,S5.2 | 2021-2023,7,True,no,Energy Neutral Operation based Adaptive Duty Cycle MAC Protocol for Solar Energy Harvesting Wireless Sensor Networks
+516,W4302825906,2022,S5.2,S5.2 | 2021-2023,8,True,yes,Minimizing Age of Information in Multihop Energy-Harvesting Wireless Sensor Network
+601,W4391303593,2023,S5.2,S5.2 | 2021-2023,9,False,yes,ETI-MAC: An Energy-Harvested Transmitter-Initiated MAC Protocol for Wireless Sensor Networks
+610,W4387230779,2023,S5.2,S5.2 | 2021-2023,10,False,no,Facebook Prophet Library prediction-based Energy Harvested MAC Protocol (FPEH-MAC)
+577,W4400063049,2023,S5.2,S5.2 | 2021-2023,11,False,no,An Adaptive MAC Protocol for Energy Harvesting Wireless Sensor Networks in Harsh Environment
+642,W4391857468,2023,S5.2,S5.2 | 2021-2023,12,False,no,Research on Power Wireless Sensor Network Protocol Based on Ambient Backscatter Communication
+405,W3189991175,2021,S5.2,S5.2 | 2021-2023,13,False,no,Link Scheduling in Rechargeable Wireless Sensor Networks with a Dual-Battery System
+618,W4388543796,2023,S5.2,S5.2 | 2021-2023,14,False,no,Introducing Reinforcement Learning in the Wi-Fi MAC Layer to Support Sustainable Communications in e-Health Scenarios
+352,W3166917031,2021,S5.2,S5.2 | 2021-2023,15,False,no,An Energy Harvesting MAC Protocol for Cognitive Wireless Sensor Networks
+538,W4297383417,2022,S5.2,S5.2 | 2021-2023,16,False,yes,SMLMAC-HEAP: Slotted Multi-Layer MAC Protocol for Wireless Sensor Networks Powered by Ambient Energy Harvesting
+594,W4389880220,2023,S5.2,S5.2 | 2021-2023,17,False,no,EADS-EHWSNs: Efficient Energy-Based Adaptive Duty Cycle Scheme for Energy-Harvested Wireless Sensor Networks
+595,W4324284868,2023,S5.2,S5.2 | 2021-2023,18,False,no,EC-MAC Protocol for Energy Harvesting Wireless Sensor Networks
+668,W4402320658,2024,S5.2,S5.2 | 2024-2026,1,True,yes,A Novel Medium Access Policy Based on Reinforcement Learning in Energy-Harvesting Underwater Sensor Networks
+914,W7163888122,2026,S5.2,S5.2 | 2024-2026,2,False,no,Novel Asynchronous MAC Protocol Leveraging Wake-Up Receiver and Energy Harvesting in Wireless Sensor Networks
+717,W4400277909,2024,S5.2,S5.2 | 2024-2026,3,False,yes,HENO-MAC: Hybrid Energy Harvesting-based Energy Neutral Operation MAC Protocol for Delay-Sensitive IoT Applications
+223,W3030089964,2020,S5.3,S5.3 | 2018-2020,1,True,no,A novel efficient clustering protocol for energy harvesting in wireless sensor networks
+13,W2793577064,2018,S5.3,S5.3 | 2018-2020,2,True,no,A novel energy-balanced routing algorithm in energy harvesting sensor networks
+55,W2898005495,2018,S5.3,S5.3 | 2018-2020,3,replaced,yes,LBRP : A Resilient Energy Harvesting Noise Aware Routing Protocol for Under Water Sensor Networks (UWSNS)
+151,W2963767952,2019,S5.3,S5.3 | 2018-2020,4,True,no,Energy-Efficient Harvested-Aware Clustering and Cooperative Routing Protocol for WBAN (E-HARP)
+290,W3023444874,2020,S5.3,S5.3 | 2018-2020,5,True,no,Outage Analysis in Cognitive Radio Networks With Energy Harvesting and Q-Routing
+195,W2921672085,2019,S5.3,S5.3 | 2018-2020,6,True,yes,Robust and Efficient Energy Harvested-Aware Routing Protocol With Clustering Approach in Body Area Networks
+312,W3041905077,2020,S5.3,S5.3 | 2018-2020,7,True,no,Solar-CTP: An Enhanced CTP for Solar-Powered Wireless Sensor Networks
+1,W2805015112,2018,S5.3,S5.3 | 2018-2020,8,True,yes,A Distributed Energy-Harvesting-Aware Routing Algorithm for Heterogeneous IoT Networks
+300,W3081152575,2020,S5.3,S5.3 | 2018-2020,9,True,no,Reinforcement Learning Based Routing in EH-WSNs with Dual Alternative Batteries
+170,W2907390072,2019,S5.3,S5.3 | 2018-2020,10,True,no,Mobile data gathering and energy harvesting in rechargeable wireless sensor networks
+243,W3033922576,2020,S5.3,S5.3 | 2018-2020,11,True,yes,Centralized Q-Learning based Routing in EH-WSNs with Dual Alternative Batteries
+58,W2794336501,2018,S5.3,S5.3 | 2018-2020,12,True,yes,Lifetime Extension of Wireless Sensor Networks with Energy Harvesting
+286,W2997672005,2020,S5.3,S5.3 | 2018-2020,13,True,no,Modified Echo State Network Enabled Dynamic Duty Cycle for Optimal Opportunistic Routing in EH-WSNs
+158,W2972822816,2019,S5.3,S5.3 | 2018-2020,14,True,yes,Interference-Aware Routing for Difficult Wireless Sensor Network Environment with SWIPT
+248,W3093874929,2020,S5.3,S5.3 | 2018-2020,15,True,no,E2-MACH: Energy efficient multi-attribute based clustering scheme for energy harvesting wireless sensor networks
+307,W3044228694,2020,S5.3,S5.3 | 2018-2020,16,True,no,Routing in Energy Harvesting Wireless Sensor Networks With Dual Alternative Batteries
+196,W2918687719,2019,S5.3,S5.3 | 2018-2020,17,False,no,RowBee: A Routing Protocol Based on Cross-Technology Communication for Energy-Harvesting Wireless Sensor Networks
+120,W2944018819,2019,S5.3,S5.3 | 2018-2020,18,False,no,An Improved Cluster Head Selection in Routing for Solar Energy-Harvesting Multi-heterogeneous Wireless Sensor Networks
+63,W2781924384,2018,S5.3,S5.3 | 2018-2020,19,False,no,Max-SNR Opportunistic Routing for Large-Scale Energy Harvesting Sensor Networks
+254,W3097464851,2020,S5.3,S5.3 | 2018-2020,20,False,yes,Energy Harvested and Cooperative Enabled Efficient Routing Protocol (EHCRP) for IoT-WBAN
+281,W3036209021,2020,S5.3,S5.3 | 2018-2020,21,False,no,Maximizing Information Transmission for Energy Harvesting Sensor Networks by an Uneven Clustering Protocol and Energy Management
+267,W3169830920,2020,S5.3,S5.3 | 2018-2020,22,False,no,Energy-Harvesting Aware Multi-Hop Routing in Wireless Sensor Networks for Defense Applications
+23,W2782683431,2018,S5.3,S5.3 | 2018-2020,23,False,yes,An Energy Conserving Routing Scheme for Wireless Body Sensor Nanonetwork Communication
+10,W2793685241,2018,S5.3,S5.3 | 2018-2020,24,False,yes,A Trust-Based Secure Routing Scheme Using the Traceback Approach for Energy-Harvesting Wireless Sensor Networks
+119,W2998200264,2019,S5.3,S5.3 | 2018-2020,25,False,yes,An Energy-Efficient Cluster Head Selection Scheme for Energy-Harvesting Wireless Sensor Networks
+235,W3104467873,2020,S5.3,S5.3 | 2018-2020,26,False,no,An Extended Hierarchical Clustering Approach to Energy-Harvesting Mobile Wireless Sensor Networks
+288,W3133992553,2020,S5.3,S5.3 | 2018-2020,27,False,no,Network Lifetime Aware Routing Algorithm for Energy Harvesting Wireless Sensor Networks
+15,W2891397355,2018,S5.3,S5.3 | 2018-2020,28,False,no,Adapting Probabilistic Flooding in Energy Harvesting Wireless Sensor Networks
+121,W2995637693,2019,S5.3,S5.3 | 2018-2020,29,False,no,An Opportunistic Routing in Energy-Harvesting Wireless Sensor Networks With Dynamic Transmission Power
+56,W2792977961,2018,S5.3,S5.3 | 2018-2020,30,False,yes,La-CTP: Loop-Aware Routing for Energy-Harvesting Wireless Sensor Networks
+153,W2963334358,2019,S5.3,S5.3 | 2018-2020,31,False,no,Enhancing the Performance of Energy Harvesting Sensor Networks for Environmental Monitoring Applications
+147,W2961596567,2019,S5.3,S5.3 | 2018-2020,32,False,yes,Energy harvesting based routing protocol for underwater sensor networks
+216,W3013026742,2020,S5.3,S5.3 | 2018-2020,33,False,no,A Novel Distributed CDS Algorithm for Extending Lifetime of WSNs With Solar Energy Harvester Nodes for Smart Agriculture Applications
+40,W2808310170,2018,S5.3,S5.3 | 2018-2020,34,False,no,Energy Harvesting Based Opportunistic Routing for Mobile Wireless Nanosensor Networks
+39,W2800309339,2018,S5.3,S5.3 | 2018-2020,35,False,no,Energy Harvesting Based Efficient Routing Scheme for Wireless Sensor Network
+253,W3092281083,2020,S5.3,S5.3 | 2018-2020,36,False,no,Energy Aware Opportunistic Routing for Energy Harvesting Wireless Sensor Networks
+172,W2942673677,2019,S5.3,S5.3 | 2018-2020,37,False,no,Multi-hop PSO based routing protocol for Wireless Sensor Networks with Energy Harvesting
+630,W4321458341,2023,S5.3,S5.3 | 2021-2023,1,True,yes,New Hybrid Clustering and Routing Algorithm for Energy-Harvesting Wireless Sensor Network
+624,W4386869554,2023,S5.3,S5.3 | 2021-2023,2,True,no,Location Centric Energy Harvesting Aware Routing Protocol for IoT in Smart Cities
+580,W4382935525,2023,S5.3,S5.3 | 2021-2023,3,True,no,An Energy-Harvesting Aware Cluster Head Selection Policy in Underwater Acoustic Sensor Networks
+387,W3212677598,2021,S5.3,S5.3 | 2021-2023,4,True,no,Event Distortion-Based Clustering Algorithm for Energy Harvesting Wireless Sensor Networks
+482,W3197860222,2022,S5.3,S5.3 | 2021-2023,5,True,no,An energy balanced and nodes aware routing protocol for energy harvesting wireless sensor networks
+359,W3152728784,2021,S5.3,S5.3 | 2021-2023,6,True,no,CPEH: A Clustering Protocol for the Energy Harvesting Wireless Sensor Networks
+646,W4389343687,2023,S5.3,S5.3 | 2021-2023,7,True,no,SMEOR: Sink mobility‐based energy‐optimized routing in energy harvesting‐enabled wireless sensor network
+652,W4384342628,2023,S5.3,S5.3 | 2021-2023,8,True,no,Simultaneous wireless information and power transmission‐based power transfer and energy prediction for efficient communication with golden Taylor sea lion optimization in wireless sensor network
+384,W4200283533,2021,S5.3,S5.3 | 2021-2023,9,True,no,Energy‑harvesting and energy aware routing algorithm for heterogeneous energy WSNs
+391,W3165776249,2021,S5.3,S5.3 | 2021-2023,10,True,no,Harvested Energy Scavenging and Transfer capabilities in Opportunistic Ring Routing
+480,W4312530467,2022,S5.3,S5.3 | 2021-2023,11,True,no,An Opportunistic Routing for Energy-Harvesting Wireless Sensor Networks With Dynamic Transmission Power and Duty Cycle
+372,W3176721123,2021,S5.3,S5.3 | 2021-2023,12,False,no,EH-GPSR: An Energy Harvesting Protocol for IoT-based Wireless Sensor Networks
+467,W4296195946,2022,S5.3,S5.3 | 2021-2023,13,False,no,A fixed clustering protocol based on random relay strategy for EHWSN
+450,W3216399861,2021,S5.3,S5.3 | 2021-2023,14,False,no,Urgency-Aware Adaptive Routing Protocol for Energy-Harvesting Wireless Sensor Networks
+385,W3197651405,2021,S5.3,S5.3 | 2021-2023,15,False,no,Enhancing Harvested Energy Utilization for Energy Harvesting Wireless Sensor Networks by an Improved Uneven Clustering Protocol
+578,W4380303667,2023,S5.3,S5.3 | 2021-2023,16,False,no,An Efficient Routing Awareness Based Scheduling Approach in Energy Harvesting Wireless Sensor Networks
+579,W4386127473,2023,S5.3,S5.3 | 2021-2023,17,False,no,An Energy Aware Adaptive Clustering Protocol for Energy Harvesting Wireless Sensor Networks
+613,W4390845580,2023,S5.3,S5.3 | 2021-2023,18,False,yes,Fuzzy Election based Optimization Algorithm (FEBOA) And Energy Harvesting Possibilistic FUZZYC-Means (EHFPCM) Clustering for EH-WSN
+497,W4226342481,2022,S5.3,S5.3 | 2021-2023,19,False,no,Efficient Energy Utilization Algorithm through Energy Harvesting for Heterogeneous Clustered Wireless Sensor Network
+514,W4292178314,2022,S5.3,S5.3 | 2021-2023,20,False,yes,Metaheuristic Secure Clustering Scheme for Energy Harvesting Wireless Sensor Networks
+336,W3215833533,2021,S5.3,S5.3 | 2021-2023,21,False,no,A Novel Harvesting-Aware RL-based Opportunistic Routing Protocol for Underwater Sensor Networks
+570,W4323926526,2023,S5.3,S5.3 | 2021-2023,22,False,no,A novel two-phase energy efficient load balancing scheme for efficient data collection for energy harvesting WSNs using mobile sink
+530,W4312923138,2022,S5.3,S5.3 | 2021-2023,23,False,no,Rank Based Adaptive Algorithm for Route Generation in Multi Source Energy Harvesting Wireless Sensor Network
+373,W4200364685,2021,S5.3,S5.3 | 2021-2023,24,False,no,EHA-BeeSensor: Hybrid Protocol for Energy Proficient Routing in IoT Network using Swarm Intelligence
+426,W3194908193,2021,S5.3,S5.3 | 2021-2023,25,False,yes,ReNEW: A Practical Module for Reliable Routing in Networks of Energy-Harvesting Wireless Sensors
+459,W4213087966,2022,S5.3,S5.3 | 2021-2023,26,False,yes,A Novel Adaptive Cluster Based Routing Protocol for Energy-Harvesting Wireless Sensor Networks
+667,W4402626866,2024,S5.3,S5.3 | 2024-2026,1,True,no,A Hybrid Multi-Hop Clustering and Energy-Aware Routing Protocol for Efficient Resource Management in Renewable Energy Harvesting Wireless Sensor Networks
+724,W4390659777,2024,S5.3,S5.3 | 2024-2026,2,True,no,Low-Delay Ultra-Small Packet Transmission With In-Network Aggregation via Distributed Stochastic Learning
+683,W4403421927,2024,S5.3,S5.3 | 2024-2026,3,True,no,An energy-efficient routing algorithm for dual-energy harvesting-assisted wireless sensor networks based on whale optimization strategy
+726,W2187415123,2024,S5.3,S5.3 | 2024-2026,4,replaced,no,OR-AHaD: An Opportunistic Routing Algorithm for Energy Harvesting WSN
+904,W7128785511,2026,S5.3,S5.3 | 2024-2026,5,True,yes,Integrating Mobile Technologies with Energy Harvesting for Disaster Detection in Underwater Wireless Sensor Networks Using Stochastic Network Calculus
+720,W4390264354,2024,S5.3,S5.3 | 2024-2026,6,True,no,Intelligent Networking for Energy Harvesting Powered IoT Systems
+889,W7134919704,2026,S5.3,S5.3 | 2024-2026,7,True,no,EP-HCRO: Energy-Predicted Hybrid Clustering & Routing with Tunable Security for 6G-Enabled Wireless Sensor Networks
+772,W4414198803,2025,S5.3,S5.3 | 2024-2026,8,True,no,Age-of-Information Minimization for Data Aggregation in Energy-Harvesting IoTs
+899,W7165914551,2026,S5.3,S5.3 | 2024-2026,9,True,no,Hescor-swipt: A hybrid energy-aware clustering and opportunistic routing framework for rf and solar energy harvesting wireless sensor networks
+919,W7225386478,2026,S5.3,S5.3 | 2024-2026,10,True,yes,Predictive Energy-Neutrality-Aware Adaptive Routing with Spectrum Availability and Node Failure Recovery in Energy Harvesting Cognitive Radio Wireless Sensor Networks
+746,W4401758476,2024,S5.3,S5.3 | 2024-2026,11,False,no,Routing with Interference Reduction and Opportunistic Estimation Against Multiple Jammers in MANETs with Energy Harvesting
+776,W4417130704,2025,S5.3,S5.3 | 2024-2026,12,False,yes,An intelligent algorithm based optimized clustering method for energy harvesting WSN
+714,W4404288855,2024,S5.3,S5.3 | 2024-2026,13,False,no,Enhancing Underwater Wireless Sensor Networks: A Novel Energy-Harvesting Protocol
+793,W7201852145,2025,S5.3,S5.3 | 2024-2026,14,False,no,Energy Harvesting Implementation in WBAN Routing Protocols with Multi-Relay Co-Operation
+818,W4414871251,2025,S5.3,S5.3 | 2024-2026,15,False,no,Minimizing the AoI for Pull-Based Target-Level Data Collection in Energy-Harvesting IoTs
+679,W4404338546,2024,S5.3,S5.3 | 2024-2026,16,False,no,Adaptive Self-healing Routing for Heterogeneous Ambient Backscatter Wireless Sensor Networks
+873,W7204924605,2026,S5.3,S5.3 | 2024-2026,17,False,yes,An Energy Harvesting and Prediction-Driven Routing Protocol for Long-Range Linear Wireless Sensor Networks
+742,W4392173770,2024,S5.3,S5.3 | 2024-2026,18,False,no,Reinforcement Learning-Based Adaptive Stateless Routing for Ambient Backscatter Wireless Sensor Networks
+874,W7220727212,2026,S5.3,S5.3 | 2024-2026,19,False,no,An Energy-Aware Hybrid GA-PSO Routing Protocol for Solar-Harvesting Wireless Sensor Networks in Smart Cities
+672,W4391384555,2024,S5.3,S5.3 | 2024-2026,20,False,no,A Simultaneous Wireless Information and Power Transfer-Based Multi-Hop Uneven Clustering Routing Protocol for EH-Cognitive Radio Sensor Networks
+729,W4400727163,2024,S5.3,S5.3 | 2024-2026,21,False,no,Opportunistic Routing and Energy Harvesting in Multi-tier Networks against Jamming Attacks
+152,W2979729385,2019,S5.4,S5.4 | 2018-2020,1,True,no,Energy-Neutral Operation Based on Simultaneous Wireless Information and Power Transfer for Wireless Powered Sensor Networks
+213,W3002855482,2020,S5.4,S5.4 | 2018-2020,2,True,yes,A Distributed Image Compression Scheme for Energy Harvesting Wireless Multimedia Sensor Networks
+38,W2809537078,2018,S5.4,S5.4 | 2018-2020,3,True,no,Energy Conservation in Animal Tracking
+57,W2803272884,2018,S5.4,S5.4 | 2018-2020,4,False,yes,Leveraging Energy Harvesting and Wake-Up Receivers for Long-Term Wireless Sensor Networks
+280,W3016553396,2020,S5.4,S5.4 | 2018-2020,5,False,no,Markovian model analysis for energy harvesting nodes in a modified opportunistic routing protocol
+159,W2970502126,2019,S5.4,S5.4 | 2018-2020,6,False,no,Joint Power Control and Routing for Rechargeable Wireless Sensor Networks
+178,W2991635737,2019,S5.4,S5.4 | 2018-2020,7,False,no,Optimal Energy-Delay Scheduling for Energy-Harvesting WSNs With Interference Channel via Negatively Correlated Search
+520,W4309875115,2022,S5.4,S5.4 | 2021-2023,1,True,no,Multi-Access Edge Computing assisted ultra-low energy scheduling and harvesting in multi-hop Wireless Sensor and Actuator Network for energy neutral self-sustainable Next-gen Cyber-Physical System
+511,W4280580407,2022,S5.4,S5.4 | 2021-2023,2,True,no,Joint Optimization of Control Strategy and Energy Consumption for Energy Harvesting WSAN
+539,W4285217168,2022,S5.4,S5.4 | 2021-2023,3,False,no,SWIPT-Based Energy Scheduling for Solar-Powered WSN in Full-Duplex Mode
+477,W4313017742,2022,S5.4,S5.4 | 2021-2023,4,False,no,An Adaptive Energy Efficient MAC Protocol for RF Energy Harvesting WBANs
+712,W4391743772,2024,S5.4,S5.4 | 2024-2026,1,True,yes,"Energy-efficient routing, power control and energy clustering for energy harvesting-enabled spectrum sharing IoT sensor networks"
+730,W4390740922,2024,S5.4,S5.4 | 2024-2026,2,False,no,Optimize the Age of Useful Information in Edge-assisted Energy-harvesting Sensor Networks
+784,W4414432702,2025,S5.4,S5.4 | 2024-2026,3,False,no,Cross-Layer Optimization Design of Solar Assisted LoRa Sensor Network for Smart Agriculture

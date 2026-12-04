@@ -1,0 +1,1802 @@
+[
+{
+"id": "W2901069188",
+"year": 2018,
+"cites": 2132,
+"title": "Triboelectric Nanogenerator: A Foundation of the Energy for the New Era",
+"type": "article",
+"venue": "Advanced Energy Materials",
+"doi": "https://doi.org/10.1002/aenm.201802906"
+},
+{
+"id": "W3119431417",
+"year": 2021,
+"cites": 1072,
+"title": "Triboelectric Nanogenerator: Structure, Mechanism, and Applications",
+"type": "article",
+"venue": "ACS Nano",
+"doi": "https://doi.org/10.1021/acsnano.0c09803"
+},
+{
+"id": "W2997116687",
+"year": 2019,
+"cites": 980,
+"title": "A comprehensive review of Thermoelectric Generators: Technologies and common applications",
+"type": "article",
+"venue": "Energy Reports",
+"doi": "https://doi.org/10.1016/j.egyr.2019.12.011"
+},
+{
+"id": "W2964054168",
+"year": 2018,
+"cites": 911,
+"title": "Computation Rate Maximization for Wireless Powered Mobile-Edge Computing With Binary Computation Offloading",
+"type": "article",
+"venue": "IEEE Transactions on Wireless Communications",
+"doi": "https://doi.org/10.1109/twc.2018.2821664"
+},
+{
+"id": "W2964052915",
+"year": 2018,
+"cites": 881,
+"title": "Computation Rate Maximization in UAV-Enabled Wireless-Powered Mobile-Edge Computing Systems",
+"type": "article",
+"venue": "IEEE Journal on Selected Areas in Communications",
+"doi": "https://doi.org/10.1109/jsac.2018.2864426"
+},
+{
+"id": "W3047899031",
+"year": 2020,
+"cites": 880,
+"title": "Flexible PVDF based piezoelectric nanogenerators",
+"type": "article",
+"venue": "Nano Energy",
+"doi": "https://doi.org/10.1016/j.nanoen.2020.105251"
+},
+{
+"id": "W2916641566",
+"year": 2018,
+"cites": 762,
+"title": "Machine learning algorithms for wireless sensor networks: A survey",
+"type": "article",
+"venue": "Information Fusion",
+"doi": "https://doi.org/10.1016/j.inffus.2018.09.013"
+},
+{
+"id": "W3043303465",
+"year": 2020,
+"cites": 702,
+"title": "Progress in wearable electronics/photonics\u2014Moving toward the era of artificial intelligence and internet of things",
+"type": "article",
+"venue": "InfoMat",
+"doi": "https://doi.org/10.1002/inf2.12122"
+},
+{
+"id": "W3127603223",
+"year": 2021,
+"cites": 698,
+"title": "Multifunctional Latex/Polytetrafluoroethylene-Based Triboelectric Nanogenerator for Self-Powered Organ-like MXene/Metal\u2013Organic Framework-Derived CuO Nanohybrid Ammonia Sensor",
+"type": "article",
+"venue": "ACS Nano",
+"doi": "https://doi.org/10.1021/acsnano.0c09015"
+},
+{
+"id": "W2967307231",
+"year": 2019,
+"cites": 649,
+"title": "A wireless body area sensor network based on stretchable passive tags",
+"type": "article",
+"venue": "Nature Electronics",
+"doi": "https://doi.org/10.1038/s41928-019-0286-2"
+},
+{
+"id": "W3197471227",
+"year": 2021,
+"cites": 635,
+"title": "Wearable Thermoelectric Materials and Devices for Self\u2010Powered Electronic Systems",
+"type": "review",
+"venue": "Advanced Materials",
+"doi": "https://doi.org/10.1002/adma.202102990"
+},
+{
+"id": "W2907518689",
+"year": 2019,
+"cites": 622,
+"title": "Multifunctional Skin\u2010Inspired Flexible Sensor Systems for Wearable Electronics",
+"type": "article",
+"venue": "Advanced Materials Technologies",
+"doi": "https://doi.org/10.1002/admt.201800628"
+},
+{
+"id": "W2964098968",
+"year": 2019,
+"cites": 607,
+"title": "Learning-Based Computation Offloading for IoT Devices With Energy Harvesting",
+"type": "article",
+"venue": "IEEE Transactions on Vehicular Technology",
+"doi": "https://doi.org/10.1109/tvt.2018.2890685"
+},
+{
+"id": "W4280517544",
+"year": 2022,
+"cites": 571,
+"title": "Flexible self-charging power sources",
+"type": "review",
+"venue": "Nature Reviews Materials",
+"doi": "https://doi.org/10.1038/s41578-022-00441-0"
+},
+{
+"id": "W3136828667",
+"year": 2021,
+"cites": 563,
+"title": "The Triboelectric Nanogenerator as an Innovative Technology toward Intelligent Sports",
+"type": "review",
+"venue": "Advanced Materials",
+"doi": "https://doi.org/10.1002/adma.202004178"
+},
+{
+"id": "W2991376568",
+"year": 2019,
+"cites": 561,
+"title": "Flexible and durable wood-based triboelectric nanogenerators for self-powered sensing in athletic big data analytics",
+"type": "article",
+"venue": "Nature Communications",
+"doi": "https://doi.org/10.1038/s41467-019-13166-6"
+},
+{
+"id": "W2918067542",
+"year": 2019,
+"cites": 535,
+"title": "Hybrid Energy Harvesters: Toward Sustainable Energy Harvesting",
+"type": "review",
+"venue": "Advanced Materials",
+"doi": "https://doi.org/10.1002/adma.201802898"
+},
+{
+"id": "W4220847015",
+"year": 2022,
+"cites": 527,
+"title": "Artificial Intelligence\u2010Enabled Sensing Technologies in the 5G/Internet of Things Era: From Virtual Reality/Augmented Reality to the Digital Twin",
+"type": "article",
+"venue": "Advanced Intelligent Systems",
+"doi": "https://doi.org/10.1002/aisy.202100228"
+},
+{
+"id": "W3134151912",
+"year": 2021,
+"cites": 504,
+"title": "Energy Harvesting Techniques for Internet of Things (IoT)",
+"type": "article",
+"venue": "IEEE Access",
+"doi": "https://doi.org/10.1109/access.2021.3064066"
+},
+{
+"id": "W3023751456",
+"year": 2020,
+"cites": 493,
+"title": "A Review of IoT Sensing Applications and Challenges Using RFID and Wireless Sensor Networks",
+"type": "review",
+"venue": "Sensors",
+"doi": "https://doi.org/10.3390/s20092495"
+},
+{
+"id": "W3035108607",
+"year": 2020,
+"cites": 491,
+"title": "Machine Learning Glove Using Self\u2010Powered Conductive Superhydrophobic Triboelectric Textile for Gesture Recognition in VR/AR Applications",
+"type": "article",
+"venue": "Advanced Science",
+"doi": "https://doi.org/10.1002/advs.202000261"
+},
+{
+"id": "W2914076400",
+"year": 2019,
+"cites": 491,
+"title": "Entropy theory of distributed energy for internet of things",
+"type": "article",
+"venue": "Nano Energy",
+"doi": "https://doi.org/10.1016/j.nanoen.2019.02.012"
+},
+{
+"id": "W2996652986",
+"year": 2019,
+"cites": 479,
+"title": "Development Trends and Perspectives of Future Sensors and MEMS/NEMS",
+"type": "review",
+"venue": "Micromachines",
+"doi": "https://doi.org/10.3390/mi11010007"
+},
+{
+"id": "W3094302847",
+"year": 2020,
+"cites": 473,
+"title": "Recent progress of triboelectric nanogenerators: From fundamental theory to practical applications",
+"type": "article",
+"venue": "EcoMat",
+"doi": "https://doi.org/10.1002/eom2.12059"
+},
+{
+"id": "W2801270058",
+"year": 2018,
+"cites": 472,
+"title": "Energy-Harvesting Wireless Sensor Networks (EH-WSNs): A Review",
+"type": "article",
+"venue": "ACM Transactions on Sensor Networks",
+"doi": "https://doi.org/10.1145/3183338"
+},
+{
+"id": "W3001595156",
+"year": 2019,
+"cites": 463,
+"title": "A Wireless Textile Based Sensor System for Self-Powered Personalized Health Care",
+"type": "article",
+"venue": "Matter",
+"doi": "https://doi.org/10.1016/j.matt.2019.12.025"
+},
+{
+"id": "W3096831017",
+"year": 2020,
+"cites": 461,
+"title": "Deep learning-enabled triboelectric smart socks for IoT-based gait analysis and VR applications",
+"type": "article",
+"venue": "npj Flexible Electronics",
+"doi": "https://doi.org/10.1038/s41528-020-00092-7"
+},
+{
+"id": "W3094128561",
+"year": 2020,
+"cites": 459,
+"title": "Hybrid energy harvesting technology: From materials, structural design, system integration to applications",
+"type": "article",
+"venue": "Renewable and Sustainable Energy Reviews",
+"doi": "https://doi.org/10.1016/j.rser.2020.110473"
+},
+{
+"id": "W3153371789",
+"year": 2021,
+"cites": 448,
+"title": "Nanogenerators for smart cities in the era of 5G and Internet of Things",
+"type": "article",
+"venue": "Joule",
+"doi": "https://doi.org/10.1016/j.joule.2021.03.013"
+},
+{
+"id": "W2957915633",
+"year": 2019,
+"cites": 447,
+"title": "Physical-Layer Security of 5G Wireless Networks for IoT: Challenges and Opportunities",
+"type": "article",
+"venue": "IEEE Internet of Things Journal",
+"doi": "https://doi.org/10.1109/jiot.2019.2927379"
+},
+{
+"id": "W2926575377",
+"year": 2019,
+"cites": 444,
+"title": "A constant current triboelectric nanogenerator arising from electrostatic breakdown",
+"type": "article",
+"venue": "Science Advances",
+"doi": "https://doi.org/10.1126/sciadv.aav6437"
+},
+{
+"id": "W3180018597",
+"year": 2021,
+"cites": 437,
+"title": "Promoting smart cities into the 5G era with multi-field Internet of Things (IoT) applications powered with advanced mechanical energy harvesters",
+"type": "article",
+"venue": "Nano Energy",
+"doi": "https://doi.org/10.1016/j.nanoen.2021.106304"
+},
+{
+"id": "W3103100888",
+"year": 2020,
+"cites": 436,
+"title": "Moisture\u2010Enabled Electricity Generation: From Physics and Materials to Self\u2010Powered Applications",
+"type": "review",
+"venue": "Advanced Materials",
+"doi": "https://doi.org/10.1002/adma.202003722"
+},
+{
+"id": "W4387259010",
+"year": 2023,
+"cites": 425,
+"title": "Energy Management Systems in Sustainable Smart Cities Based on the Internet of Energy: A Technical Review",
+"type": "article",
+"venue": "Energies",
+"doi": "https://doi.org/10.3390/en16196903"
+},
+{
+"id": "W3108444599",
+"year": 2020,
+"cites": 416,
+"title": "Bi2Te3-based applied thermoelectric materials: research advances and new challenges",
+"type": "article",
+"venue": "National Science Review",
+"doi": "https://doi.org/10.1093/nsr/nwaa259"
+},
+{
+"id": "W4292491254",
+"year": 2022,
+"cites": 415,
+"title": "Micro-thermoelectric devices",
+"type": "article",
+"venue": "Nature Electronics",
+"doi": "https://doi.org/10.1038/s41928-022-00776-0"
+},
+{
+"id": "W4312114819",
+"year": 2022,
+"cites": 413,
+"title": "Multidiscipline Applications of Triboelectric Nanogenerators for the Intelligent Era of Internet of Things",
+"type": "article",
+"venue": "Nano-Micro Letters",
+"doi": "https://doi.org/10.1007/s40820-022-00981-8"
+},
+{
+"id": "W2996943723",
+"year": 2019,
+"cites": 410,
+"title": "Sensing, Computing, and Communications for Energy Harvesting IoTs: A Survey",
+"type": "article",
+"venue": "IEEE Communications Surveys & Tutorials",
+"doi": "https://doi.org/10.1109/comst.2019.2962526"
+},
+{
+"id": "W2897848076",
+"year": 2018,
+"cites": 397,
+"title": "Thermoelectricity for IoT \u2013 A review",
+"type": "review",
+"venue": "Nano Energy",
+"doi": "https://doi.org/10.1016/j.nanoen.2018.10.013"
+},
+{
+"id": "W3016424830",
+"year": 2020,
+"cites": 389,
+"title": "Triboelectric nanogenerators: Fundamental physics and potential applications",
+"type": "article",
+"venue": "Friction",
+"doi": "https://doi.org/10.1007/s40544-020-0390-3"
+},
+{
+"id": "W4318014814",
+"year": 2023,
+"cites": 388,
+"title": "Holistic survey on energy aware routing techniques for IoT applications",
+"type": "article",
+"venue": "Journal of Network and Computer Applications",
+"doi": "https://doi.org/10.1016/j.jnca.2023.103584"
+},
+{
+"id": "W3046016465",
+"year": 2020,
+"cites": 385,
+"title": "AoI-Minimal Trajectory Planning and Data Collection in UAV-Assisted Wireless Powered IoT Networks",
+"type": "article",
+"venue": "IEEE Internet of Things Journal",
+"doi": "https://doi.org/10.1109/jiot.2020.3012835"
+},
+{
+"id": "W3171594106",
+"year": 2021,
+"cites": 383,
+"title": "Piezoelectric Nanogenerators Derived Self\u2010Powered Sensors for Multifunctional Applications and Artificial Intelligence",
+"type": "article",
+"venue": "Advanced Functional Materials",
+"doi": "https://doi.org/10.1002/adfm.202102983"
+},
+{
+"id": "W3126511170",
+"year": 2021,
+"cites": 381,
+"title": "High-performance wearable thermoelectric generator with self-healing, recycling, and Lego-like reconfiguring capabilities",
+"type": "article",
+"venue": "Science Advances",
+"doi": "https://doi.org/10.1126/sciadv.abe0586"
+},
+{
+"id": "W3092743927",
+"year": 2020,
+"cites": 381,
+"title": "Progress in TENG technology\u2014A journey from energy harvesting to nanoenergy and nanosystem",
+"type": "article",
+"venue": "EcoMat",
+"doi": "https://doi.org/10.1002/eom2.12058"
+},
+{
+"id": "W4309491910",
+"year": 2022,
+"cites": 379,
+"title": "Triboelectric Nanogenerator Enabled Wearable Sensors and Electronics for Sustainable Internet of Things Integrated Green Earth",
+"type": "article",
+"venue": "Advanced Energy Materials",
+"doi": "https://doi.org/10.1002/aenm.202203040"
+},
+{
+"id": "W3001244118",
+"year": 2020,
+"cites": 376,
+"title": "Hierarchically architected polydopamine modified BaTiO3@P(VDF-TrFE) nanocomposite fiber mats for flexible piezoelectric nanogenerators and self-powered sensors",
+"type": "article",
+"venue": "Nano Energy",
+"doi": "https://doi.org/10.1016/j.nanoen.2020.104516"
+},
+{
+"id": "W3064821821",
+"year": 2020,
+"cites": 372,
+"title": "Wearable triboelectric nanogenerators for biomechanical energy harvesting",
+"type": "article",
+"venue": "Nano Energy",
+"doi": "https://doi.org/10.1016/j.nanoen.2020.105303"
+},
+{
+"id": "W2906776524",
+"year": 2019,
+"cites": 367,
+"title": "Energy autonomous electronic skin",
+"type": "article",
+"venue": "npj Flexible Electronics",
+"doi": "https://doi.org/10.1038/s41528-018-0045-x"
+},
+{
+"id": "W3026224693",
+"year": 2020,
+"cites": 366,
+"title": "Design architectures for energy harvesting in the Internet of Things",
+"type": "article",
+"venue": "Renewable and Sustainable Energy Reviews",
+"doi": "https://doi.org/10.1016/j.rser.2020.109901"
+},
+{
+"id": "W3167535879",
+"year": 2021,
+"cites": 362,
+"title": "Emerging Indoor Photovoltaic Technologies for Sustainable Internet of Things",
+"type": "article",
+"venue": "Advanced Energy Materials",
+"doi": "https://doi.org/10.1002/aenm.202100698"
+},
+{
+"id": "W2855857260",
+"year": 2018,
+"cites": 360,
+"title": "PLoRa: a passive long-range data network from ambient LoRa transmissions",
+"type": "conference-paper",
+"venue": "ACM SIGCOMM Conference (SIGCOMM)",
+"doi": "https://doi.org/10.1145/3230543.3230567"
+},
+{
+"id": "W3028262887",
+"year": 2020,
+"cites": 348,
+"title": "Self-Powered Sensors and Systems Based on Nanogenerators",
+"type": "review",
+"venue": "Sensors",
+"doi": "https://doi.org/10.3390/s20102925"
+},
+{
+"id": "W3121265331",
+"year": 2021,
+"cites": 347,
+"title": "Super\u2010Durable, Low\u2010Wear, and High\u2010Performance Fur\u2010Brush Triboelectric Nanogenerator for Wind and Water Energy Harvesting for Smart Agriculture",
+"type": "article",
+"venue": "Advanced Energy Materials",
+"doi": "https://doi.org/10.1002/aenm.202003066"
+},
+{
+"id": "W3006448130",
+"year": 2020,
+"cites": 338,
+"title": "Dye-sensitized solar cells under ambient light powering machine learning: towards autonomous smart sensors for the internet of things",
+"type": "article",
+"venue": "Chemical Science",
+"doi": "https://doi.org/10.1039/c9sc06145b"
+},
+{
+"id": "W2903041279",
+"year": 2018,
+"cites": 335,
+"title": "Sustainable production of highly conductive multilayer graphene ink for wireless connectivity and IoT applications",
+"type": "article",
+"venue": "Nature Communications",
+"doi": "https://doi.org/10.1038/s41467-018-07632-w"
+},
+{
+"id": "W3037149234",
+"year": 2020,
+"cites": 327,
+"title": "Manipulating Relative Permittivity for High-Performance Wearable Triboelectric Nanogenerators",
+"type": "article",
+"venue": "Nano Letters",
+"doi": "https://doi.org/10.1021/acs.nanolett.0c01987"
+},
+{
+"id": "W4382877131",
+"year": 2023,
+"cites": 324,
+"title": "Battery technologies and functionality of battery management system for EVs: Current status, key challenges, and future prospectives",
+"type": "article",
+"venue": "Journal of Power Sources",
+"doi": "https://doi.org/10.1016/j.jpowsour.2023.233349"
+},
+{
+"id": "W2978184665",
+"year": 2019,
+"cites": 323,
+"title": "Integrated Triboelectric Nanogenerators in the Era of the Internet of Things",
+"type": "review",
+"venue": "Advanced Science",
+"doi": "https://doi.org/10.1002/advs.201802230"
+},
+{
+"id": "W2907826179",
+"year": 2019,
+"cites": 322,
+"title": "Waterproof Fabric\u2010Based Multifunctional Triboelectric Nanogenerator for Universally Harvesting Energy from Raindrops, Wind, and Human Motions and as Self\u2010Powered Sensors",
+"type": "article",
+"venue": "Advanced Science",
+"doi": "https://doi.org/10.1002/advs.201801883"
+},
+{
+"id": "W2794281080",
+"year": 2018,
+"cites": 320,
+"title": "Natural Leaf Made Triboelectric Nanogenerator for Harvesting Environmental Mechanical Energy",
+"type": "article",
+"venue": "Advanced Energy Materials",
+"doi": "https://doi.org/10.1002/aenm.201703133"
+},
+{
+"id": "W4385219128",
+"year": 2023,
+"cites": 319,
+"title": "Technological advancements toward smart energy management in smart cities",
+"type": "article",
+"venue": "Energy Reports",
+"doi": "https://doi.org/10.1016/j.egyr.2023.07.021"
+},
+{
+"id": "W2794681304",
+"year": 2018,
+"cites": 317,
+"title": "Self-Powered Wind Sensor System for Detecting Wind Speed and Direction Based on a Triboelectric Nanogenerator",
+"type": "article",
+"venue": "ACS Nano",
+"doi": "https://doi.org/10.1021/acsnano.8b01532"
+},
+{
+"id": "W3094029285",
+"year": 2020,
+"cites": 316,
+"title": "Energy Harvesting towards Self-Powered IoT Devices",
+"type": "article",
+"venue": "Energies",
+"doi": "https://doi.org/10.3390/en13215528"
+},
+{
+"id": "W4281610279",
+"year": 2022,
+"cites": 311,
+"title": "Room-temperature high-precision printing of flexible wireless electronics based on MXene inks",
+"type": "article",
+"venue": "Nature Communications",
+"doi": "https://doi.org/10.1038/s41467-022-30648-2"
+},
+{
+"id": "W3127240516",
+"year": 2021,
+"cites": 309,
+"title": "Multitasking MXene Inks Enable High\u2010Performance Printable Microelectrochemical Energy Storage Devices for All\u2010Flexible Self\u2010Powered Integrated Systems",
+"type": "article",
+"venue": "Advanced Materials",
+"doi": "https://doi.org/10.1002/adma.202005449"
+},
+{
+"id": "W3097439228",
+"year": 2020,
+"cites": 308,
+"title": "Making use of nanoenergy from human \u2013 Nanogenerator and self-powered sensor enabled sustainable wireless IoT sensory systems",
+"type": "article",
+"venue": "Nano Today",
+"doi": "https://doi.org/10.1016/j.nantod.2020.101016"
+},
+{
+"id": "W2801476582",
+"year": 2018,
+"cites": 307,
+"title": "Transparent and attachable ionic communicators based on self-cleanable triboelectric nanogenerators",
+"type": "article",
+"venue": "Nature Communications",
+"doi": "https://doi.org/10.1038/s41467-018-03954-x"
+},
+{
+"id": "W3159162481",
+"year": 2021,
+"cites": 303,
+"title": "Online Distributed Offloading and Computing Resource Management With Energy Harvesting for Heterogeneous MEC-Enabled IoT",
+"type": "article",
+"venue": "IEEE Transactions on Wireless Communications",
+"doi": "https://doi.org/10.1109/twc.2021.3076201"
+},
+{
+"id": "W4210840103",
+"year": 2022,
+"cites": 302,
+"title": "Recent Trends in Underwater Visible Light Communication (UVLC) Systems",
+"type": "article",
+"venue": "IEEE Access",
+"doi": "https://doi.org/10.1109/access.2022.3150093"
+},
+{
+"id": "W4319071782",
+"year": 2023,
+"cites": 298,
+"title": "An Advanced Strategy to Enhance TENG Output: Reducing Triboelectric Charge Decay",
+"type": "review",
+"venue": "Advanced Materials",
+"doi": "https://doi.org/10.1002/adma.202209895"
+},
+{
+"id": "W2899379279",
+"year": 2018,
+"cites": 295,
+"title": "Compliant and stretchable thermoelectric coils for energy harvesting in miniature flexible devices",
+"type": "article",
+"venue": "Science Advances",
+"doi": "https://doi.org/10.1126/sciadv.aau5849"
+},
+{
+"id": "W2883760536",
+"year": 2018,
+"cites": 294,
+"title": "Energy Harvesting Sources, Storage Devices and System Topologies for Environmental Wireless Sensor Networks: A Review",
+"type": "review",
+"venue": "Sensors",
+"doi": "https://doi.org/10.3390/s18082446"
+},
+{
+"id": "W2889788216",
+"year": 2018,
+"cites": 293,
+"title": "Practical Backscatter Communication Systems for Battery-Free Internet of Things: A Tutorial and Survey of Recent Research",
+"type": "article",
+"venue": "IEEE Signal Processing Magazine",
+"doi": "https://doi.org/10.1109/msp.2018.2848361"
+},
+{
+"id": "W3164403436",
+"year": 2021,
+"cites": 292,
+"title": "Artificial Intelligence of Things (AIoT) Enabled Virtual Shop Applications Using Self\u2010Powered Sensor Enhanced Soft Robotic Manipulator",
+"type": "article",
+"venue": "Advanced Science",
+"doi": "https://doi.org/10.1002/advs.202100230"
+},
+{
+"id": "W2956164264",
+"year": 2019,
+"cites": 289,
+"title": "All-printed 3D hierarchically structured cellulose aerogel based triboelectric nanogenerator for multi-functional sensors",
+"type": "article",
+"venue": "Nano Energy",
+"doi": "https://doi.org/10.1016/j.nanoen.2019.103885"
+},
+{
+"id": "W2940942374",
+"year": 2019,
+"cites": 286,
+"title": "Towards a Green and Self-Powered Internet of Things Using Piezoelectric Energy Harvesting",
+"type": "article",
+"venue": "IEEE Access",
+"doi": "https://doi.org/10.1109/access.2019.2928523"
+},
+{
+"id": "W3048899972",
+"year": 2020,
+"cites": 282,
+"title": "Engineering Materials at the Nanoscale for Triboelectric Nanogenerators",
+"type": "article",
+"venue": "Cell Reports Physical Science",
+"doi": "https://doi.org/10.1016/j.xcrp.2020.100142"
+},
+{
+"id": "W2802108211",
+"year": 2018,
+"cites": 281,
+"title": "Functionalized Cellulose for Water Purification, Antimicrobial Applications, and Sensors",
+"type": "article",
+"venue": "Advanced Functional Materials",
+"doi": "https://doi.org/10.1002/adfm.201800409"
+},
+{
+"id": "W2982075362",
+"year": 2019,
+"cites": 275,
+"title": "WSN Strategies Based on Sensors, Deployment, Sensing Models, Coverage and Energy Efficiency: Review, Approaches and Open Issues",
+"type": "article",
+"venue": "Wireless Personal Communications",
+"doi": "https://doi.org/10.1007/s11277-019-06903-z"
+},
+{
+"id": "W2783113687",
+"year": 2018,
+"cites": 274,
+"title": "Review of Micro Thermoelectric Generator",
+"type": "article",
+"venue": "Journal of Microelectromechanical Systems",
+"doi": "https://doi.org/10.1109/jmems.2017.2782748"
+},
+{
+"id": "W3169114806",
+"year": 2021,
+"cites": 273,
+"title": "Multi-Objective Optimization for UAV-Assisted Wireless Powered IoT Networks Based on Extended DDPG Algorithm",
+"type": "article",
+"venue": "IEEE Transactions on Communications",
+"doi": "https://doi.org/10.1109/tcomm.2021.3089476"
+},
+{
+"id": "W2802472446",
+"year": 2018,
+"cites": 273,
+"title": "Rotational energy harvesting using bi-stability and frequency up-conversion for low-power sensing applications: Theoretical modelling and experimental validation",
+"type": "article",
+"venue": "Mechanical Systems and Signal Processing",
+"doi": "https://doi.org/10.1016/j.ymssp.2018.04.043"
+},
+{
+"id": "W3178009624",
+"year": 2021,
+"cites": 271,
+"title": "Triboelectric Nanogenerator\u2010Based Sensor Systems for Chemical or Biological Detection",
+"type": "review",
+"venue": "Advanced Materials",
+"doi": "https://doi.org/10.1002/adma.202008276"
+},
+{
+"id": "W3120759960",
+"year": 2021,
+"cites": 269,
+"title": "Implementation Challenges and Opportunities in Beyond-5G and 6G Communication",
+"type": "article",
+"venue": "IEEE Journal of Microwaves",
+"doi": "https://doi.org/10.1109/jmw.2020.3034648"
+},
+{
+"id": "W2901663863",
+"year": 2018,
+"cites": 265,
+"title": "A novel triboelectric nanogenerator based on electrospun polyvinylidene fluoride nanofibers for effective acoustic energy harvesting and self-powered multifunctional sensing",
+"type": "article",
+"venue": "Nano Energy",
+"doi": "https://doi.org/10.1016/j.nanoen.2018.11.041"
+},
+{
+"id": "W3215812427",
+"year": 2021,
+"cites": 263,
+"title": "Self\u2010Powered Graphene Oxide Humidity Sensor Based on Potentiometric Humidity Transduction Mechanism",
+"type": "article",
+"venue": "Advanced Functional Materials",
+"doi": "https://doi.org/10.1002/adfm.202107330"
+},
+{
+"id": "W4210711060",
+"year": 2022,
+"cites": 259,
+"title": "Advances in High\u2010Performance Autonomous Energy and Self\u2010Powered Sensing Textiles with Novel 3D Fabric Structures",
+"type": "review",
+"venue": "Advanced Materials",
+"doi": "https://doi.org/10.1002/adma.202109355"
+},
+{
+"id": "W3004358360",
+"year": 2020,
+"cites": 256,
+"title": "Ultra-stretchable triboelectric nanogenerator as high-sensitive and self-powered electronic skins for energy harvesting and tactile sensing",
+"type": "article",
+"venue": "Nano Energy",
+"doi": "https://doi.org/10.1016/j.nanoen.2020.104546"
+},
+{
+"id": "W4247234299",
+"year": 2021,
+"cites": 255,
+"title": "Self-Powered Wearable Biosensors",
+"type": "article",
+"venue": "Accounts of Materials Research",
+"doi": "https://doi.org/10.1021/accountsmr.1c00002"
+},
+{
+"id": "W3092269888",
+"year": 2020,
+"cites": 253,
+"title": "Advances in triboelectric nanogenerators for biomedical sensing",
+"type": "review",
+"venue": "Biosensors and Bioelectronics",
+"doi": "https://doi.org/10.1016/j.bios.2020.112714"
+},
+{
+"id": "W2900552744",
+"year": 2018,
+"cites": 253,
+"title": "Self-powered electronic skin based on the triboelectric generator",
+"type": "article",
+"venue": "Nano Energy",
+"doi": "https://doi.org/10.1016/j.nanoen.2018.11.061"
+},
+{
+"id": "W4285613508",
+"year": 2022,
+"cites": 252,
+"title": "Human body IoT systems based on the triboelectrification effect: energy harvesting, sensing, interfacing and communication",
+"type": "article",
+"venue": "Energy & Environmental Science",
+"doi": "https://doi.org/10.1039/d2ee01590k"
+},
+{
+"id": "W3195437048",
+"year": 2021,
+"cites": 252,
+"title": "Green Internet of Vehicles (IoV) in the 6G Era: Toward Sustainable Vehicular Communications and Networking",
+"type": "article",
+"venue": "IEEE Transactions on Green Communications and Networking",
+"doi": "https://doi.org/10.1109/tgcn.2021.3127923"
+},
+{
+"id": "W2897303255",
+"year": 2019,
+"cites": 251,
+"title": "Intelligence Beyond the Edge: Inference on Intermittent Embedded Systems",
+"type": "conference-paper",
+"venue": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+"doi": "https://doi.org/10.1145/3297858.3304011"
+},
+{
+"id": "W4310477913",
+"year": 2022,
+"cites": 250,
+"title": "A review of single electrode triboelectric nanogenerators",
+"type": "article",
+"venue": "Nano Energy",
+"doi": "https://doi.org/10.1016/j.nanoen.2022.108043"
+},
+{
+"id": "W2808948305",
+"year": 2019,
+"cites": 249,
+"title": "Age-Minimal Transmission for Energy Harvesting Sensors With Finite Batteries: Online Policies",
+"type": "article",
+"venue": "IEEE Transactions on Information Theory",
+"doi": "https://doi.org/10.1109/tit.2019.2938969"
+},
+{
+"id": "W3013639278",
+"year": 2020,
+"cites": 248,
+"title": "AI-Based Joint Optimization of QoS and Security for 6G Energy Harvesting Internet of Things",
+"type": "article",
+"venue": "IEEE Internet of Things Journal",
+"doi": "https://doi.org/10.1109/jiot.2020.2982417"
+},
+{
+"id": "W2964151424",
+"year": 2019,
+"cites": 246,
+"title": "Maximization of wireless sensor network lifetime using solar energy harvesting for smart agriculture monitoring",
+"type": "article",
+"venue": "Ad Hoc Networks",
+"doi": "https://doi.org/10.1016/j.adhoc.2019.101966"
+},
+{
+"id": "W3165465270",
+"year": 2021,
+"cites": 244,
+"title": "40.1% Record Low\u2010Light Solar\u2010Cell Efficiency by Holistic Trap\u2010Passivation using Micrometer\u2010Thick Perovskite Film",
+"type": "article",
+"venue": "Advanced Materials",
+"doi": "https://doi.org/10.1002/adma.202100770"
+},
+{
+"id": "W2969528832",
+"year": 2019,
+"cites": 244,
+"title": "Joint Resources and Workflow Scheduling in UAV-Enabled Wirelessly-Powered MEC for IoT Systems",
+"type": "article",
+"venue": "IEEE Transactions on Vehicular Technology",
+"doi": "https://doi.org/10.1109/tvt.2019.2935877"
+},
+{
+"id": "W4390938806",
+"year": 2024,
+"cites": 242,
+"title": "RF Energy Harvesting Techniques for Battery-Less Wireless Sensing, Industry 4.0, and Internet of Things: A Review",
+"type": "article",
+"venue": "IEEE Sensors Journal",
+"doi": "https://doi.org/10.1109/jsen.2024.3352402"
+},
+{
+"id": "W3179215972",
+"year": 2021,
+"cites": 236,
+"title": "Double-network thermocells with extraordinary toughness and boosted power density for continuous heat harvesting",
+"type": "article",
+"venue": "Joule",
+"doi": "https://doi.org/10.1016/j.joule.2021.06.003"
+},
+{
+"id": "W2783673249",
+"year": 2018,
+"cites": 235,
+"title": "Distributed Laser Charging: A Wireless Power Transfer Approach",
+"type": "article",
+"venue": "IEEE Internet of Things Journal",
+"doi": "https://doi.org/10.1109/jiot.2018.2851070"
+},
+{
+"id": "W3211830154",
+"year": 2021,
+"cites": 234,
+"title": "Recent Progress in the Energy Harvesting Technology\u2014From Self-Powered Sensors to Self-Sustained IoT, and New Applications",
+"type": "review",
+"venue": "Nanomaterials",
+"doi": "https://doi.org/10.3390/nano11112975"
+},
+{
+"id": "W2931548779",
+"year": 2019,
+"cites": 232,
+"title": "BSIS: Blockchain-Based Secure Incentive Scheme for Energy Delivery in Vehicular Energy Network",
+"type": "article",
+"venue": "IEEE Transactions on Industrial Informatics",
+"doi": "https://doi.org/10.1109/tii.2019.2908497"
+},
+{
+"id": "W3167383993",
+"year": 2021,
+"cites": 230,
+"title": "Auto\u2010Switching Self\u2010Powered System for Efficient Broad\u2010Band Wind Energy Harvesting Based on Dual\u2010Rotation Shaft Triboelectric Nanogenerator",
+"type": "article",
+"venue": "Advanced Energy Materials",
+"doi": "https://doi.org/10.1002/aenm.202101194"
+},
+{
+"id": "W2936041037",
+"year": 2019,
+"cites": 230,
+"title": "Self-powered intelligent buoy system by water wave energy for sustainable and autonomous wireless sensing and data transmission",
+"type": "article",
+"venue": "Nano Energy",
+"doi": "https://doi.org/10.1016/j.nanoen.2019.04.026"
+},
+{
+"id": "W2791521867",
+"year": 2018,
+"cites": 230,
+"title": "Materials for energy harvesting: At the forefront of a new wave",
+"type": "article",
+"venue": "MRS Bulletin",
+"doi": "https://doi.org/10.1557/mrs.2018.32"
+},
+{
+"id": "W3009824020",
+"year": 2020,
+"cites": 229,
+"title": "A Framework for Agricultural Pest and Disease Monitoring Based on Internet-of-Things and Unmanned Aerial Vehicles",
+"type": "article",
+"venue": "Sensors",
+"doi": "https://doi.org/10.3390/s20051487"
+},
+{
+"id": "W3043271818",
+"year": 2020,
+"cites": 226,
+"title": "Dye-sensitized solar cells (DSSCs) as a potential photovoltaic technology for the self-powered internet of things (IoTs) applications",
+"type": "article",
+"venue": "Solar Energy",
+"doi": "https://doi.org/10.1016/j.solener.2020.07.029"
+},
+{
+"id": "W2895879715",
+"year": 2018,
+"cites": 223,
+"title": "Learning-Based Privacy-Aware Offloading for Healthcare IoT With Energy Harvesting",
+"type": "article",
+"venue": "IEEE Internet of Things Journal",
+"doi": "https://doi.org/10.1109/jiot.2018.2875926"
+},
+{
+"id": "W3129278414",
+"year": 2021,
+"cites": 222,
+"title": "Flexible nanogenerators for wearable electronic applications based on piezoelectric materials",
+"type": "article",
+"venue": "Materials Today Energy",
+"doi": "https://doi.org/10.1016/j.mtener.2021.100690"
+},
+{
+"id": "W3107165299",
+"year": 2020,
+"cites": 222,
+"title": "Rationally patterned electrode of direct-current triboelectric nanogenerators for ultrahigh effective surface charge density",
+"type": "article",
+"venue": "Nature Communications",
+"doi": "https://doi.org/10.1038/s41467-020-20045-y"
+},
+{
+"id": "W2795936428",
+"year": 2018,
+"cites": 222,
+"title": "Highly Adaptive Solid\u2013Liquid Interfacing Triboelectric Nanogenerator for Harvesting Diverse Water Wave Energy",
+"type": "article",
+"venue": "ACS Nano",
+"doi": "https://doi.org/10.1021/acsnano.7b08716"
+},
+{
+"id": "W2920829083",
+"year": 2019,
+"cites": 221,
+"title": "Recent advances in triboelectric nanogenerator based self-charging power systems",
+"type": "article",
+"venue": "Energy storage materials",
+"doi": "https://doi.org/10.1016/j.ensm.2019.03.009"
+},
+{
+"id": "W3118267135",
+"year": 2021,
+"cites": 220,
+"title": "Recent progress of organic photovoltaics for indoor energy harvesting",
+"type": "article",
+"venue": "Nano Energy",
+"doi": "https://doi.org/10.1016/j.nanoen.2021.105770"
+},
+{
+"id": "W3087189867",
+"year": 2020,
+"cites": 220,
+"title": "Energy harvesting in wireless sensor networks: A taxonomic survey",
+"type": "article",
+"venue": "International Journal of Energy Research",
+"doi": "https://doi.org/10.1002/er.5816"
+},
+{
+"id": "W3095332521",
+"year": 2020,
+"cites": 219,
+"title": "Smart Irrigation System for Precision Agriculture\u2014The AREThOU5A IoT Platform",
+"type": "article",
+"venue": "IEEE Sensors Journal",
+"doi": "https://doi.org/10.1109/jsen.2020.3033526"
+},
+{
+"id": "W3088520091",
+"year": 2020,
+"cites": 219,
+"title": "Triboelectric Nanogenerator Network Integrated with Charge Excitation Circuit for Effective Water Wave Energy Harvesting",
+"type": "article",
+"venue": "Advanced Energy Materials",
+"doi": "https://doi.org/10.1002/aenm.202002123"
+},
+{
+"id": "W3135494485",
+"year": 2021,
+"cites": 216,
+"title": "Forest 4.0: Digitalization of forest using the Internet of Things (IoT)",
+"type": "article",
+"venue": "Journal of King Saud University - Computer and Information Sciences",
+"doi": "https://doi.org/10.1016/j.jksuci.2021.02.009"
+},
+{
+"id": "W2970376396",
+"year": 2019,
+"cites": 216,
+"title": "Tailoring Triple\u2010Anion Perovskite Material for Indoor Light Harvesting with Restrained Halide Segregation and Record High Efficiency Beyond 36%",
+"type": "article",
+"venue": "Advanced Energy Materials",
+"doi": "https://doi.org/10.1002/aenm.201901980"
+},
+{
+"id": "W2946272702",
+"year": 2019,
+"cites": 216,
+"title": "Towards optimized triboelectric nanogenerators",
+"type": "article",
+"venue": "Nano Energy",
+"doi": "https://doi.org/10.1016/j.nanoen.2019.05.057"
+},
+{
+"id": "W4321611307",
+"year": 2023,
+"cites": 211,
+"title": "Advances in triboelectric nanogenerator technology\u2014applications in self-powered sensors, Internet of things, biomedicine, and blue energy",
+"type": "article",
+"venue": "Advanced Composites and Hybrid Materials",
+"doi": "https://doi.org/10.1007/s42114-023-00632-5"
+},
+{
+"id": "W4317528923",
+"year": 2023,
+"cites": 211,
+"title": "Internet of Things in aquaculture: A review of the challenges and potential solutions based on current and future trends",
+"type": "article",
+"venue": "Smart Agricultural Technology",
+"doi": "https://doi.org/10.1016/j.atech.2023.100187"
+},
+{
+"id": "W3011373966",
+"year": 2020,
+"cites": 211,
+"title": "Wireless technologies for smart agricultural monitoring using internet of things devices with energy harvesting capabilities",
+"type": "article",
+"venue": "Computers and Electronics in Agriculture",
+"doi": "https://doi.org/10.1016/j.compag.2020.105338"
+},
+{
+"id": "W2986594548",
+"year": 2019,
+"cites": 211,
+"title": "A linear-to-rotary hybrid nanogenerator for high-performance wearable biomechanical energy harvesting",
+"type": "article",
+"venue": "Nano Energy",
+"doi": "https://doi.org/10.1016/j.nanoen.2019.104235"
+},
+{
+"id": "W2921958312",
+"year": 2019,
+"cites": 206,
+"title": "Toward Green IoT: Energy Solutions and Key Challenges",
+"type": "article",
+"venue": "IEEE Communications Magazine",
+"doi": "https://doi.org/10.1109/mcom.2019.1800175"
+},
+{
+"id": "W2901868364",
+"year": 2018,
+"cites": 203,
+"title": "A brief review of sound energy harvesting",
+"type": "article",
+"venue": "Nano Energy",
+"doi": "https://doi.org/10.1016/j.nanoen.2018.11.036"
+},
+{
+"id": "W4313555872",
+"year": 2023,
+"cites": 201,
+"title": "Next-Generation IoT Devices: Sustainable Eco-Friendly Manufacturing, Energy Harvesting, and Wireless Connectivity",
+"type": "article",
+"venue": "IEEE Journal of Microwaves",
+"doi": "https://doi.org/10.1109/jmw.2022.3228683"
+},
+{
+"id": "W3156920854",
+"year": 2021,
+"cites": 201,
+"title": "Wireless Self-Powered High-Performance Integrated Nanostructured-Gas-Sensor Network for Future Smart Homes",
+"type": "article",
+"venue": "ACS Nano",
+"doi": "https://doi.org/10.1021/acsnano.1c01256"
+},
+{
+"id": "W2968876476",
+"year": 2019,
+"cites": 201,
+"title": "Performance Enhancement of Flexible Piezoelectric Nanogenerator via Doping and Rational 3D Structure Design For Self\u2010Powered Mechanosensational System",
+"type": "article",
+"venue": "Advanced Functional Materials",
+"doi": "https://doi.org/10.1002/adfm.201904259"
+},
+{
+"id": "W2906623207",
+"year": 2018,
+"cites": 201,
+"title": "RF energy harvesting systems: An overview and design issues",
+"type": "article",
+"venue": "International Journal of RF and Microwave Computer-Aided Engineering",
+"doi": "https://doi.org/10.1002/mmce.21633"
+},
+{
+"id": "W3008507881",
+"year": 2020,
+"cites": 200,
+"title": "Environmental energy harvesting based on triboelectric nanogenerators",
+"type": "article",
+"venue": "Nanotechnology",
+"doi": "https://doi.org/10.1088/1361-6528/ab793e"
+},
+{
+"id": "W3026727867",
+"year": 2020,
+"cites": 199,
+"title": "Natural wood-based triboelectric nanogenerator as self-powered sensing for smart homes and floors",
+"type": "article",
+"venue": "Nano Energy",
+"doi": "https://doi.org/10.1016/j.nanoen.2020.104957"
+},
+{
+"id": "W2914082395",
+"year": 2019,
+"cites": 199,
+"title": "Review of Power Conversion and Energy Management for Low-Power, Low-Voltage Energy Harvesting Powered Wireless Sensors",
+"type": "article",
+"venue": "IEEE Transactions on Power Electronics",
+"doi": "https://doi.org/10.1109/tpel.2019.2894465"
+},
+{
+"id": "W3120487332",
+"year": 2021,
+"cites": 198,
+"title": "History and Innovation of Wireless Power Transfer via Microwaves",
+"type": "article",
+"venue": "IEEE Journal of Microwaves",
+"doi": "https://doi.org/10.1109/jmw.2020.3030896"
+},
+{
+"id": "W2974198651",
+"year": 2019,
+"cites": 197,
+"title": "Radio Frequency Identification and Sensing Techniques and Their Applications\u2014A Review of the State-of-the-Art",
+"type": "review",
+"venue": "Sensors",
+"doi": "https://doi.org/10.3390/s19184012"
+},
+{
+"id": "W2913613882",
+"year": 2019,
+"cites": 196,
+"title": "A Survey on Simultaneous Wireless Information and Power Transfer With Cooperative Relay and Future Challenges",
+"type": "article",
+"venue": "IEEE Access",
+"doi": "https://doi.org/10.1109/access.2019.2895645"
+},
+{
+"id": "W3195911184",
+"year": 2021,
+"cites": 195,
+"title": "Optimizing Computation Offloading in Satellite-UAV-Served 6G IoT: A Deep Learning Approach",
+"type": "article",
+"venue": "IEEE Network",
+"doi": "https://doi.org/10.1109/mnet.011.2100097"
+},
+{
+"id": "W4295789114",
+"year": 2022,
+"cites": 192,
+"title": "Energy Consumption Minimization for Data Collection From Wirelessly-Powered IoT Sensors: Session-Specific Optimal Design With DRL",
+"type": "article",
+"venue": "IEEE Sensors Journal",
+"doi": "https://doi.org/10.1109/jsen.2022.3205017"
+},
+{
+"id": "W3137187488",
+"year": 2021,
+"cites": 192,
+"title": "Recent advances and challenges for water evaporation-induced electricity toward applications",
+"type": "article",
+"venue": "Nano Energy",
+"doi": "https://doi.org/10.1016/j.nanoen.2021.105979"
+},
+{
+"id": "W3162756327",
+"year": 2021,
+"cites": 191,
+"title": "Fully Fabric-Based Triboelectric Nanogenerators as Self-Powered Human\u2013Machine Interactive Keyboards",
+"type": "article",
+"venue": "Nano-Micro Letters",
+"doi": "https://doi.org/10.1007/s40820-021-00621-7"
+},
+{
+"id": "W3158234643",
+"year": 2021,
+"cites": 190,
+"title": "Lead-free ferroelectric materials: Prospective applications",
+"type": "article",
+"venue": "Journal of materials research/Pratt's guide to venture capital sources",
+"doi": "https://doi.org/10.1557/s43578-021-00180-y"
+},
+{
+"id": "W3208074829",
+"year": 2021,
+"cites": 188,
+"title": "A Survey on Mobility in Wireless Sensor Networks",
+"type": "article",
+"venue": "Ad Hoc Networks",
+"doi": "https://doi.org/10.1016/j.adhoc.2021.102726"
+},
+{
+"id": "W3112079652",
+"year": 2020,
+"cites": 188,
+"title": "Recent Advances in 2D MXene Integrated Smart-Textile Interfaces for Multifunctional Applications",
+"type": "article",
+"venue": "Chemistry of Materials",
+"doi": "https://doi.org/10.1021/acs.chemmater.0c03392"
+},
+{
+"id": "W3093966572",
+"year": 2020,
+"cites": 186,
+"title": "Ultrahigh performance polyvinylpyrrolidone/Ag2Se composite thermoelectric film for flexible energy harvesting",
+"type": "article",
+"venue": "Nano Energy",
+"doi": "https://doi.org/10.1016/j.nanoen.2020.105488"
+},
+{
+"id": "W4393065864",
+"year": 2024,
+"cites": 184,
+"title": "Wireless Power Transfer Technologies, Applications, and Future Trends: A Review",
+"type": "article",
+"venue": "IEEE Transactions on Sustainable Computing",
+"doi": "https://doi.org/10.1109/tsusc.2024.3380607"
+},
+{
+"id": "W3206043735",
+"year": 2021,
+"cites": 184,
+"title": "Fabric\u2010Assisted MXene/Silicone Nanocomposite\u2010Based Triboelectric Nanogenerators for Self\u2010Powered Sensors and Wearable Electronics",
+"type": "article",
+"venue": "Advanced Functional Materials",
+"doi": "https://doi.org/10.1002/adfm.202107143"
+},
+{
+"id": "W2793719048",
+"year": 2018,
+"cites": 183,
+"title": "Multiband Ambient RF Energy Harvesting Circuit Design for Enabling Batteryless Sensors and IoT",
+"type": "article",
+"venue": "IEEE Internet of Things Journal",
+"doi": "https://doi.org/10.1109/jiot.2018.2813162"
+},
+{
+"id": "W4401276381",
+"year": 2024,
+"cites": 182,
+"title": "Ocean wave energy harvesting with high energy density and self-powered monitoring system",
+"type": "article",
+"venue": "Nature Communications",
+"doi": "https://doi.org/10.1038/s41467-024-50926-5"
+},
+{
+"id": "W4399210990",
+"year": 2024,
+"cites": 182,
+"title": "Gel-Based Triboelectric Nanogenerators for Flexible Sensing: Principles, Properties, and Applications",
+"type": "review",
+"venue": "Nano-Micro Letters",
+"doi": "https://doi.org/10.1007/s40820-024-01432-2"
+},
+{
+"id": "W2995668883",
+"year": 2019,
+"cites": 182,
+"title": "A universal and passive power management circuit with high efficiency for pulsed triboelectric nanogenerator",
+"type": "article",
+"venue": "Nano Energy",
+"doi": "https://doi.org/10.1016/j.nanoen.2019.104372"
+},
+{
+"id": "W3168888639",
+"year": 2021,
+"cites": 181,
+"title": "Breeze-Wind-Energy-Powered Autonomous Wireless Anemometer Based on Rolling Contact-Electrification",
+"type": "article",
+"venue": "ACS Energy Letters",
+"doi": "https://doi.org/10.1021/acsenergylett.1c00704"
+},
+{
+"id": "W2807981967",
+"year": 2018,
+"cites": 181,
+"title": "A Low-Power Wide-Area Network Information Monitoring System by Combining NB-IoT and LoRa",
+"type": "article",
+"venue": "IEEE Internet of Things Journal",
+"doi": "https://doi.org/10.1109/jiot.2018.2847702"
+},
+{
+"id": "W2893414029",
+"year": 2018,
+"cites": 180,
+"title": "The self-powered CO2 gas sensor based on gas discharge induced by triboelectric nanogenerator",
+"type": "article",
+"venue": "Nano Energy",
+"doi": "https://doi.org/10.1016/j.nanoen.2018.09.057"
+},
+{
+"id": "W4360982616",
+"year": 2023,
+"cites": 177,
+"title": "Fabrication of Advanced Cellulosic Triboelectric Materials via Dielectric Modulation",
+"type": "review",
+"venue": "Advanced Science",
+"doi": "https://doi.org/10.1002/advs.202206243"
+},
+{
+"id": "W3160920078",
+"year": 2021,
+"cites": 177,
+"title": "Data Collection in MI-Assisted Wireless Powered Underground Sensor Networks: Directions, Recent Advances, and Challenges",
+"type": "article",
+"venue": "IEEE Communications Magazine",
+"doi": "https://doi.org/10.1109/mcom.001.2000921"
+},
+{
+"id": "W4410582831",
+"year": 2025,
+"cites": 176,
+"title": "Wireless Sensor Networks: From Fundamentals and Applications to Innovations and Future Trends",
+"type": "article",
+"venue": "IEEE Access",
+"doi": "https://doi.org/10.1109/access.2025.3572328"
+},
+{
+"id": "W4291237399",
+"year": 2022,
+"cites": 176,
+"title": "All\u2010Solid\u2010State Thin Film Lithium/Lithium\u2010Ion Microbatteries for Powering the Internet of Things",
+"type": "review",
+"venue": "Advanced Materials",
+"doi": "https://doi.org/10.1002/adma.202200538"
+},
+{
+"id": "W4297874889",
+"year": 2022,
+"cites": 176,
+"title": "High-Performance Flexible Piezoelectric Nanogenerator Based on Electrospun PVDF-BaTiO 3 Nanofibers for Self-Powered Vibration Sensing Applications",
+"type": "article",
+"venue": "ACS Applied Materials & Interfaces",
+"doi": "https://doi.org/10.1021/acsami.2c07911"
+},
+{
+"id": "W3100601320",
+"year": 2020,
+"cites": 175,
+"title": "Challenges in Resource-Constrained IoT Devices: Energy and Communication as Critical Success Factors for Future IoT Deployment",
+"type": "review",
+"venue": "Sensors",
+"doi": "https://doi.org/10.3390/s20226420"
+},
+{
+"id": "W7217903914",
+"year": 2025,
+"cites": 174,
+"title": "VLSI-Integrated Energy Harvesting Architectures for Battery-Free IoT Edge Systems",
+"type": "article",
+"venue": "Journal of Electronics Design and Technology",
+"doi": null
+},
+{
+"id": "W3081446155",
+"year": 2020,
+"cites": 174,
+"title": "Enhancing energy harvesting in low-frequency rotational motion by a quad-stable energy harvester with time-varying potential wells",
+"type": "article",
+"venue": "Mechanical Systems and Signal Processing",
+"doi": "https://doi.org/10.1016/j.ymssp.2020.107167"
+},
+{
+"id": "W2947518122",
+"year": 2019,
+"cites": 174,
+"title": "Self\u2010Powered Bio\u2010Inspired Spider\u2010Net\u2010Coding Interface Using Single\u2010Electrode Triboelectric Nanogenerator",
+"type": "article",
+"venue": "Advanced Science",
+"doi": "https://doi.org/10.1002/advs.201900617"
+},
+{
+"id": "W4317356512",
+"year": 2023,
+"cites": 173,
+"title": "Mechanical intelligent wave energy harvesting and self-powered marine environment monitoring",
+"type": "article",
+"venue": "Nano Energy",
+"doi": "https://doi.org/10.1016/j.nanoen.2023.108222"
+},
+{
+"id": "W3164470216",
+"year": 2021,
+"cites": 172,
+"title": "A Photovoltaic Self\u2010Powered Gas Sensor Based on All\u2010Dry Transferred MoS2/GaSe Heterojunction for ppb\u2010Level NO2 Sensing at Room Temperature",
+"type": "article",
+"venue": "Advanced Science",
+"doi": "https://doi.org/10.1002/advs.202100472"
+},
+{
+"id": "W4386113723",
+"year": 2023,
+"cites": 171,
+"title": "Backscatter Communication Meets Practical Battery-Free Internet of Things: A Survey and Outlook",
+"type": "article",
+"venue": "IEEE Communications Surveys & Tutorials",
+"doi": "https://doi.org/10.1109/comst.2023.3278239"
+},
+{
+"id": "W3034884760",
+"year": 2020,
+"cites": 170,
+"title": "Indoor Thin\u2010Film Photovoltaics: Progress and Challenges",
+"type": "article",
+"venue": "Advanced Energy Materials",
+"doi": "https://doi.org/10.1002/aenm.202000641"
+},
+{
+"id": "W4366334395",
+"year": 2023,
+"cites": 169,
+"title": "Recent Advancements in IoT Implementation for Environmental, Safety, and Production Monitoring in Underground Mines",
+"type": "article",
+"venue": "IEEE Internet of Things Journal",
+"doi": "https://doi.org/10.1109/jiot.2023.3267828"
+},
+{
+"id": "W4313197670",
+"year": 2022,
+"cites": 169,
+"title": "Wirelessly powered large-area electronics for the Internet of Things",
+"type": "article",
+"venue": "Nature Electronics",
+"doi": "https://doi.org/10.1038/s41928-022-00898-5"
+},
+{
+"id": "W4220940494",
+"year": 2022,
+"cites": 169,
+"title": "Toward a New Era of Sustainable Energy: Advanced Triboelectric Nanogenerator for Harvesting High Entropy Energy",
+"type": "review",
+"venue": "Small",
+"doi": "https://doi.org/10.1002/smll.202107034"
+},
+{
+"id": "W2903879234",
+"year": 2019,
+"cites": 169,
+"title": "Average Age of Information in Wireless Powered Sensor Networks",
+"type": "article",
+"venue": "IEEE Wireless Communications Letters",
+"doi": "https://doi.org/10.1109/lwc.2018.2890605"
+},
+{
+"id": "W3195890996",
+"year": 2021,
+"cites": 168,
+"title": "A Motion Capturing and Energy Harvesting Hybridized Lower\u2010Limb System for Rehabilitation and Sports Applications",
+"type": "article",
+"venue": "Advanced Science",
+"doi": "https://doi.org/10.1002/advs.202101834"
+},
+{
+"id": "W3183244081",
+"year": 2021,
+"cites": 168,
+"title": "Artificial Intelligence-Enabled Caregiving Walking Stick Powered by Ultra-Low-Frequency Human Motion",
+"type": "article",
+"venue": "ACS Nano",
+"doi": "https://doi.org/10.1021/acsnano.1c04464"
+},
+{
+"id": "W2889960731",
+"year": 2018,
+"cites": 168,
+"title": "A uW Backscatter-Morse-Leaf Sensor for Low-Power Agricultural Wireless Sensor Networks",
+"type": "article",
+"venue": "IEEE Sensors Journal",
+"doi": "https://doi.org/10.1109/jsen.2018.2861431"
+},
+{
+"id": "W4220739364",
+"year": 2022,
+"cites": 167,
+"title": "Siloxene/PVDF Composite Nanofibrous Membrane for High\u2010Performance Triboelectric Nanogenerator and Self\u2010Powered Static and Dynamic Pressure Sensing Applications",
+"type": "article",
+"venue": "Advanced Functional Materials",
+"doi": "https://doi.org/10.1002/adfm.202202145"
+},
+{
+"id": "W3124032351",
+"year": 2021,
+"cites": 167,
+"title": "Fully printed origami thermoelectric generators for energy-harvesting",
+"type": "article",
+"venue": "npj Flexible Electronics",
+"doi": "https://doi.org/10.1038/s41528-020-00098-1"
+},
+{
+"id": "W3091828978",
+"year": 2020,
+"cites": 166,
+"title": "Smart Insole for Robust Wearable Biomechanical Energy Harvesting in Harsh Environments",
+"type": "article",
+"venue": "ACS Nano",
+"doi": "https://doi.org/10.1021/acsnano.0c06949"
+},
+{
+"id": "W2969204160",
+"year": 2019,
+"cites": 166,
+"title": "Renewable energy harvesting and absorbing via multi-scale metamaterial systems for Internet of things",
+"type": "article",
+"venue": "Applied Energy",
+"doi": "https://doi.org/10.1016/j.apenergy.2019.113717"
+},
+{
+"id": "W3118776363",
+"year": 2021,
+"cites": 165,
+"title": "Multifunctional Coaxial Energy Fiber toward Energy Harvesting, Storage, and Utilization",
+"type": "article",
+"venue": "ACS Nano",
+"doi": "https://doi.org/10.1021/acsnano.0c09146"
+},
+{
+"id": "W2899616185",
+"year": 2018,
+"cites": 165,
+"title": "A Survey of NFC Sensors Based on Energy Harvesting for IoT Applications",
+"type": "review",
+"venue": "Sensors",
+"doi": "https://doi.org/10.3390/s18113746"
+},
+{
+"id": "W2789697631",
+"year": 2018,
+"cites": 165,
+"title": "A human locomotion inspired hybrid nanogenerator for wrist-wearable electronic device and sensor applications",
+"type": "article",
+"venue": "Nano Energy",
+"doi": "https://doi.org/10.1016/j.nanoen.2018.02.033"
+},
+{
+"id": "W3137993227",
+"year": 2021,
+"cites": 164,
+"title": "Indoor photovoltaics, The Next Big Trend in solution\u2010processed solar cells",
+"type": "article",
+"venue": "InfoMat",
+"doi": "https://doi.org/10.1002/inf2.12180"
+},
+{
+"id": "W3118250298",
+"year": 2021,
+"cites": 164,
+"title": "Energy-Aware System Design for Autonomous Wireless Sensor Nodes: A Comprehensive Review",
+"type": "review",
+"venue": "Sensors",
+"doi": "https://doi.org/10.3390/s21020548"
+},
+{
+"id": "W3044646150",
+"year": 2020,
+"cites": 164,
+"title": "Advances in chemical sensing technology for enabling the next-generation self-sustainable integrated wearable system in the IoT era",
+"type": "article",
+"venue": "Nano Energy",
+"doi": "https://doi.org/10.1016/j.nanoen.2020.105155"
+},
+{
+"id": "W2797629434",
+"year": 2018,
+"cites": 164,
+"title": "Convergence of IoT and product lifecycle management in medical health care",
+"type": "article",
+"venue": "Future Generation Computer Systems",
+"doi": "https://doi.org/10.1016/j.future.2018.03.052"
+},
+{
+"id": "W4282982043",
+"year": 2022,
+"cites": 163,
+"title": "Deep Learning Assisted Body Area Triboelectric Hydrogel Sensor Network for Infant Care",
+"type": "article",
+"venue": "Advanced Functional Materials",
+"doi": "https://doi.org/10.1002/adfm.202204803"
+},
+{
+"id": "W2782927636",
+"year": 2018,
+"cites": 163,
+"title": "Distributed Wireless Power Transfer System for Internet of Things Devices",
+"type": "article",
+"venue": "IEEE Internet of Things Journal",
+"doi": "https://doi.org/10.1109/jiot.2018.2790578"
+},
+{
+"id": "W3163755028",
+"year": 2021,
+"cites": 162,
+"title": "Internet of Things 2.0: Concepts, Applications, and Future Directions",
+"type": "article",
+"venue": "IEEE Access",
+"doi": "https://doi.org/10.1109/access.2021.3078549"
+},
+{
+"id": "W2918610559",
+"year": 2018,
+"cites": 162,
+"title": "Multisource Energy Harvesting System for a Wireless Sensor Network Node in the Field Environment",
+"type": "article",
+"venue": "IEEE Internet of Things Journal",
+"doi": "https://doi.org/10.1109/jiot.2018.2865431"
+},
+{
+"id": "W3189642105",
+"year": 2022,
+"cites": 161,
+"title": "RIS-Assisted UAV Communications for IoT With Wireless Power Transfer Using Deep Reinforcement Learning",
+"type": "article",
+"venue": "IEEE Journal of Selected Topics in Signal Processing",
+"doi": "https://doi.org/10.1109/jstsp.2022.3172587"
+},
+{
+"id": "W4212907610",
+"year": 2022,
+"cites": 161,
+"title": "Multi\u2010Parameter Optimized Triboelectric Nanogenerator Based Self\u2010Powered Sensor Network for Broadband Aeolian Vibration Online\u2010Monitoring of Transmission Lines",
+"type": "article",
+"venue": "Advanced Energy Materials",
+"doi": "https://doi.org/10.1002/aenm.202103654"
+},
+{
+"id": "W3133703972",
+"year": 2021,
+"cites": 161,
+"title": "Triboelectric Nanogenerators and Hybridized Systems for Enabling Next-Generation IoT Applications",
+"type": "review",
+"venue": "Research",
+"doi": "https://doi.org/10.34133/2021/6849171"
+},
+{
+"id": "W2922582638",
+"year": 2019,
+"cites": 161,
+"title": "Performance Analysis of UAV Relay Assisted IoT Communication Network Enhanced With Energy Harvesting",
+"type": "article",
+"venue": "IEEE Access",
+"doi": "https://doi.org/10.1109/access.2019.2906088"
+},
+{
+"id": "W4210962751",
+"year": 2022,
+"cites": 160,
+"title": "Flexible Wood-Based Triboelectric Self-Powered Smart Home System",
+"type": "article",
+"venue": "ACS Nano",
+"doi": "https://doi.org/10.1021/acsnano.1c11587"
+},
+{
+"id": "W2986578404",
+"year": 2019,
+"cites": 160,
+"title": "Battery-free short-range self-powered wireless sensor network (SS-WSN) using TENG based direct sensory transmission (TDST) mechanism",
+"type": "article",
+"venue": "Nano Energy",
+"doi": "https://doi.org/10.1016/j.nanoen.2019.104266"
+},
+{
+"id": "W2963083073",
+"year": 2018,
+"cites": 160,
+"title": "Reinforcement Learning-Based Multiaccess Control and Battery Prediction With Energy Harvesting in IoT Systems",
+"type": "article",
+"venue": "IEEE Internet of Things Journal",
+"doi": "https://doi.org/10.1109/jiot.2018.2872440"
+},
+{
+"id": "W3201907640",
+"year": 2021,
+"cites": 159,
+"title": "An Ultrarobust and High\u2010Performance Rotational Hydrodynamic Triboelectric Nanogenerator Enabled by Automatic Mode Switching and Charge Excitation",
+"type": "article",
+"venue": "Advanced Materials",
+"doi": "https://doi.org/10.1002/adma.202105882"
+},
+{
+"id": "W2990389401",
+"year": 2019,
+"cites": 159,
+"title": "Triboelectric-electromagnetic hybrid nanogenerator driven by wind for self-powered wireless transmission in Internet of Things and self-powered wind speed sensor",
+"type": "article",
+"venue": "Nano Energy",
+"doi": "https://doi.org/10.1016/j.nanoen.2019.104319"
+}
+]

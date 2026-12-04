@@ -1,0 +1,142 @@
+n,id,year,title,decision (include/exclude),exclusion code (E1-E5),note
+16,W2796164071,2018,Adaptive LINE-P: An Adaptive Linear Energy Prediction Model for Wireless Sensor Network Nodes,include,,
+19,W2786698271,2018,Age-Minimal Online Policies for Energy Harvesting Sensors with Incremental Battery Recharges,include,,
+31,W2944341345,2018,Design and Implementation of an Ultra-Low Power Wake-up Radio for Wireless IoT Devices,exclude,E3,low-power wake-up radio; harvesting only named as a beneficiary; no full text - title/abstract only
+36,W2941471833,2018,ENERGY HARVESTING TECHNIQUES IN WIRELESS SENSOR NETWORKS,include,,
+46,W2910913198,2018,Energy harvesting for IoT road monitoring systems,include,,
+47,W2885790859,2018,Energy neutral operation of vibration energy-harvesting sensor networks for bridge applications,include,,
+49,W2904010644,2018,Exploiting Security Vulnerabilities in Intermittent Computing,include,,security of intermittent computing - security not listed in I2; included under battery-free theme; no full text - title/abstract only
+52,W2901073554,2018,"Hybrid, Multi-Source, and Integrated Energy Harvesters",include,,materials-journal mini-review but covers harvester-sensor integration (borderline E1)
+55,W2898005495,2018,LBRP : A Resilient Energy Harvesting Noise Aware Routing Protocol for Under Water Sensor Networks (UWSNS),exclude,E3,harvesting in title only; abstract is generic energy-efficient underwater routing - check full text
+57,W2803272884,2018,Leveraging Energy Harvesting and Wake-Up Receivers for Long-Term Wireless Sensor Networks,include,,
+63,W2781924384,2018,Max-SNR Opportunistic Routing for Large-Scale Energy Harvesting Sensor Networks,include,,no full text - title/abstract only
+73,W2794601531,2018,Protocols for Wireless Sensor Networks: A Survey,include,,general WSN protocol survey; includes EH MAC section; no full text - title/abstract only
+76,W2782935052,2018,RF Energy Harvesting and Transfer in Cognitive Radio Sensor Networks: Opportunities and Challenges,include,,no full text - title/abstract only
+91,W2920109062,2018,THERMAL ENERGY HARVESTING IN WIRELESS SENSOR NODES USED FOR CONDITION MONITORING,include,,
+104,W2948396311,2019,A Self-Powered PMFC-Based Wireless Sensor Node for Smart City Applications,include,,no full text - title/abstract only
+114,W2989996871,2019,Adaptive MAC Protocol for Solar Energy Harvesting Based Wireless Sensor Networks in Agriculture,include,,no full text - title/abstract only
+117,W2969270394,2019,Ambient Backscatter-Assisted Wireless-Powered Relaying,include,,
+126,W2929834255,2019,Capacity over capacitance for reliable energy harvesting sensors,include,,
+130,W2981953796,2019,Dataset: Tracing Indoor Solar Harvesting,include,,
+164,W2973753830,2019,MLMAC-HEAP: A Multi-Layer MAC Protocol for Wireless Sensor Networks Powered by Ambient Energy Harvesting,include,,no full text - title/abstract only
+168,W2931375225,2019,Microbial fuel cell–based self‐powered biosensor for environment monitoring in IoT cloud framework,include,,no full text - title/abstract only
+176,W2982538683,2019,On the Stability of a Hardware Compensation Mechanism for Embedded Energy Harvesting Emulators,include,,no full text - title/abstract only
+178,W2991635737,2019,Optimal Energy-Delay Scheduling for Energy-Harvesting WSNs With Interference Channel via Negatively Correlated Search,include,,no full text - title/abstract only
+191,W2917892872,2019,Reinforcement Learning to Minimize Age of Information with an Energy Harvesting Sensor with HARQ and Sensing Cost,include,,
+192,W2989723359,2019,Reinforcement-Learning Approach Guidelines for Energy Management,include,,
+194,W2964306276,2019,Review of Simultaneous Wireless Information and Power Transfer in Wireless Sensor Networks,include,,no full text - title/abstract only
+201,W3005567918,2019,Solar Energy Harvesting in Wireless Sensor Networks: A Survey,include,,no full text - title/abstract only
+216,W3013026742,2020,A Novel Distributed CDS Algorithm for Extending Lifetime of WSNs With Solar Energy Harvester Nodes for Smart Agriculture Applications,include,,no full text - title/abstract only
+228,W2883087722,2020,Accelerated Structure-Aware Reinforcement Learning for Delay-Sensitive Energy Harvesting Wireless Sensors,include,,
+229,W3098080816,2020,Achievable Rate of Multi-Antenna WSRNs with EH Constraint in the presence of a Jammer,include,,
+230,W3200302009,2020,Adaptive Energy Management by Reinforcement Learning in Cluster-based Solar powered WSNs,include,,no full text - title/abstract only
+241,W3081345078,2020,Batteryless LoRaWAN Communications Using Energy Harvesting: Modeling and Characterization,include,,
+244,W3008266721,2020,Continuous Sensing on Intermittent Power,include,,no full text - title/abstract only
+258,W3006364168,2020,Energy Management in a Multi-Source Energy Harvesting IoT System,include,,no full text - title/abstract only
+266,W3087818652,2020,Energy-Efficient LoRaWAN for Industry 4.0 Applications,include,,
+270,W3097218653,2020,Fast and Energy-Efficient State Checkpointing for Intermittent Computing,include,,no full text - title/abstract only
+275,W3109572660,2020,Impact of Varying Radio Power Density on Wireless Communications of RF Energy Harvesting Systems,include,,no full text - title/abstract only
+279,W3113651339,2020,Low Power LoRaWAN Node Based on FRAM Microcontroller,exclude,E3,FRAM LoRaWAN node power measurements; no harvesting evaluated
+289,W3014490719,2020,On the Outage Performance of Ambient Backscatter Communications,include,,
+302,W3120333128,2020,Reinforcement Learning for Power Management of Batteryless Sensing Systems,include,,no full text - title/abstract only
+307,W3044228694,2020,Routing in Energy Harvesting Wireless Sensor Networks With Dual Alternative Batteries,include,,no full text - title/abstract only
+308,W3109189608,2020,Self-Powered 6LoWPAN Sensor Node for Green IoT Edge Devices,include,,
+316,W3010948937,2020,Time-sensitive Intermittent Computing Meets Legacy Software,include,,no full text - title/abstract only
+317,W3108253235,2020,Towards checkpoint placement for dynamic memory allocation in intermittent computing,include,,no full text - title/abstract only
+330,W3157699953,2021,A Comprehensive Review on Energy Harvesting Integration in IoT Systems from MAC Layer Perspective: Challenges and Opportunities,include,,
+335,W3216237862,2021,A Novel Dual-band Ambient RF Energy Harvesting System for Autonomous Wireless Sensor Node Application,include,,no full text - title/abstract only
+338,W3154779222,2021,A Review of Energy Harvesting in Localization for Wireless Sensor Node Tracking,include,,no full text - title/abstract only
+342,W3169910287,2021,A mobility‐aware cluster‐based MAC protocol for radio‐ frequency energy harvesting cognitive wireless sensor networks,include,,
+348,W3177101833,2021,Age of Information of Dual-Sensor Information Update System With HARQ Chase Combining and Energy Harvesting Diversity,include,,no full text - title/abstract only
+351,W3188279781,2021,An Autonomous Wireless Sensor Node Based on Hybrid RF Solar Energy Harvesting,include,,no full text - title/abstract only
+379,W3138969750,2021,Energy Harvesting in Nanosystems: Powering the Next Generation of the Internet of Things,include,,nanosystem harvesting survey for IoT (borderline E1)
+387,W3212677598,2021,Event Distortion-Based Clustering Algorithm for Energy Harvesting Wireless Sensor Networks,include,,no full text - title/abstract only
+398,W3184945605,2021,Joint Deployment Strategy of Battery-Free Sensor Networks with Coverage Guarantee,include,,no full text - title/abstract only
+403,W3134960444,2021,Leveraging triboelectric nanogenerators for bioengineering,exclude,E1,TENG device/materials review for body sensing; no node/network; no full text - title/abstract only
+405,W3189991175,2021,Link Scheduling in Rechargeable Wireless Sensor Networks with a Dual-Battery System,include,,no full text - title/abstract only
+413,W3187098993,2021,On Flow Reliability in Energy Harvesting Wireless Sensor Networks,include,,no full text - title/abstract only
+414,W3166214794,2021,Optimal Energy-Aware Task Scheduling for Batteryless IoT Devices,include,,
+415,W3182486628,2021,Optimal Power Management for Energy Harvesting Systems with A Backup Power Source,include,,no full text - title/abstract only
+417,W3180008268,2021,Performance Evaluation of Relay Assisted Wireless Powered Network over Fluctuating Two Ray Fading Channel with Diversity Reception,include,,no abstract; wireless-powered relay network - confirm sensor/IoT context; no full text - title/abstract only
+420,W4210642890,2021,Power Usage of Energy Harvesting Sensors with a Drone Sink: A Reinforcement Learning Based Approach,include,,no full text - title/abstract only
+430,W3201191549,2021,Secure Transmission for Energy-Harvesting Sensor Networks With a Buffer-Aided Sink Node,include,,no full text - title/abstract only
+433,W3118664282,2021,Sensors for Structural Health Monitoring of Agricultural Structures,exclude,E3,SHM sensor review; harvesting not a focus
+435,W3215105287,2021,Simultaneous Wireless Information and Power Transfer in a Network of On-body and Implantable Sensors With Temperature Constraint and Intelligent Channel Prediction,include,,no full text - title/abstract only
+439,W3164514091,2021,Survey of Energy Harvesting Technologies for Wireless Sensor Networks,include,,
+447,W3182543429,2021,UAV-Aided Wireless Power Transfer and Data Collection in Rician Fading,include,,
+459,W4213087966,2022,A Novel Adaptive Cluster Based Routing Protocol for Energy-Harvesting Wireless Sensor Networks,include,,
+478,W4285132705,2022,An Energy-Aware Task Scheduler for Energy-Harvesting Batteryless IoT Devices,include,,
+480,W4312530467,2022,An Opportunistic Routing for Energy-Harvesting Wireless Sensor Networks With Dynamic Transmission Power and Duty Cycle,include,,no full text - title/abstract only
+483,W4213236409,2022,Analysis of Energy Harvesting Techniques for Wireless Sensor Networks Deployment Scenarios,include,,no full text - title/abstract only
+489,W4312547846,2022,Battery-Less LoRaWAN Network using Energy Harvesting: Improving Network Throughput,include,,no full text - title/abstract only
+506,W4293052987,2022,Evaluation of the end-to-end response times in an energy harvesting wireless sensor network using a receiver-initiated MAC protocol,include,,
+507,W4210454173,2022,Grapevine Downy Mildew Warning System Based on NB-IoT and Energy Harvesting Technology,include,,no full text - title/abstract only
+509,W4293731088,2022,Intelligent Trajectory Design for Mobile Energy Harvesting and Data Transmission,include,,no full text - title/abstract only
+515,W4225812595,2022,Metasurface-Aided Wireless Power Transfer and Energy Harvesting for Future Wireless Networks,include,,metasurface WPT survey incl. WPCN/SWIPT (borderline E1); no full text - title/abstract only
+525,W4317928041,2022,PROGNOES: Prediction of Harvestable Solar Energy Based on Sun Irradiation and Weather Conditions,include,,no full text - title/abstract only
+531,W4313122879,2022,Ranking of Sensor Nodes by Optimizing Sensor Data in Energy Harvesting Wireless Sensor Network,include,,no full text - title/abstract only
+532,W4384655495,2022,Real Time Vehicle Status Monitoring under Moving Conditions Using a Low Power IoT System,include,,self-powered node design; check harvester actually used
+542,W4305026931,2022,Sizing up the Batteries: Modelling of Energy-Harvesting Sensor Nodes in a Delay Tolerant Network,include,,
+551,W4210925511,2022,Towards Improved Lifespan for Wireless Sensor Networks: A Review of Energy Harvesting Technologies and Strategies,include,,no full text - title/abstract only
+553,W4288778871,2022,Vibration energy harvesters for sensing applications,include,,book chapter; may be device-only (E1) - check; no full text - title/abstract only
+554,W4292560065,2022,WSN Protocols and Security Challenges for Environmental Monitoring Applications: A Survey,include,,no full text - title/abstract only
+559,W4221165734,2022,tinyMAN: Lightweight Energy Manager using Reinforcement Learning for Energy Harvesting Wearable IoT Devices,include,,
+573,W4388731162,2023,Advancements in Energy-Harvesting Techniques for Agricultural Applications: A Review,include,,
+574,W4390445756,2023,Advances and challenges in ocean wave energy harvesting,exclude,E1,ocean wave harvester mechanisms; no sensor-node context; no full text - title/abstract only
+579,W4386127473,2023,An Energy Aware Adaptive Clustering Protocol for Energy Harvesting Wireless Sensor Networks,include,,no full text - title/abstract only
+590,W4392945084,2023,Design of Piezoelectric-Enabled Wireless Sensor Nodes: Self-Powered Solutions,include,,no full text - title/abstract only
+597,W4386499442,2023,ENERGY HARVESTING FROM TELEVISION FREQUENCY: CASE STUDY OF RECTIFYING ANTENNAS,exclude,E1,rectenna case study; no node or load
+604,W4388838065,2023,Energy Management in a Cooperative Energy Harvesting Wireless Sensor Network,include,,
+632,W4366200495,2023,Online Machine Learning for 1-Day-Ahead Prediction of Indoor Photovoltaic Energy,include,,no full text - title/abstract only
+646,W4389343687,2023,SMEOR: Sink mobility‐based energy‐optimized routing in energy harvesting‐enabled wireless sensor network,include,,no full text - title/abstract only
+649,W4376877336,2023,Self-triggered Control with Energy Harvesting Sensor Nodes,include,,no full text - title/abstract only
+651,W4392208452,2023,"Several Categories of Energy Harvested Routing Protocols, Challenges, and Characteristics in WSN: A Review",include,,
+653,W4380570856,2023,Solar Powered Wireless Sensor Network for Water Quality Monitoring and Classification,include,,
+655,W4317597432,2023,Thermoelectric energy conversion in buildings,exclude,E1,thermoelectric materials/devices in buildings (borderline E2); no full text - title/abstract only
+668,W4402320658,2024,A Novel Medium Access Policy Based on Reinforcement Learning in Energy-Harvesting Underwater Sensor Networks,include,,
+669,W4404899975,2024,A Review of Energy Harvesting Techniques for Self-Powered IoT Devices,include,,
+671,W4405647379,2024,"A Short Survey on Energy Efficiency, Harvesting, and Management for Internet of Things",include,,
+672,W4391384555,2024,A Simultaneous Wireless Information and Power Transfer-Based Multi-Hop Uneven Clustering Routing Protocol for EH-Cognitive Radio Sensor Networks,include,,no full text - title/abstract only
+677,W4406058097,2024,ABEP Performance Analysis of Wireless Body Area Network with Efficient Energy Harvesting Technique,include,,
+681,W4399043509,2024,"An Optimal, Power Efficient, Internet of Medical Things Framework for Monitoring of Physiological Data Using Regression Models",exclude,E3,IoMT data reduction; harvesting mentioned in passing
+689,W4400770705,2024,Data on the Go: Seamless Data Routing for Intermittently-Powered Battery-Free Sensing,include,,
+691,W4402824316,2024,Deep Reinforcement Learning for Energy-efficient Selection of Embedded Services at the Edge,include,,
+696,W4395661791,2024,Design of Dual-Band CPW Rectenna for Wireless Power Transmission,exclude,E1,rectenna design only; no node; no full text - title/abstract only
+711,W4405778143,2024,Energy harvesting techniques for wireless sensor networks: A systematic literature review,include,,
+713,W7220623615,2024,Enhancing Reliability and Sustainability of Green Communication in Next-Generation Wireless Systems through Energy Harvesting,include,,odd headings; check it is a real EH protocol study
+714,W4404288855,2024,Enhancing Underwater Wireless Sensor Networks: A Novel Energy-Harvesting Protocol,include,,no full text - title/abstract only
+717,W4400277909,2024,HENO-MAC: Hybrid Energy Harvesting-based Energy Neutral Operation MAC Protocol for Delay-Sensitive IoT Applications,include,,
+722,W4399999161,2024,Joint Deployment of Sensors and Chargers in Wireless Rechargeable Sensor Networks,include,,no full text - title/abstract only
+734,W4400020728,2024,Physical Side-Channel Attacks against Intermittent Devices,include,,side-channel attack on intermittent devices - security not listed in I2; included under battery-free theme
+742,W4392173770,2024,Reinforcement Learning-Based Adaptive Stateless Routing for Ambient Backscatter Wireless Sensor Networks,include,,no full text - title/abstract only
+744,W4390703708,2024,Renewable Energy Harvesting for Wireless Sensor Networks in Precision Agriculture,include,,no full text - title/abstract only
+745,W4395471122,2024,Revolutionizing Batteryless IoT Systems to Enhance Nonlinear Energy Harvesting Using RIS Active and Passive Elements,include,,no full text - title/abstract only
+749,W4390859680,2024,Simulation and forecasting of power by energy harvesting method in photovoltaic panels using artificial neural network,exclude,E2,"PV panel power forecasting; likely not sensor-node scale - no abstract, check; no full text - title/abstract only"
+752,W4390780095,2024,TEGBed: A thermal energy harvesting testbed for batteryless internet of things,include,,no full text - title/abstract only
+754,W4392023567,2024,The Internet of Batteryless Things,include,,
+773,W4416963428,2025,Always-On Sensing in Energy-Harvested Systems via Stochastic Intermittent Computing,include,,no full text - title/abstract only
+776,W4417130704,2025,An intelligent algorithm based optimized clustering method for energy harvesting WSN,include,,
+777,W4417284518,2025,Analytical Modeling of Batteryless IoT Sensors Powered by Ambient Energy Harvesting,include,,
+784,W4414432702,2025,Cross-Layer Optimization Design of Solar Assisted LoRa Sensor Network for Smart Agriculture,include,,no full text - title/abstract only
+809,W7113895027,2025,Feasibility of Energy Neutral Wildlife Tracking using Multi-Source Energy Harvesting,include,,
+819,W4415390420,2025,Multi-antenna mobile charger scheduling optimization scheme for wireless rechargeable sensor networks,include,,no full text - title/abstract only
+824,W7117370839,2025,Pareto Set Learning for Multi-Objective Reinforcement Learning Applied to Autoadaptive Duty Cycle in Medical Wearable Technology,include,,
+833,W4412096813,2025,Review of Energy Management in Wireless Sensor Networks for Disaster Applications,include,,disaster WSN energy review; EH one of several topics (borderline E3); no full text - title/abstract only
+835,W4415969782,2025,Revisiting a Classical Real-Time Scheduler for Energy Harvesting Computing Devices,include,,no full text - title/abstract only
+836,W4411725312,2025,Self-Powered and Self-Sensing Floor Tiles and Fall Detection System,include,,no full text - title/abstract only
+843,W7219580890,2025,Smart Sensor Node Design with Energy Harvesting for Industrial IoT Applications,include,,
+849,W4414122728,2025,"Toward Long-Range, Batteryless Water Leak Detection: A LoRa-Based Approach",include,,no full text - title/abstract only
+863,W7138931559,2026,A Wireless and Self-powered Sensor Node Design for Structural Health Monitoring,include,,no full text - title/abstract only
+866,W7200042436,2026,A predictive multi-hop routing scheme for battery-free wireless sensor networks,include,,no full text - title/abstract only
+870,W4404332330,2026,Advances in wearable biotechnology for cardiac monitoring,exclude,E3,wearable cardiac review; harvesting one passing topic; no full text - title/abstract only
+874,W7220727212,2026,An Energy-Aware Hybrid GA-PSO Routing Protocol for Solar-Harvesting Wireless Sensor Networks in Smart Cities,include,,no full text - title/abstract only
+876,W7171553787,2026,Analysis of UAV-Enabled IoT Networks With Energy Harvesting and Wake-Up Radio,include,,
+885,W7169169806,2026,"Descriptor: Batteryless, Light- and Energy-Aware IoT Environmental Sensing Dataset (Li-IoT)",include,,
+893,W7224780518,2026,Energy-Efficient Edge Intelligence for Batteryless IoT Sensors Powered by RF Harvesting,include,,no full text - title/abstract only
+898,W7215805160,2026,Gateway-Driven Hybrid Adaptive Power Management for Energy-Harvesting LPWAN IoT Nodes Using Fuzzy Logic,include,,no full text - title/abstract only
+900,W7219845622,2026,High-Efficiency Solar-Piezo Hybrid Energy Harvester for Long-Term Autonomous Operation of Smart Agriculture Sensor Nodes,include,,
+913,W7149407730,2026,Modeling and Analysis of WSN-Enabled Solar Tracking System with On-Nodes Energy Harvesting,include,,PV tracking system with self-powered nodes (borderline E2)
+916,W7221515600,2026,Optimized Resource Management in IoT-Enabled Healthcare: Machine Learning and Multi-Level Clustering Approaches,include,,healthcare WSN clustering with WPT scheduling; no full text - title/abstract only
+920,W7165481216,2026,Predictive power management for intermittent IoT devices using lightweight machine learning under uncertain energy harvest,include,,
+923,W7171951024,2026,Renewable Energy Power Supply Scheme for Wireless Network Nodes: A Comprehensive Survey,include,,no full text - title/abstract only
+935,W7169499014,2026,Triboelectric Nanogenerator as an alternative power source to SHM wireless sensor nodes,exclude,E1,TENG characterised on shaker; no node per headings (borderline - title names SHM nodes)

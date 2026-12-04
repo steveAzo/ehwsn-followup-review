@@ -1,0 +1,9 @@
+coder 2  exclude  include
+coder 1                  
+exclude       10        3
+include        3      125
+
+n 141; agreement 0.957; Cohen's kappa 0.746 (95% bootstrap CI 0.51-0.92); PABAK 0.915; Gwet's AC1 0.949
+both excluded: 10; same exclusion code: 9
+
+disagreements (n): ['55', '230', '532', '597', '696', '913']

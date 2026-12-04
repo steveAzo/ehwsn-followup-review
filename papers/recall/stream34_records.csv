@@ -1,0 +1,691 @@
+stream,id,year,cites,auto_pass,status,corpus_id,title
+S3,W2901069188,2018,2132,1,to screen,,Triboelectric Nanogenerator: A Foundation of the Energy for the New Era
+S3,W2964054168,2018,911,1,to screen,,Computation Rate Maximization for Wireless Powered Mobile-Edge Computing With Binary Computation Offloading
+S3,W2964052915,2018,881,1,to screen,,Computation Rate Maximization in UAV-Enabled Wireless-Powered Mobile-Edge Computing Systems
+S3,W2916641566,2018,762,0,"in corpus, failed automated screen",W2916641566,Machine learning algorithms for wireless sensor networks: A survey
+S3,W2801270058,2018,472,1,screened earlier: exclude,W2801270058,Energy-Harvesting Wireless Sensor Networks (EH-WSNs): A Review
+S3,W2897848076,2018,397,1,to screen,,Thermoelectricity for IoT – A review
+S3,W2855857260,2018,360,1,to screen,,PLoRa: a passive long-range data network from ambient LoRa transmissions
+S3,W2903041279,2018,335,1,to screen,,Sustainable production of highly conductive multilayer graphene ink for wireless connectivity and IoT applications
+S3,W2794281080,2018,320,1,to screen,,Natural Leaf Made Triboelectric Nanogenerator for Harvesting Environmental Mechanical Energy
+S3,W2794681304,2018,317,1,to screen,,Self-Powered Wind Sensor System for Detecting Wind Speed and Direction Based on a Triboelectric Nanogenerator
+S3,W2801476582,2018,307,1,to screen,,Transparent and attachable ionic communicators based on self-cleanable triboelectric nanogenerators
+S3,W2899379279,2018,295,1,to screen,,Compliant and stretchable thermoelectric coils for energy harvesting in miniature flexible devices
+S3,W2883760536,2018,294,1,screened earlier: include,W2883760536,"Energy Harvesting Sources, Storage Devices and System Topologies for Environmental Wireless Sensor Networks: A Review"
+S3,W2889788216,2018,293,1,to screen,,Practical Backscatter Communication Systems for Battery-Free Internet of Things: A Tutorial and Survey of Recent Research
+S3,W2802108211,2018,281,1,to screen,,"Functionalized Cellulose for Water Purification, Antimicrobial Applications, and Sensors"
+S3,W2783113687,2018,274,1,to screen,,Review of Micro Thermoelectric Generator
+S3,W2802472446,2018,273,1,to screen,,Rotational energy harvesting using bi-stability and frequency up-conversion for low-power sensing applications: Theoretical modelling and experimental validation
+S3,W2901663863,2018,265,1,to screen,,A novel triboelectric nanogenerator based on electrospun polyvinylidene fluoride nanofibers for effective acoustic energy harvesting and self-powered multifunctional sensing
+S3,W2900552744,2018,253,1,to screen,,Self-powered electronic skin based on the triboelectric generator
+S3,W2783673249,2018,235,1,to screen,,Distributed Laser Charging: A Wireless Power Transfer Approach
+S3,W2791521867,2018,230,1,to screen,,Materials for energy harvesting: At the forefront of a new wave
+S3,W2895879715,2018,223,1,to screen,,Learning-Based Privacy-Aware Offloading for Healthcare IoT With Energy Harvesting
+S3,W2795936428,2018,222,1,to screen,,Highly Adaptive Solid–Liquid Interfacing Triboelectric Nanogenerator for Harvesting Diverse Water Wave Energy
+S3,W2901868364,2018,203,1,to screen,,A brief review of sound energy harvesting
+S3,W2906623207,2018,201,1,screened earlier: include,W2906623207,RF energy harvesting systems: An overview and design issues
+S3,W2793719048,2018,183,1,to screen,,Multiband Ambient RF Energy Harvesting Circuit Design for Enabling Batteryless Sensors and IoT
+S3,W2807981967,2018,181,1,to screen,,A Low-Power Wide-Area Network Information Monitoring System by Combining NB-IoT and LoRa
+S3,W2893414029,2018,180,1,to screen,,The self-powered CO2 gas sensor based on gas discharge induced by triboelectric nanogenerator
+S3,W2889960731,2018,168,1,screened earlier: include,W2889960731,A uW Backscatter-Morse-Leaf Sensor for Low-Power Agricultural Wireless Sensor Networks
+S3,W2899616185,2018,165,1,screened earlier: include,W2899616185,A Survey of NFC Sensors Based on Energy Harvesting for IoT Applications
+S3,W2789697631,2018,165,1,to screen,,A human locomotion inspired hybrid nanogenerator for wrist-wearable electronic device and sensor applications
+S3,W2797629434,2018,164,0,failed automated screen,,Convergence of IoT and product lifecycle management in medical health care
+S3,W2782927636,2018,163,1,to screen,,Distributed Wireless Power Transfer System for Internet of Things Devices
+S3,W2918610559,2018,162,1,to screen,,Multisource Energy Harvesting System for a Wireless Sensor Network Node in the Field Environment
+S3,W2963083073,2018,160,1,screened earlier: include,W2963083073,Reinforcement Learning-Based Multiaccess Control and Battery Prediction With Energy Harvesting in IoT Systems
+S3,W2805015112,2018,158,1,screened earlier: include,W2805015112,A Distributed Energy-Harvesting-Aware Routing Algorithm for Heterogeneous IoT Networks
+S3,W2789803564,2018,157,1,to screen,,"Development, applications, and future directions of triboelectric nanogenerators"
+S3,W2790750951,2018,157,1,screened earlier: include,W2790750951,Solar energy harvesting wireless sensor network nodes: A survey
+S3,W2802220673,2018,151,1,to screen,,Energy Harvesting Using a Low-Cost Rectenna for Internet of Things (IoT) Applications
+S3,W2884657991,2018,143,1,to screen,,WE-Safe: A Self-Powered Wearable IoT Sensor Network for Safety Applications Based on LoRa
+S3,W2802152957,2018,141,1,to screen,,Experimental validation of a novel piezoelectric energy harvesting system employing wake galloping phenomenon for a broad wind spectrum
+S3,W2890593679,2018,137,1,to screen,,"Elastic‐Beam Triboelectric Nanogenerator for High‐Performance Multifunctional Applications: Sensitive Scale, Acceleration/Force/Vibration Sensor, and Intelligent Keyboard"
+S3,W2792469570,2018,135,1,to screen,,Freestanding Triboelectric Nanogenerator Enables Noncontact Motion-Tracking and Positioning
+S3,W2900703377,2018,132,1,to screen,,Dynamic Edge Computation Offloading for Internet of Things With Energy Harvesting: A Learning Method
+S3,W2782350288,2018,132,1,to screen,,A comprehensive review on energy harvesting MAC protocols in WSNs: Challenges and tradeoffs
+S3,W2803398966,2018,131,1,to screen,,Self-Powered Multifunctional Motion Sensor Enabled by Magnetic-Regulated Triboelectric Nanogenerator
+S3,W2790118150,2018,131,1,to screen,,High Power Magnetic Field Energy Harvesting through Amplified Magneto‐Mechanical Vibration
+S3,W2782935052,2018,130,1,screened earlier: include,W2782935052,RF Energy Harvesting and Transfer in Cognitive Radio Sensor Networks: Opportunities and Challenges
+S3,W2810179637,2018,129,1,to screen,,A Wireless Implantable Sensor Design With Subcutaneous Energy Harvesting for Long-Term IoT Healthcare Applications
+S3,W2887582979,2018,126,1,to screen,,High-performance self-powered wireless sensor node driven by a flexible thermoelectric generator
+S3,W2891384275,2018,123,1,to screen,,Harsh‐Environmental‐Resistant Triboelectric Nanogenerator and Its Applications in Autodrive Safety Warning
+S3,W2963318982,2018,121,1,to screen,,Graphene Oxide Dielectric Permittivity at GHz and Its Applications for Wireless Humidity Sensing
+S3,W2801490644,2018,118,1,to screen,,Towards the self-powered Internet of Things (IoT) by energy harvesting: Trends and technologies for green IoT
+S3,W2790034449,2018,118,1,to screen,,Multi-Source Energy Harvesting and Storage for Floating Wireless Sensor Network Nodes With Long Range Communication Capability
+S3,W2804939963,2018,117,1,to screen,,Nanostructured polymer-based piezoelectric and triboelectric materials and devices for energy harvesting applications
+S3,W2794694461,2018,116,1,to screen,,Throughput Maximization for Hybrid Backscatter Assisted Cognitive Wireless Powered Radio Networks
+S3,W2788829318,2018,114,1,to screen,,Internet of things (IoT); internet of everything (IoE); tactile internet; 5G – A (not so evanescent) unifying vision empowered by EH-MEMS (energy harvesting MEMS) and RF-MEMS (radio frequency MEMS)
+S3,W2889721776,2018,113,1,screened earlier: include,W2889721776,Modeling and Optimisation of a Solar Energy Harvesting System for Wireless Sensor Network Nodes
+S3,W2791542263,2018,113,1,to screen,,Wearable and robust triboelectric nanogenerator based on crumpled gold films
+S3,W2919618976,2018,111,1,to screen,,"IoT Communications With $M$ -PSK Modulated Ambient Backscatter: Algorithm, Analysis, and Implementation"
+S3,W2997116687,2019,980,1,to screen,,A comprehensive review of Thermoelectric Generators: Technologies and common applications
+S3,W2967307231,2019,649,0,failed automated screen,,A wireless body area sensor network based on stretchable passive tags
+S3,W2907518689,2019,622,0,failed automated screen,,Multifunctional Skin‐Inspired Flexible Sensor Systems for Wearable Electronics
+S3,W2964098968,2019,607,1,screened earlier: include,W2964098968,Learning-Based Computation Offloading for IoT Devices With Energy Harvesting
+S3,W2991376568,2019,561,1,to screen,,Flexible and durable wood-based triboelectric nanogenerators for self-powered sensing in athletic big data analytics
+S3,W2918067542,2019,535,1,to screen,,Hybrid Energy Harvesters: Toward Sustainable Energy Harvesting
+S3,W2914076400,2019,491,0,failed automated screen,,Entropy theory of distributed energy for internet of things
+S3,W2996652986,2019,479,1,to screen,,Development Trends and Perspectives of Future Sensors and MEMS/NEMS
+S3,W3001595156,2019,463,1,screened earlier: include,W3001595156,A Wireless Textile Based Sensor System for Self-Powered Personalized Health Care
+S3,W2957915633,2019,447,1,to screen,,Physical-Layer Security of 5G Wireless Networks for IoT: Challenges and Opportunities
+S3,W2926575377,2019,444,1,to screen,,A constant current triboelectric nanogenerator arising from electrostatic breakdown
+S3,W2996943723,2019,410,1,screened earlier: include,W2996943723,"Sensing, Computing, and Communications for Energy Harvesting IoTs: A Survey"
+S3,W2906776524,2019,367,1,to screen,,Energy autonomous electronic skin
+S3,W2978184665,2019,323,1,to screen,,Integrated Triboelectric Nanogenerators in the Era of the Internet of Things
+S3,W2907826179,2019,322,1,to screen,,"Waterproof Fabric‐Based Multifunctional Triboelectric Nanogenerator for Universally Harvesting Energy from Raindrops, Wind, and Human Motions and as Self‐Powered Sensors"
+S3,W2956164264,2019,289,1,to screen,,All-printed 3D hierarchically structured cellulose aerogel based triboelectric nanogenerator for multi-functional sensors
+S3,W2940942374,2019,286,1,screened earlier: include,W2940942374,Towards a Green and Self-Powered Internet of Things Using Piezoelectric Energy Harvesting
+S3,W2982075362,2019,275,0,failed automated screen,,"WSN Strategies Based on Sensors, Deployment, Sensing Models, Coverage and Energy Efficiency: Review, Approaches and Open Issues"
+S3,W2897303255,2019,251,1,to screen,,Intelligence Beyond the Edge: Inference on Intermittent Embedded Systems
+S3,W2808948305,2019,249,1,screened earlier: include,W2808948305,Age-Minimal Transmission for Energy Harvesting Sensors With Finite Batteries: Online Policies
+S3,W2964151424,2019,246,1,to screen,,Maximization of wireless sensor network lifetime using solar energy harvesting for smart agriculture monitoring
+S3,W2969528832,2019,244,1,to screen,,Joint Resources and Workflow Scheduling in UAV-Enabled Wirelessly-Powered MEC for IoT Systems
+S3,W2931548779,2019,232,1,to screen,,BSIS: Blockchain-Based Secure Incentive Scheme for Energy Delivery in Vehicular Energy Network
+S3,W2936041037,2019,230,1,to screen,,Self-powered intelligent buoy system by water wave energy for sustainable and autonomous wireless sensing and data transmission
+S3,W2920829083,2019,221,1,to screen,,Recent advances in triboelectric nanogenerator based self-charging power systems
+S3,W2970376396,2019,216,1,to screen,,Tailoring Triple‐Anion Perovskite Material for Indoor Light Harvesting with Restrained Halide Segregation and Record High Efficiency Beyond 36%
+S3,W2946272702,2019,216,1,to screen,,Towards optimized triboelectric nanogenerators
+S3,W2986594548,2019,211,1,to screen,,A linear-to-rotary hybrid nanogenerator for high-performance wearable biomechanical energy harvesting
+S3,W2921958312,2019,206,1,to screen,,Toward Green IoT: Energy Solutions and Key Challenges
+S3,W2968876476,2019,201,1,to screen,,Performance Enhancement of Flexible Piezoelectric Nanogenerator via Doping and Rational 3D Structure Design For Self‐Powered Mechanosensational System
+S3,W2914082395,2019,199,1,to screen,,"Review of Power Conversion and Energy Management for Low-Power, Low-Voltage Energy Harvesting Powered Wireless Sensors"
+S3,W2974198651,2019,197,1,to screen,,Radio Frequency Identification and Sensing Techniques and Their Applications—A Review of the State-of-the-Art
+S3,W2913613882,2019,196,1,screened earlier: include,W2913613882,A Survey on Simultaneous Wireless Information and Power Transfer With Cooperative Relay and Future Challenges
+S3,W2995668883,2019,182,1,to screen,,A universal and passive power management circuit with high efficiency for pulsed triboelectric nanogenerator
+S3,W2947518122,2019,174,1,to screen,,Self‐Powered Bio‐Inspired Spider‐Net‐Coding Interface Using Single‐Electrode Triboelectric Nanogenerator
+S3,W2903879234,2019,169,1,to screen,,Average Age of Information in Wireless Powered Sensor Networks
+S3,W2969204160,2019,166,1,to screen,,Renewable energy harvesting and absorbing via multi-scale metamaterial systems for Internet of things
+S3,W2922582638,2019,161,1,to screen,,Performance Analysis of UAV Relay Assisted IoT Communication Network Enhanced With Energy Harvesting
+S3,W2986578404,2019,160,1,to screen,,Battery-free short-range self-powered wireless sensor network (SS-WSN) using TENG based direct sensory transmission (TDST) mechanism
+S3,W2990389401,2019,159,1,to screen,,Triboelectric-electromagnetic hybrid nanogenerator driven by wind for self-powered wireless transmission in Internet of Things and self-powered wind speed sensor
+S3,W2986756935,2019,158,1,to screen,,A Triple-Band High-Gain Multibeam Ambient RF Energy Harvesting System Utilizing Hybrid Combining
+S3,W2985289257,2019,156,1,to screen,,Dynamic modeling and experimental investigation of self-powered sensor nodes for freight rail transport
+S3,W2946410834,2019,155,1,to screen,,"Nanogenerators as a Sustainable Power Source: State of Art, Applications, and Challenges"
+S3,W2887810578,2019,154,1,to screen,,Wirelessly Powered Data Aggregation for IoT via Over-the-Air Function Computation: Beamforming and Power Control
+S3,W2950830354,2019,143,1,screened earlier: include,W2950830354,Strategies and Techniques for Powering Wireless Sensor Nodes through Energy Harvesting and Wireless Power Transfer
+S3,W2916491361,2019,141,1,to screen,,Near-Optimal and Truthful Online Auction for Computation Offloading in Green Edge-Computing Systems
+S3,W2918813806,2019,139,1,to screen,,"Electrically Small, Low-Profile, Highly Efficient, Huygens Dipole Rectennas for Wirelessly Powering Internet-of-Things Devices"
+S3,W2910226812,2019,135,1,to screen,,Recent Progress in Solar Cell Technology for Low-Light Indoor Applications
+S3,W2968318451,2019,133,1,to screen,,Rollable Magnetoelectric Energy Harvester as a Wireless IoT Sensor
+S3,W2953704759,2019,133,1,screened earlier: include,W2953704759,Energy Harvesting Techniques for Wireless Sensor Networks/Radio-Frequency Identification: A Review
+S3,W2981764165,2019,132,1,to screen,,A self-powered and high sensitivity acceleration sensor with V-Q-a model based on triboelectric nanogenerators (TENGs)
+S3,W2955771812,2019,125,1,to screen,,Modulation of surface physics and chemistry in triboelectric energy harvesting technologies
+S3,W2995043925,2019,124,1,to screen,,Facile and Scalable Preparation of Ruthenium Oxide‐Based Flexible Micro‐Supercapacitors
+S3,W2965760540,2019,123,1,to screen,,High‐Output Triboelectric Nanogenerator Based on Dual Inductive and Resonance Effects‐Controlled Highly Transparent Polyimide for Self‐Powered Sensor Network Systems
+S3,W2923273325,2019,122,1,screened earlier: include,W2923273325,Plant Microbial Fuel Cells–Based Energy Harvester System for Self-powered IoT Applications
+S3,W2951452709,2019,119,1,to screen,,Closed-Form Analysis of Non-Linear Age of Information in Status Updates With an Energy Harvesting Transmitter
+S3,W2912181975,2019,118,1,to screen,,Self-powered multifunctional monitoring system using hybrid integrated triboelectric nanogenerators and piezoelectric microsensors
+S3,W2929739301,2019,117,1,to screen,,"Self-Powered, Rapid-Response, and Highly Flexible Humidity Sensors Based on Moisture-Dependent Voltage Generation"
+S3,W2944561678,2019,116,1,screened earlier: exclude,W2944561678,Hybrid solar energy harvesting and storage devices: The promises and challenges
+S3,W2992763267,2019,111,1,to screen,,"The Potentials, Challenges, and Future Directions of On-Chip-Antennas for Emerging Wireless Applications—A Comprehensive Survey"
+S3,W3047899031,2020,880,1,to screen,,Flexible PVDF based piezoelectric nanogenerators
+S3,W3043303465,2020,702,1,to screen,,Progress in wearable electronics/photonics—Moving toward the era of artificial intelligence and internet of things
+S3,W3023751456,2020,493,1,screened earlier: exclude,W3023751456,A Review of IoT Sensing Applications and Challenges Using RFID and Wireless Sensor Networks
+S3,W3035108607,2020,491,1,to screen,,Machine Learning Glove Using Self‐Powered Conductive Superhydrophobic Triboelectric Textile for Gesture Recognition in VR/AR Applications
+S3,W3094302847,2020,473,1,to screen,,Recent progress of triboelectric nanogenerators: From fundamental theory to practical applications
+S3,W3096831017,2020,461,1,to screen,,Deep learning-enabled triboelectric smart socks for IoT-based gait analysis and VR applications
+S3,W3094128561,2020,459,1,to screen,,"Hybrid energy harvesting technology: From materials, structural design, system integration to applications"
+S3,W3103100888,2020,436,1,to screen,,Moisture‐Enabled Electricity Generation: From Physics and Materials to Self‐Powered Applications
+S3,W3108444599,2020,416,1,to screen,,Bi2Te3-based applied thermoelectric materials: research advances and new challenges
+S3,W3016424830,2020,389,1,to screen,,Triboelectric nanogenerators: Fundamental physics and potential applications
+S3,W3046016465,2020,385,1,to screen,,AoI-Minimal Trajectory Planning and Data Collection in UAV-Assisted Wireless Powered IoT Networks
+S3,W3092743927,2020,381,1,to screen,,Progress in TENG technology—A journey from energy harvesting to nanoenergy and nanosystem
+S3,W3001244118,2020,376,1,to screen,,Hierarchically architected polydopamine modified BaTiO3@P(VDF-TrFE) nanocomposite fiber mats for flexible piezoelectric nanogenerators and self-powered sensors
+S3,W3064821821,2020,372,1,to screen,,Wearable triboelectric nanogenerators for biomechanical energy harvesting
+S3,W3026224693,2020,366,1,screened earlier: include,W3026224693,Design architectures for energy harvesting in the Internet of Things
+S3,W3028262887,2020,348,1,to screen,,Self-Powered Sensors and Systems Based on Nanogenerators
+S3,W3006448130,2020,338,1,to screen,,Dye-sensitized solar cells under ambient light powering machine learning: towards autonomous smart sensors for the internet of things
+S3,W3037149234,2020,327,1,to screen,,Manipulating Relative Permittivity for High-Performance Wearable Triboelectric Nanogenerators
+S3,W3094029285,2020,316,1,screened earlier: include,W3094029285,Energy Harvesting towards Self-Powered IoT Devices
+S3,W3097439228,2020,308,1,to screen,,Making use of nanoenergy from human – Nanogenerator and self-powered sensor enabled sustainable wireless IoT sensory systems
+S3,W3048899972,2020,282,1,to screen,,Engineering Materials at the Nanoscale for Triboelectric Nanogenerators
+S3,W3004358360,2020,256,1,to screen,,Ultra-stretchable triboelectric nanogenerator as high-sensitive and self-powered electronic skins for energy harvesting and tactile sensing
+S3,W3092269888,2020,253,1,to screen,,Advances in triboelectric nanogenerators for biomedical sensing
+S3,W3013639278,2020,248,1,to screen,,AI-Based Joint Optimization of QoS and Security for 6G Energy Harvesting Internet of Things
+S3,W3009824020,2020,229,1,to screen,,A Framework for Agricultural Pest and Disease Monitoring Based on Internet-of-Things and Unmanned Aerial Vehicles
+S3,W3043271818,2020,226,1,to screen,,Dye-sensitized solar cells (DSSCs) as a potential photovoltaic technology for the self-powered internet of things (IoTs) applications
+S3,W3107165299,2020,222,1,to screen,,Rationally patterned electrode of direct-current triboelectric nanogenerators for ultrahigh effective surface charge density
+S3,W3087189867,2020,220,1,screened earlier: include,W3087189867,Energy harvesting in wireless sensor networks: A taxonomic survey
+S3,W3095332521,2020,219,1,to screen,,Smart Irrigation System for Precision Agriculture—The AREThOU5A IoT Platform
+S3,W3088520091,2020,219,1,to screen,,Triboelectric Nanogenerator Network Integrated with Charge Excitation Circuit for Effective Water Wave Energy Harvesting
+S3,W3011373966,2020,211,1,screened earlier: include,W3011373966,Wireless technologies for smart agricultural monitoring using internet of things devices with energy harvesting capabilities
+S3,W3008507881,2020,200,1,to screen,,Environmental energy harvesting based on triboelectric nanogenerators
+S3,W3026727867,2020,199,1,to screen,,Natural wood-based triboelectric nanogenerator as self-powered sensing for smart homes and floors
+S3,W3112079652,2020,188,1,to screen,,Recent Advances in 2D MXene Integrated Smart-Textile Interfaces for Multifunctional Applications
+S3,W3093966572,2020,186,1,to screen,,Ultrahigh performance polyvinylpyrrolidone/Ag2Se composite thermoelectric film for flexible energy harvesting
+S3,W3100601320,2020,175,1,to screen,,Challenges in Resource-Constrained IoT Devices: Energy and Communication as Critical Success Factors for Future IoT Deployment
+S3,W3081446155,2020,174,1,to screen,,Enhancing energy harvesting in low-frequency rotational motion by a quad-stable energy harvester with time-varying potential wells
+S3,W3034884760,2020,170,1,to screen,,Indoor Thin‐Film Photovoltaics: Progress and Challenges
+S3,W3091828978,2020,166,1,to screen,,Smart Insole for Robust Wearable Biomechanical Energy Harvesting in Harsh Environments
+S3,W3044646150,2020,164,0,failed automated screen,,Advances in chemical sensing technology for enabling the next-generation self-sustainable integrated wearable system in the IoT era
+S3,W3014490719,2020,154,1,screened earlier: include,W3014490719,On the Outage Performance of Ambient Backscatter Communications
+S3,W2999812898,2020,150,1,to screen,,Self-powered control interface based on Gray code with hybrid triboelectric and photovoltaics energy harvesting for IoT smart home and access control applications
+S3,W3010352573,2020,148,1,to screen,,Energy Efficient Resource Allocation in Wireless Energy Harvesting Sensor Networks
+S3,W3108781673,2020,147,1,to screen,,"Trends in Wireless Power Transfer: WPT Technology for Energy Harvesting, Mllimeter-Wave/THz Rectennas, MIMO-WPT, and Advances in Near-Field WPT Applications"
+S3,W3092368410,2020,143,1,to screen,,Recent advances and future prospects in energy harvesting technologies
+S3,W3000290725,2020,136,1,to screen,,Simultaneous Wireless Information and Power Transfer (SWIPT) for Internet of Things: Novel Receiver Design and Experimental Validation
+S3,W3089148966,2020,133,1,to screen,,SWIPT Cooperative Spectrum Sharing for 6G-Enabled Cognitive IoT Network
+S3,W3035007032,2020,130,1,to screen,,Dynamic Computation Offloading With Energy Harvesting Devices: A Hybrid-Decision-Based Deep Reinforcement Learning Approach
+S3,W3002072806,2020,127,1,to screen,,Wind energy harvesting based on fluttering double-flag type triboelectric nanogenerators
+S3,W3040741665,2020,126,1,to screen,,UAV-Enabled SWIPT in IoT Networks for Emergency Communications
+S3,W3096861006,2020,125,1,to screen,,A Fully Functional Universal Self‐Chargeable Power Module for Portable/Wearable Electronics and Self‐Powered IoT Applications
+S3,W3100279028,2020,123,1,to screen,,Blockchain-Based Incentive Energy-Knowledge Trading in IoT: Joint Power Transfer and AI Design
+S3,W3110662621,2020,122,1,to screen,,Metamaterial and Helmholtz coupled resonator for high-density acoustic energy harvesting
+S3,W3010887230,2020,122,1,to screen,,"Integration of Energy, Computation and Communication in 6G Cellular Internet of Things"
+S3,W3014742394,2020,121,1,to screen,,A self-charging device with bionic self-cleaning interface for energy harvesting
+S3,W3094471717,2020,118,1,to screen,,Multiband Ambient RF Energy Harvesting for Autonomous IoT Devices
+S3,W3088844740,2020,118,1,to screen,,Review on Metamaterial Perfect Absorbers and Their Applications to IoT
+S3,W3023427160,2020,116,1,to screen,,Perovskite Photovoltaics on Roll-To-Roll Coated Ultra-thin Glass as Flexible High-Efficiency Indoor Power Generators
+S3,W3083307721,2020,114,1,to screen,,Battery-Free Game Boy
+S3,W3033979675,2020,114,1,to screen,,Internet of Things for Noise Mapping in Smart Cities: State of the Art and Future Directions
+S3,W3119431417,2021,1072,1,to screen,,"Triboelectric Nanogenerator: Structure, Mechanism, and Applications"
+S3,W3127603223,2021,698,1,to screen,,Multifunctional Latex/Polytetrafluoroethylene-Based Triboelectric Nanogenerator for Self-Powered Organ-like MXene/Metal–Organic Framework-Derived CuO Nanohybrid Ammonia Sensor
+S3,W3197471227,2021,635,1,to screen,,Wearable Thermoelectric Materials and Devices for Self‐Powered Electronic Systems
+S3,W3136828667,2021,563,1,to screen,,The Triboelectric Nanogenerator as an Innovative Technology toward Intelligent Sports
+S3,W3134151912,2021,504,1,screened earlier: include,W3134151912,Energy Harvesting Techniques for Internet of Things (IoT)
+S3,W3153371789,2021,448,1,to screen,,Nanogenerators for smart cities in the era of 5G and Internet of Things
+S3,W3180018597,2021,437,1,screened earlier: include,W3180018597,Promoting smart cities into the 5G era with multi-field Internet of Things (IoT) applications powered with advanced mechanical energy harvesters
+S3,W3171594106,2021,383,1,to screen,,Piezoelectric Nanogenerators Derived Self‐Powered Sensors for Multifunctional Applications and Artificial Intelligence
+S3,W3126511170,2021,381,1,to screen,,"High-performance wearable thermoelectric generator with self-healing, recycling, and Lego-like reconfiguring capabilities"
+S3,W3167535879,2021,362,1,screened earlier: include,W3167535879,Emerging Indoor Photovoltaic Technologies for Sustainable Internet of Things
+S3,W3121265331,2021,347,1,to screen,,"Super‐Durable, Low‐Wear, and High‐Performance Fur‐Brush Triboelectric Nanogenerator for Wind and Water Energy Harvesting for Smart Agriculture"
+S3,W3127240516,2021,309,1,to screen,,Multitasking MXene Inks Enable High‐Performance Printable Microelectrochemical Energy Storage Devices for All‐Flexible Self‐Powered Integrated Systems
+S3,W3159162481,2021,303,1,to screen,,Online Distributed Offloading and Computing Resource Management With Energy Harvesting for Heterogeneous MEC-Enabled IoT
+S3,W3164403436,2021,292,1,to screen,,Artificial Intelligence of Things (AIoT) Enabled Virtual Shop Applications Using Self‐Powered Sensor Enhanced Soft Robotic Manipulator
+S3,W3169114806,2021,273,1,to screen,,Multi-Objective Optimization for UAV-Assisted Wireless Powered IoT Networks Based on Extended DDPG Algorithm
+S3,W3178009624,2021,271,1,to screen,,Triboelectric Nanogenerator‐Based Sensor Systems for Chemical or Biological Detection
+S3,W3120759960,2021,269,1,to screen,,Implementation Challenges and Opportunities in Beyond-5G and 6G Communication
+S3,W3215812427,2021,263,0,failed automated screen,,Self‐Powered Graphene Oxide Humidity Sensor Based on Potentiometric Humidity Transduction Mechanism
+S3,W4247234299,2021,255,1,to screen,,Self-Powered Wearable Biosensors
+S3,W3195437048,2021,252,1,to screen,,Green Internet of Vehicles (IoV) in the 6G Era: Toward Sustainable Vehicular Communications and Networking
+S3,W3165465270,2021,244,1,to screen,,40.1% Record Low‐Light Solar‐Cell Efficiency by Holistic Trap‐Passivation using Micrometer‐Thick Perovskite Film
+S3,W3179215972,2021,236,1,to screen,,Double-network thermocells with extraordinary toughness and boosted power density for continuous heat harvesting
+S3,W3211830154,2021,234,1,screened earlier: include,W3211830154,"Recent Progress in the Energy Harvesting Technology—From Self-Powered Sensors to Self-Sustained IoT, and New Applications"
+S3,W3167383993,2021,230,1,to screen,,Auto‐Switching Self‐Powered System for Efficient Broad‐Band Wind Energy Harvesting Based on Dual‐Rotation Shaft Triboelectric Nanogenerator
+S3,W3129278414,2021,222,1,to screen,,Flexible nanogenerators for wearable electronic applications based on piezoelectric materials
+S3,W3118267135,2021,220,1,to screen,,Recent progress of organic photovoltaics for indoor energy harvesting
+S3,W3135494485,2021,216,1,to screen,,Forest 4.0: Digitalization of forest using the Internet of Things (IoT)
+S3,W3156920854,2021,201,1,to screen,,Wireless Self-Powered High-Performance Integrated Nanostructured-Gas-Sensor Network for Future Smart Homes
+S3,W3120487332,2021,198,1,to screen,,History and Innovation of Wireless Power Transfer via Microwaves
+S3,W3195911184,2021,195,1,to screen,,Optimizing Computation Offloading in Satellite-UAV-Served 6G IoT: A Deep Learning Approach
+S3,W3137187488,2021,192,0,failed automated screen,,Recent advances and challenges for water evaporation-induced electricity toward applications
+S3,W3162756327,2021,191,1,to screen,,Fully Fabric-Based Triboelectric Nanogenerators as Self-Powered Human–Machine Interactive Keyboards
+S3,W3158234643,2021,190,0,failed automated screen,,Lead-free ferroelectric materials: Prospective applications
+S3,W3208074829,2021,188,0,failed automated screen,,A Survey on Mobility in Wireless Sensor Networks
+S3,W3206043735,2021,184,1,to screen,,Fabric‐Assisted MXene/Silicone Nanocomposite‐Based Triboelectric Nanogenerators for Self‐Powered Sensors and Wearable Electronics
+S3,W3168888639,2021,181,1,to screen,,Breeze-Wind-Energy-Powered Autonomous Wireless Anemometer Based on Rolling Contact-Electrification
+S3,W3160920078,2021,177,1,to screen,,"Data Collection in MI-Assisted Wireless Powered Underground Sensor Networks: Directions, Recent Advances, and Challenges"
+S3,W3164470216,2021,172,1,to screen,,A Photovoltaic Self‐Powered Gas Sensor Based on All‐Dry Transferred MoS2/GaSe Heterojunction for ppb‐Level NO2 Sensing at Room Temperature
+S3,W3195890996,2021,168,1,to screen,,A Motion Capturing and Energy Harvesting Hybridized Lower‐Limb System for Rehabilitation and Sports Applications
+S3,W3183244081,2021,168,1,to screen,,Artificial Intelligence-Enabled Caregiving Walking Stick Powered by Ultra-Low-Frequency Human Motion
+S3,W3124032351,2021,167,1,to screen,,Fully printed origami thermoelectric generators for energy-harvesting
+S3,W3118776363,2021,165,1,to screen,,"Multifunctional Coaxial Energy Fiber toward Energy Harvesting, Storage, and Utilization"
+S3,W3137993227,2021,164,1,to screen,,"Indoor photovoltaics, The Next Big Trend in solution‐processed solar cells"
+S3,W3118250298,2021,164,1,screened earlier: include,W3118250298,Energy-Aware System Design for Autonomous Wireless Sensor Nodes: A Comprehensive Review
+S3,W3163755028,2021,162,1,to screen,,"Internet of Things 2.0: Concepts, Applications, and Future Directions"
+S3,W3133703972,2021,161,1,to screen,,Triboelectric Nanogenerators and Hybridized Systems for Enabling Next-Generation IoT Applications
+S3,W3201907640,2021,159,1,to screen,,An Ultrarobust and High‐Performance Rotational Hydrodynamic Triboelectric Nanogenerator Enabled by Automatic Mode Switching and Charge Excitation
+S3,W3199090051,2021,157,1,to screen,,An underwater flag-like triboelectric nanogenerator for harvesting ocean current energy under extremely low velocity condition
+S3,W3153410438,2021,155,1,to screen,,Machine learning-enabled textile-based graphene gas sensing with energy harvesting-assisted IoT application
+S3,W3206817600,2021,152,1,to screen,,Anti-freezing organohydrogel triboelectric nanogenerator toward highly efficient and flexible human-machine interaction at − 30 °C
+S3,W3126376997,2021,152,1,to screen,,Spherical triboelectric nanogenerator based on spring-assisted swing structure for effective water wave energy harvesting
+S3,W3217773305,2021,148,1,to screen,,Self-Powered Sensing for Smart Agriculture by Electromagnetic–Triboelectric Hybrid Generator
+S3,W3193610036,2021,146,1,to screen,,The Challenges and Emerging Technologies for Low-Power Artificial Intelligence IoT Systems
+S3,W3167838795,2021,146,1,screened earlier: include,W3167838795,Task Scheduling for Energy-Harvesting-Based IoT: A Survey and Critical Analysis
+S3,W3167128361,2021,143,1,to screen,,Advances in organic thermoelectric materials and devices for smart applications
+S3,W3179950249,2021,140,0,failed automated screen,,3D Printed Micro‐Electrochemical Energy Storage Devices: From Design to Integration
+S3,W3127719187,2021,140,1,to screen,,"A Self-Powered, Real-Time, LoRaWAN IoT-Based Soil Health Monitoring System"
+S3,W3121089083,2021,139,1,to screen,,Computation Energy Efficiency Maximization for a NOMA-Based WPT-MEC Network
+S3,W3176391215,2021,137,0,failed automated screen,,Near‐Infrared Light Triggered Self‐Powered Mechano‐Optical Communication System using Wearable Photodetector Textile
+S3,W3177549414,2021,136,1,to screen,,Triboelectric Nanogenerators for Self‐Powered Wound Healing
+S3,W4280517544,2022,571,0,failed automated screen,,Flexible self-charging power sources
+S3,W4220847015,2022,527,1,to screen,,Artificial Intelligence‐Enabled Sensing Technologies in the 5G/Internet of Things Era: From Virtual Reality/Augmented Reality to the Digital Twin
+S3,W4292491254,2022,415,1,to screen,,Micro-thermoelectric devices
+S3,W4312114819,2022,413,1,to screen,,Multidiscipline Applications of Triboelectric Nanogenerators for the Intelligent Era of Internet of Things
+S3,W4309491910,2022,379,1,to screen,,Triboelectric Nanogenerator Enabled Wearable Sensors and Electronics for Sustainable Internet of Things Integrated Green Earth
+S3,W4281610279,2022,311,1,to screen,,Room-temperature high-precision printing of flexible wireless electronics based on MXene inks
+S3,W4210840103,2022,302,1,to screen,,Recent Trends in Underwater Visible Light Communication (UVLC) Systems
+S3,W4210711060,2022,259,1,to screen,,Advances in High‐Performance Autonomous Energy and Self‐Powered Sensing Textiles with Novel 3D Fabric Structures
+S3,W4285613508,2022,252,1,to screen,,"Human body IoT systems based on the triboelectrification effect: energy harvesting, sensing, interfacing and communication"
+S3,W4310477913,2022,250,1,to screen,,A review of single electrode triboelectric nanogenerators
+S3,W4295789114,2022,192,1,to screen,,Energy Consumption Minimization for Data Collection From Wirelessly-Powered IoT Sensors: Session-Specific Optimal Design With DRL
+S3,W4291237399,2022,176,1,to screen,,All‐Solid‐State Thin Film Lithium/Lithium‐Ion Microbatteries for Powering the Internet of Things
+S3,W4297874889,2022,176,1,to screen,,High-Performance Flexible Piezoelectric Nanogenerator Based on Electrospun PVDF-BaTiO 3 Nanofibers for Self-Powered Vibration Sensing Applications
+S3,W4313197670,2022,169,0,failed automated screen,,Wirelessly powered large-area electronics for the Internet of Things
+S3,W4220940494,2022,169,1,to screen,,Toward a New Era of Sustainable Energy: Advanced Triboelectric Nanogenerator for Harvesting High Entropy Energy
+S3,W4220739364,2022,167,1,to screen,,Siloxene/PVDF Composite Nanofibrous Membrane for High‐Performance Triboelectric Nanogenerator and Self‐Powered Static and Dynamic Pressure Sensing Applications
+S3,W4282982043,2022,163,0,failed automated screen,,Deep Learning Assisted Body Area Triboelectric Hydrogel Sensor Network for Infant Care
+S3,W3189642105,2022,161,1,to screen,,RIS-Assisted UAV Communications for IoT With Wireless Power Transfer Using Deep Reinforcement Learning
+S3,W4212907610,2022,161,1,to screen,,Multi‐Parameter Optimized Triboelectric Nanogenerator Based Self‐Powered Sensor Network for Broadband Aeolian Vibration Online‐Monitoring of Transmission Lines
+S3,W4210962751,2022,160,1,to screen,,Flexible Wood-Based Triboelectric Self-Powered Smart Home System
+S3,W4289745525,2022,155,1,to screen,,Integrated Self‐Powered Sensors Based on 2D Material Devices
+S3,W4312155303,2022,152,1,to screen,,Self-powered high-sensitivity all-in-one vertical tribo-transistor device for multi-sensing-memory-computing
+S3,W4283155505,2022,151,1,to screen,,Self-powered sensing systems with learning capability
+S3,W4289653792,2022,150,1,to screen,,A Highly Sensitive Triboelectric Vibration Sensor for Machinery Condition Monitoring
+S3,W4225386102,2022,149,1,to screen,,A high-performance flexible triboelectric nanogenerator based on cellulose acetate nanofibers and micropatterned PDMS films as mechanical energy harvester and self-powered vibrational sensor
+S3,W4224087647,2022,149,1,to screen,,Self-powered environmental monitoring via a triboelectric nanogenerator
+S3,W4311322265,2022,136,1,to screen,,Dynamic Task Offloading for Mobile Edge Computing with Hybrid Energy Supply
+S3,W4312607878,2022,136,1,to screen,,"Microwave-Enabled Wearables: Underpinning Technologies, Integration Platforms, and Next-Generation Roadmap"
+S3,W4223940114,2022,133,1,screened earlier: include,W4223940114,A Comprehensive Survey on RF Energy Harvesting: Applications and Performance Determinants
+S3,W4293733547,2022,126,1,to screen,,Recent Progress on Triboelectric Nanogenerators for Vibration Energy Harvesting and Vibration Sensing
+S3,W4225264732,2022,126,1,to screen,,Self-Powered Rain Droplet Sensor Based on a Liquid-Solid Triboelectric Nanogenerator
+S3,W4220873445,2022,126,1,to screen,,Waste textiles as the versatile triboelectric energy-harvesting platform for self-powered applications in sports and athletics
+S3,W4296747768,2022,125,1,to screen,,Environmental Self‐Adaptive Wind Energy Harvesting Technology for Self‐Powered System by Triboelectric‐Electromagnetic Hybridized Nanogenerator with Dual‐Channel Power Management Topology
+S3,W4307341898,2022,122,1,to screen,,Thermoelectric Silver‐Based Chalcogenides
+S3,W4292487303,2022,121,0,failed automated screen,,A Zinc‐Ion Battery‐Type Self‐Powered Pressure Sensor with Long Service Life
+S3,W4285070849,2022,120,1,to screen,,Resource Allocation in Backscatter-Assisted Wireless Powered MEC Networks With Limited MEC Computation Capacity
+S3,W4281670579,2022,119,1,to screen,,An Improved Optimization Technique for Energy Harvesting System with Grid connected Power for Green House Management
+S3,W4312220779,2022,117,1,to screen,,A self-powered β-Ni(OH)2/MXene based ethanol sensor driven by an enhanced triboelectric nanogenerator based on β-Ni(OH)2@PVDF at room temperature
+S3,W3163858617,2022,116,1,to screen,,Robust Beamforming Design and Time Allocation for IRS-Assisted Wireless Powered Communication Networks
+S3,W4286111695,2022,113,1,to screen,,Dairy 4.0: Intelligent Communication Ecosystem for the Cattle Animal Welfare with Blockchain and IoT Enabled Technologies
+S3,W4214496279,2022,112,1,to screen,,AI-based modeling and data-driven evaluation for smart farming-oriented big data architecture using IoT with energy harvesting capabilities
+S3,W4293056493,2022,111,1,to screen,,A Machine‐Learning‐Enhanced Simultaneous and Multimodal Sensor Based on Moist‐Electric Powered Graphene Oxide
+S3,W4213352348,2022,111,1,to screen,,Filling the gap between topological insulator nanomaterials and triboelectric nanogenerators
+S3,W4206303533,2022,110,1,to screen,,Wearable Triboelectric Nanogenerator from Waste Materials for Autonomous Information Transmission via Morse Code
+S3,W4295012022,2022,108,1,to screen,,Flexible and highly piezoelectric nanofibers with organic–inorganic coaxial structure for self-powered physiological multimodal sensing
+S3,W4213087966,2022,108,1,screened earlier: include,W4213087966,A Novel Adaptive Cluster Based Routing Protocol for Energy-Harvesting Wireless Sensor Networks
+S3,W4307574590,2022,107,1,to screen,,Sustainable Triboelectric Materials for Smart Active Sensing Systems
+S3,W4221056281,2022,107,1,to screen,,"Flexible all-inorganic Sm-doped PMN-PT film with ultrahigh piezoelectric coefficient for mechanical energy harvesting, motion sensing, and human-machine interaction"
+S3,W4310354865,2022,106,1,to screen,,Rectifier Circuits for RF Energy Harvesting and Wireless Power Transfer Applications: A Comprehensive Review Based on Operating Conditions
+S3,W4220745798,2022,106,1,to screen,,Hybrid energy harvesting for self-powered rotor condition monitoring using maximal utilization strategy in structural space and operation process
+S3,W4309349911,2022,105,1,to screen,,Smart dual battery management system for expanding lifespan of wireless sensor node
+S3,W4224000354,2022,104,1,screened earlier: include,W4224000354,Wireless Power Transfer in Wirelessly Powered Sensor Networks: A Review of Recent Progress
+S3,W4220910238,2022,101,1,screened earlier: include,W4220910238,"Wireless power transfer and energy harvesting in distributed sensor networks: Survey, opportunities, and challenges"
+S3,W4290052347,2022,98,1,to screen,,A graded metamaterial for broadband and high-capability piezoelectric energy harvesting
+S3,W4285092020,2022,98,1,to screen,,Durability Improvement of Breeze‐Driven Triboelectric‐Electromagnetic Hybrid Nanogenerator by a Travel‐Controlled Approach
+S3,W4283591306,2022,97,1,to screen,,A Highly integrated flexible photo-rechargeable system based on stable ultrahigh-rate quasi-solid-state zinc-ion micro-batteries and perovskite solar cells
+S3,W4309165241,2022,95,1,to screen,,Flexible PVDF–TrFE Nanocomposites with Ag-decorated BCZT Heterostructures for Piezoelectric Nanogenerator Applications
+S3,W4295854181,2022,95,0,failed automated screen,,Machine learning-augmented wearable triboelectric human-machine interface in motion identification and virtual reality
+S3,W4293530266,2022,95,1,to screen,,Review on Innovative Piezoelectric Materials for Mechanical Energy Harvesting
+S3,W4212845969,2022,93,0,failed automated screen,,The integration of flexible dye-sensitized solar cells and storage devices towards wearable self-charging power systems: A review
+S3,W4387259010,2023,425,1,to screen,,Energy Management Systems in Sustainable Smart Cities Based on the Internet of Energy: A Technical Review
+S3,W4318014814,2023,388,0,"in corpus, failed automated screen",W4318014814,Holistic survey on energy aware routing techniques for IoT applications
+S3,W4382877131,2023,324,0,failed automated screen,,"Battery technologies and functionality of battery management system for EVs: Current status, key challenges, and future prospectives"
+S3,W4385219128,2023,319,1,to screen,,Technological advancements toward smart energy management in smart cities
+S3,W4319071782,2023,298,1,to screen,,An Advanced Strategy to Enhance TENG Output: Reducing Triboelectric Charge Decay
+S3,W4321611307,2023,211,1,to screen,,"Advances in triboelectric nanogenerator technology—applications in self-powered sensors, Internet of things, biomedicine, and blue energy"
+S3,W4317528923,2023,211,1,to screen,,Internet of Things in aquaculture: A review of the challenges and potential solutions based on current and future trends
+S3,W4313555872,2023,201,1,screened earlier: include,W4313555872,"Next-Generation IoT Devices: Sustainable Eco-Friendly Manufacturing, Energy Harvesting, and Wireless Connectivity"
+S3,W4360982616,2023,177,1,to screen,,Fabrication of Advanced Cellulosic Triboelectric Materials via Dielectric Modulation
+S3,W4317356512,2023,173,1,to screen,,Mechanical intelligent wave energy harvesting and self-powered marine environment monitoring
+S3,W4386113723,2023,171,1,to screen,,Backscatter Communication Meets Practical Battery-Free Internet of Things: A Survey and Outlook
+S3,W4366334395,2023,169,1,to screen,,"Recent Advancements in IoT Implementation for Environmental, Safety, and Production Monitoring in Underground Mines"
+S3,W4376131535,2023,154,1,to screen,,Rational Design of Cellulosic Triboelectric Materials for Self-Powered Wearable Electronics
+S3,W4360824661,2023,152,1,to screen,,Mechanoluminescent-Triboelectric Bimodal Sensors for Self-Powered Sensing and Intelligent Control
+S3,W4327710065,2023,143,1,screened earlier: exclude,W4327710065,Roadmap on energy harvesting materials
+S3,W4323022416,2023,143,1,to screen,,Smart Irrigation Systems: Overview
+S3,W4389052496,2023,139,1,screened earlier: include,W4389052496,A comprehensive review of energy harvesting and routing strategies for IoT sensors sustainability and communication technology
+S3,W4362723515,2023,134,0,failed automated screen,,Recent Advances in Artificial Intelligence Sensors
+S3,W4386601277,2023,130,1,to screen,,"Spectrum Sensing, Clustering Algorithms, and Energy-Harvesting Technology for Cognitive-Radio-Based Internet-of-Things Networks"
+S3,W4313830371,2023,125,1,to screen,,A multi-stable ultra-low frequency energy harvester using a nonlinear pendulum and piezoelectric transduction for self-powered sensing
+S3,W4386252867,2023,122,1,to screen,,"Crystalline Porous Material‐Based Nanogenerators: Recent Progress, Applications, Challenges, and Opportunities"
+S3,W4365796221,2023,121,1,to screen,,Emerging indoor photovoltaics for self-powered and self-aware IoT towards sustainable energy management
+S3,W4313479382,2023,118,1,to screen,,Advances in self-powered sports monitoring sensors based on triboelectric nanogenerators
+S3,W4408676793,2023,114,1,to screen,,THE ROLE OF SEMICONDUCTING ELECTRIDES IN MECHANICAL ENERGY CONVERSION AND PIEZOELECTRIC APPLICATIONS: A SYSTEMATIC LITERATURE REVIEW
+S3,W4377091447,2023,113,0,failed automated screen,,Principle and recent progress of triboelectric pressure sensors for wearable applications
+S3,W4311116310,2023,108,1,to screen,,A Self‐Powered Portable Nanowire Array Gas Sensor for Dynamic NO 2 Monitoring at Room Temperature
+S3,W4389243279,2023,106,1,to screen,,Transparent Self‐Healing Anti‐Freezing Ionogel for Monolayered Triboelectric Nanogenerator and Electromagnetic Energy‐Based Touch Panel
+S3,W4385856953,2023,102,1,to screen,,Triboelectric-electromagnetic hybrid generator based self-powered flexible wireless sensing for food monitoring
+S3,W4318823680,2023,102,1,to screen,,A high-output silk-based triboelectric nanogenerator with durability and humidity resistance
+S3,W4321996760,2023,97,1,to screen,,Recent Advances in Mechanical Vibration Energy Harvesters Based on Triboelectric Nanogenerators
+S3,W4389616778,2023,96,1,to screen,,Recent progress in molybdenum disulfide (MoS2) based flexible nanogenerators: An inclusive review
+S3,W4379979932,2023,96,1,to screen,,Self-Powered Photodetector with High Efficiency and Polarization Sensitivity Enabled by WSe2/Ta2NiSe5/WSe2 van der Waals Dual Heterojunction
+S3,W4367835791,2023,96,1,to screen,,Wearable bending wireless sensing with autonomous wake-up by piezoelectric and triboelectric hybrid nanogenerator
+S3,W4323348773,2023,96,1,to screen,,Flexible Triboelectric Tactile Sensor Based on a Robust MXene/Leather Film for Human–Machine Interaction
+S3,W4319083634,2023,94,1,to screen,,Rationally Designed Anti‐Glare Panel Arrays as Highway Wind Energy Harvester
+S3,W4317930888,2023,94,1,to screen,,Recent Progress in Self-Powered Wireless Sensors and Systems Based on TENG
+S3,W4323644407,2023,93,1,to screen,,Intelligent Resource Allocation for Edge-Cloud Collaborative Networks: A Hybrid DDPG-D3QN Approach
+S3,W4318828854,2023,91,1,to screen,,High-Performance Multiband Ambient RF Energy Harvesting Front-End System for Sustainable IoT Applications—A Review
+S3,W4321502946,2023,90,0,failed automated screen,,"A green, secure, and deep intelligent method for dynamic IoT-edge-cloud offloading scenarios"
+S3,W4378417835,2023,89,1,to screen,,Machine learning-assisted self-powered intelligent sensing systems based on triboelectricity
+S3,W4318762071,2023,88,1,to screen,,Age of Information: Foundations and Applications
+S3,W4388965234,2023,87,1,to screen,,Achieving Ultra‐Durability and High Output Performance of Triboelectric Nanogenerators
+S3,W4317106067,2023,87,0,failed automated screen,,Self‐Powered Nanofluidic Pressure Sensor with a Linear Transfer Mechanism
+S3,W4387939111,2023,86,1,to screen,,"Recent advances in correlation and integration between vibration control, energy harvesting and monitoring"
+S3,W4387520763,2023,86,1,to screen,,Factors affecting the performance of flexible triboelectric nanogenerators (F-TENGs) and their sensing capabilities: A comprehensive review
+S3,W4387821759,2023,85,1,to screen,,Bionic Blade Lift‐Drag Combination Triboelectric‐Electromagnetic Hybrid Generator with Enhanced Aerodynamic Performance for Wind Energy Harvesting
+S3,W4367146808,2023,85,1,to screen,,Physical Layer Security for Wireless-Powered Ambient Backscatter Cooperative Communication Networks
+S3,W4387789490,2023,84,1,to screen,,DRL-Based Computation Rate Maximization for Wireless Powered Multi-AP Edge Computing
+S3,W4320725762,2023,84,1,to screen,,Powering internet-of-things from ambient energy: a review
+S3,W4383897160,2023,83,1,to screen,,Excellent-Moisture-Resistance Fluorinated Polyimide Composite Film and Self-Powered Acoustic Sensing
+S3,W4319791607,2023,83,1,to screen,,Highly Electronegative V 2 CT x /Silicone Nanocomposite‐Based Serpentine Triboelectric Nanogenerator for Wearable Self‐Powered Sensors and Sign Language Interpretation
+S3,W4388120094,2023,80,1,to screen,,Recent Progress in Application‐Oriented Self‐Powered Microelectronics
+S3,W4387568522,2023,80,0,failed automated screen,,Internet of Things integrated with solar energy applications: a state-of-the-art review
+S3,W4385981452,2023,80,1,to screen,,Small wind turbines and their potential for internet of things applications
+S3,W4313656015,2023,79,0,failed automated screen,,COVID-19 clinical waste reuse: A triboelectric touch sensor for IoT-cloud supported smart hand sanitizer dispenser
+S3,W4389859472,2023,78,1,to screen,,Deep‐Learning‐Assisted Neck Motion Monitoring System Self‐Powered Through Biodegradable Triboelectric Sensors
+S3,W4319659589,2023,77,1,to screen,,A multimodal E-shaped piezoelectric energy harvester with a built-in bistability and internal resonance
+S3,W4387541860,2023,75,0,failed automated screen,,"A comprehensive review on perovskite and its functional composites in smart textiles: Progress, challenges, opportunities, and future directions"
+S3,W4317677514,2023,75,1,to screen,,Human motion recognition by a shoes-floor triboelectric nanogenerator and its application in fall detection
+S3,W4375851287,2023,74,0,failed automated screen,,"Challenges, recent development, and opportunities of smart waste collection: A review"
+S3,W4390938806,2024,242,1,screened earlier: include,W4390938806,"RF Energy Harvesting Techniques for Battery-Less Wireless Sensing, Industry 4.0, and Internet of Things: A Review"
+S3,W4393065864,2024,184,1,to screen,,"Wireless Power Transfer Technologies, Applications, and Future Trends: A Review"
+S3,W4401276381,2024,182,1,screened earlier: include,W4401276381,Ocean wave energy harvesting with high energy density and self-powered monitoring system
+S3,W4399210990,2024,182,1,to screen,,"Gel-Based Triboelectric Nanogenerators for Flexible Sensing: Principles, Properties, and Applications"
+S3,W4392432836,2024,158,1,to screen,,Recent advances in metal-organic framework-based self-powered sensors: A promising energy harvesting technology
+S3,W4400699693,2024,155,1,to screen,,A review on the current status of dye‐sensitized solar cells: Toward sustainable energy
+S3,W4392592607,2024,150,1,to screen,,Enhanced Piezoelectric Energy Harvester by Employing Freestanding Single‐Crystal BaTiO 3 Films in PVDF‐TrFE Based Composites
+S3,W4400146436,2024,147,1,to screen,,Photovoltaics for indoor energy harvesting
+S3,W4391898562,2024,136,1,to screen,,Fluid Oscillation‐Driven Bi‐Directional Air Turbine Triboelectric Nanogenerator for Ocean Wave Energy Harvesting
+S3,W4392581052,2024,131,1,to screen,,Ambient IoT: A Missing Link in 3GPP IoT Devices Landscape
+S3,W4391315787,2024,121,1,to screen,,Hierarchical piezoelectric composite film for self-powered moisture detection and wearable biomonitoring
+S3,W4403074369,2024,116,1,to screen,,Additive engineering for Sb2S3 indoor photovoltaics with efficiency exceeding 17%
+S3,W4393381737,2024,114,1,to screen,,Intelligent wireless power transfer via a 2-bit compact reconfigurable transmissive-metasurface-based router
+S3,W4391589051,2024,111,1,to screen,,A comprehensive survey of energy-efficient computing to enable sustainable massive IoT networks
+S3,W4391556820,2024,107,1,to screen,,IoT-enhanced smart road infrastructure systems for comprehensive real-time monitoring
+S3,W4401025402,2024,106,1,to screen,,Self-powered electrochemical sensor based on photoelectrode: An up-to-date review
+S3,W4402537379,2024,104,0,failed automated screen,,A comprehensive review on triboelectric sensors and AI-integrated systems
+S3,W4405778143,2024,102,1,screened earlier: include,W4405778143,Energy harvesting techniques for wireless sensor networks: A systematic literature review
+S3,W4400493278,2024,101,1,to screen,,Ultrafast Response and Threshold Adjustable Intelligent Thermoelectric Systems for Next-Generation Self-Powered Remote IoT Fire Warning
+S3,W4392023567,2024,101,1,screened earlier: include,W4392023567,The Internet of Batteryless Things
+S3,W4403044303,2024,99,1,to screen,,Printed-scalable microstructure BaTiO3/ecoflex nanocomposite for high-performance triboelectric nanogenerators and self-powered human-machine interaction
+S3,W4391112808,2024,98,1,to screen,,Self-powered system by a suspension structure-based triboelectric-electromagnetic-piezoelectric hybrid generator for unifying wind energy and vibration harvesting with vibration attenuation function
+S3,W4405560984,2024,94,1,to screen,,Advancement in piezoelectric nanogenerators for acoustic energy harvesting
+S3,W4403140661,2024,92,1,to screen,,"Thermo‐Chemo‐Mechanically Robust, Multifunctional MXene/PVA/PAA‐Hanji Textile with Energy Harvesting, EMI Shielding, Flame‐Retardant, and Joule Heating Capabilities"
+S3,W4404794581,2024,90,1,to screen,,Adaptive wireless-powered network based on CNN near-field positioning by a dual-band metasurface
+S3,W4399506379,2024,90,1,to screen,,Advanced design of triboelectric nanogenerators for future eco-smart cities
+S3,W4391563098,2024,90,1,to screen,,"A Review of Recent Advances in Human-Motion Energy Harvesting Nanogenerators, Self-Powering Smart Sensors and Self-Charging Electronics"
+S3,W4390599477,2024,89,1,to screen,,Triboelectric gait sensing analysis system for self‐powered IoT ‐based human motion monitoring
+S3,W4396707687,2024,88,1,to screen,,Magnetoelectric microelectromechanical and nanoelectromechanical systems for the IoT
+S3,W4391956702,2024,87,1,to screen,,"Advancements in Bio-inspired Self-Powered Wireless Sensors: Materials, Mechanisms, and Biomedical Applications"
+S3,W4403652281,2024,86,1,to screen,,Sustainable materials systems for triboelectric nanogenerator
+S3,W4399992218,2024,84,1,to screen,,Advancements in polymer nanofiber-based piezoelectric nanogenerators: Revolutionizing self-powered wearable electronics and biomedical applications
+S3,W4399501188,2024,84,1,to screen,,Navigating the future of flow-induced vibration-based piezoelectric energy harvesting
+S3,W4402508663,2024,83,1,to screen,,Toward AI-Enabled Green 6G Networks: A Resource Management Perspective
+S3,W4405124990,2024,82,0,failed automated screen,,"ZnO nanowire UV photodetectors: At the intersection of flexibility, biocompatibility, and visible blindness"
+S3,W4392013272,2024,81,1,to screen,,Wearable All‐Fabric Hybrid Energy Harvester to Simultaneously Harvest Radiofrequency and Triboelectric Energy
+S3,W4400335089,2024,79,0,failed automated screen,,"Enhancing sustainable 5G powered agriculture 4.0 : Summary of low power connectivity, internet of UAV things, AI solutions and research trends"
+S3,W4391905913,2024,79,1,to screen,,The intrinsic impact of dielectric constant on output generation of triboelectric nanogenerators
+S3,W4390542648,2024,79,1,screened earlier: include,W4390542648,A novel energy optimization framework to enhance the performance of sensor nodes in Industry 4.0
+S3,W4402467770,2024,78,1,to screen,,Self-powered wearable Internet of Things sensors for human-machine interfaces: A systematic literature review and science mapping analysis
+S3,W4393182792,2024,76,1,to screen,,Multifunctional flame-retardant cotton fabric with hydrophobicity and electrical conductivity for wearable smart textile and self-powered fire-alarm system
+S3,W4393200495,2024,76,1,to screen,,A Combined Wind Harvesting and Speed Sensing System Based on Constant‐Voltage Triboelectric Nanogenerator
+S3,W4392713943,2024,76,1,to screen,,Micro energy harvesting for IoT platform: Review analysis toward future research opportunities
+S3,W4402891693,2024,75,1,to screen,,Stretchable Self-Powered TENG Sensor Array for Human-Robot Interaction Based on Conductive Ionic Gels and LSTM Neural Network
+S3,W4400102113,2024,75,1,to screen,,Hybridized triboelectric-electromagnetic nanogenerators for efficient harvesting of wave energy for self-powered ocean buoy
+S3,W4392920355,2024,75,1,to screen,,Smart and Sustainable Wireless Electric Vehicle Charging Strategy with Renewable Energy and Internet of Things Integration
+S3,W4403918183,2024,74,1,to screen,,Self-powered visualized tactile-acoustic sensor for accurate artificial perception with high brightness and record-low detection limit
+S3,W4401289844,2024,74,1,to screen,,Triboelectric Nanogenerators with Machine Learning for Internet of Things
+S3,W4390547349,2024,68,1,to screen,,Intelligent Self-Optimization for Task Offloading in LEO-MEC-Assisted Energy-Harvesting-UAV Systems
+S3,W4390703708,2024,67,1,screened earlier: include,W4390703708,Renewable Energy Harvesting for Wireless Sensor Networks in Precision Agriculture
+S3,W4390811661,2024,67,1,to screen,,Water droplet energy harvesting
+S3,W4391097288,2024,65,1,to screen,,Integrated acoustic metamaterial triboelectric nanogenerator for joint low-frequency acoustic insulation and energy harvesting
+S3,W4402302780,2024,63,0,failed automated screen,,Enhancing self-induced polarization of PVDF-based triboelectric film by P-doped g-C3N4 for ultrasensitive triboelectric pressure sensors
+S3,W4400936225,2024,63,1,to screen,,Advancement in indoor energy harvesting through flexible perovskite photovoltaics for self- powered IoT applications
+S3,W4402136008,2024,61,1,to screen,,Self‐Sustained Artificial Internet of Things Based on Vibration Energy Harvesting Technology: Toward the Future Eco‐Society
+S3,W4390728323,2024,61,1,to screen,,Emerging nano-enabled gas sensor for environmental monitoring – Perspectives and open challenges
+S3,W4400877583,2024,60,1,to screen,,Joint Trajectory Design and Resource Allocation in UAV-Enabled Heterogeneous MEC Systems
+S3,W4402217167,2024,59,1,to screen,,Multi-Agent DRL-Based Energy Harvesting for Freshness of Data in UAV-Assisted Wireless Sensor Networks
+S3,W4391874640,2024,57,1,to screen,,Tailless Information–Energy Metasurface
+S3,W4400284965,2024,56,1,to screen,,Application of triboelectric nanogenerator in self-powered motion detection devices: A review
+S3,W4410582831,2025,176,1,to screen,,Wireless Sensor Networks: From Fundamentals and Applications to Innovations and Future Trends
+S3,W7217903914,2025,174,1,to screen,,VLSI-Integrated Energy Harvesting Architectures for Battery-Free IoT Edge Systems
+S3,W4413257253,2025,122,1,to screen,,Microalgal biorefineries: a systematic review of technological trade-offs and innovation pathways
+S3,W4407881242,2025,109,1,to screen,,Advances in Wearable Biosensors for Wound Healing and Infection Monitoring
+S3,W4410996813,2025,93,1,screened earlier: include,W4410996813,Self-powered sensing platform based on triboelectric nanogenerators towards intelligent mining industry
+S3,W4414473771,2025,75,1,to screen,,Advances in Intelligent Nano‐Micro‐Scale Sensors and Actuators: Moving toward Self‐Sustained Edge AI Microsystems
+S3,W4410310792,2025,70,1,to screen,,Photothermal‐Responsive Aerogel‐Hydrogel Binary System for Efficient Water Purification and All‐Weather Hydrovoltaic Generation
+S3,W4405971591,2025,70,1,to screen,,Enhanced Acoustoelectric Energy Harvesting with Ti3C2Tx MXene in an All-Fiber Nanogenerator
+S3,W4412655039,2025,69,1,to screen,,Piezoelectric‐Triboelectric Hybrid Nanogenerator for Energy Harvesting and Self‐Powered Sensing Applications
+S3,W4410293251,2025,69,1,to screen,,"Battery‐Free, Stretchable, and Autonomous Smart Packaging"
+S3,W4409224583,2025,63,1,screened earlier: include,W4409224583,Advancements in energy harvesting techniques for sustainable IoT devices
+S3,W7114811108,2025,62,1,to screen,,Energy nexus: MXene–MOF–chalcogenide hybrids triboelectric nanogenerators (TENGs) for self-powered supercapacitor storage with machine learning insights
+S3,W4407354427,2025,62,1,to screen,,Bio-inspired structures for energy harvesting self-powered sensing and smart monitoring
+S3,W4406025938,2025,60,1,to screen,,"A Comprehensive Review and Analysis of the Design Aspects, Structure, and Applications of Flexible Wearable Antennas"
+S3,W4409985503,2025,59,1,to screen,,Zero-Energy Devices for 6G: Technical Enablers at a Glance
+S3,W4416608858,2025,56,1,to screen,,Flexible humidity sensors for diverse applications
+S3,W4416334054,2025,55,1,to screen,,Moist-electromagnetic coupling enabled by ionic-electronic polymer diodes for wireless energy modulation
+S3,W4410540698,2025,55,1,to screen,,Flexible wearable devices based on self-powered energy supply
+S3,W4409996737,2025,52,1,to screen,,"Highly elastic, lightweight, and high-performance all-aerogel triboelectric nanogenerator for self-powered intelligent fencing training"
+S3,W4411607329,2025,51,1,to screen,,Integration of AI in Self-Powered IoT Sensor Systems
+S3,W4411193891,2025,51,1,to screen,,Self-powered and self-calibrated sensing system for real-time environmental monitoring
+S3,W4409552614,2025,51,1,to screen,,Exploration of Advanced Applications of Triboelectric Nanogenerator-Based Self-Powered Sensors in the Era of Artificial Intelligence
+S3,W4416824239,2025,50,1,to screen,,Advances in Triboelectric Nanogenerators With Rotating Structure
+S3,W4413104489,2025,50,1,to screen,,"Textile-based triboelectric nanogenerators: A critical review of materials, fabric designs, and washability for wearable applications"
+S3,W4412942748,2025,50,1,to screen,,"Printed Sensors for Environmental Monitoring: Advancements, Challenges, and Future Directions"
+S3,W4409019008,2025,50,1,to screen,,Stackelberg Game-Based Multi-Agent Algorithm for Resource Allocation and Task Offloading in MEC-Enabled C-ITS
+S3,W4408716856,2025,50,1,to screen,,Eco-Friendly IoT: Leveraging Energy Harvesting for a Sustainable Future
+S3,W4406014924,2025,48,1,to screen,,Machine Learning Applications in Energy Harvesting Internet of Things Networks: A Review
+S3,W4409103586,2025,47,1,to screen,,"Efficient energy harvesting using triboelectric nanogenerators (TENGs): Integration with technologies, wearable applications, and future trends"
+S3,W4410035917,2025,46,1,to screen,,"Constructing Water‐Retaining/Ion‐Regulating Bi‐Layers for Highly Durable, All‐Climate, Efficient Moisture Electric Generators"
+S3,W4412048262,2025,45,1,to screen,,"A Review on Advancing Electromagnetic Wave Absorption in Metamaterials: Progress, Challenges, Theoretical Background, and Advanced Technological Applications"
+S3,W4406721939,2025,44,1,to screen,,Survey of energy-efficient fog computing: Techniques and recent advances
+S3,W4412093184,2025,43,1,to screen,,How Beyond-5G and 6G Makes IIoT and the Smart Grid Green—A Survey
+S3,W4411889037,2025,42,1,to screen,,"RF Energy-Harvesting Techniques: Applications, Recent Developments, Challenges, and Future Opportunities"
+S3,W4408154813,2025,42,1,to screen,,Advancement of AI-assisted self-powered healthcare sensing systems
+S3,W4410808650,2025,41,1,to screen,,Joint Resource Management for Energy-Efficient UAV-Assisted SWIPT-MEC: A Deep Reinforcement Learning Approach
+S3,W4413216304,2025,40,0,failed automated screen,,IoT-based monitoring and control for optimized plant growth in smart greenhouses using soil and hydroponic systems
+S3,W4412727725,2025,40,1,to screen,,"A Self‐Sustainable, Ultrarobust and High‐Power‐Density Triboelectric Nanogenerator for In Situ Powering of Marine Internet of Things"
+S3,W4410835502,2025,39,1,to screen,,Real-time energy-efficient framework for multi-source harvesting and adaptive communication IIoT networks
+S3,W4411237062,2025,38,1,to screen,,Reliable perovskite indoor photovoltaics for self-powered devices
+S3,W4410359923,2025,37,1,to screen,,Integrating artificial intelligence with piezoelectric nanogenerators: a review on advancements in smart energy harvesting technologies
+S3,W4408962946,2025,37,1,to screen,,Triboelectric nanogenerators for self-powered sensors and other applications
+S3,W4411135620,2025,34,1,to screen,,Harnessing vibrations: A review on structural architecture and design ideology of the cantilever beam based piezoelectric energy harvesters
+S3,W4410051678,2025,34,1,to screen,,Inorganic Dielectric Materials Coupling Micro‐/Nanoarchitectures for State‐of‐the‐Art Biomechanical‐to‐Electrical Energy Conversion Devices
+S3,W4407690692,2025,34,1,to screen,,Advancements in Laser and LED-Based Optical Wireless Power Transfer for IoT Applications: A Comprehensive Review
+S3,W4407556454,2025,34,1,to screen,,Recent progress of biosensors based on thermoelectric effects for monitoring physical activity and environment monitoring
+S3,W4409010666,2025,33,1,to screen,,Radical-activable charge-transfer cocrystals for solar thermoelectric generator toward information conversion
+S3,W4416975317,2025,32,1,to screen,,Ionogel-based flexible electronics
+S3,W4411991916,2025,32,1,to screen,,Emerging sensing systems based on triboelectric nanogenerator
+S3,W4410350828,2025,32,1,to screen,,Advances in the engineering of MXenes-based sensors: A transition towards advanced sensing technologies
+S3,W4410351187,2025,31,1,to screen,,"Hybrid piezo-, pyro-, and triboelectric nanogenerator based on PVDF and rGO composite fibers for a multifunctional approach to energy harvesting applications"
+S3,W4407787957,2025,31,1,to screen,,Power management technologies for triboelectric nanogenerators
+S3,W4411571724,2025,30,1,to screen,,Dielectric‐Free MoS 2 /VO 2 Junction Field‐Effect Transistor with Sensitive and Ultrafast Photoresponse for Light Encrypted Communication
+S3,W4407316675,2025,30,1,to screen,,Attention-Based UAV Trajectory Optimization for Wireless Power Transfer-Assisted IoT Systems
+S3,W4406074154,2025,30,1,to screen,,Human-driven triboelectric nanogenerator via simultaneous harvesting of body-coupled energy
+S3,W4414307516,2025,29,0,failed automated screen,,High-durability pendulum-structured TENG-EMG hybrid with stacked liquid-solid triboelectric layers for efficient low-frequency ocean wave energy capture
+S3,W4413916000,2025,29,0,failed automated screen,,The next-generation digital twin: from advanced sensing towards artificial intelligence-assisted physical-virtual system
+S3,W4410076726,2025,29,1,to screen,,Machine Learning Enhanced Self‐Charging Power Sources
+S3,W4408068736,2025,29,1,to screen,,Passive wireless marine Internet-of-Things buoy based on hybrid nanogenerator with omnidirectional water-wave energy harvesting
+S3,W4409309484,2025,29,1,to screen,,"Green IoT: Energy Efficiency, Renewable Integration, and Security Implications"
+S3,W7125196921,2026,78,1,to screen,,"Energy, Scalability, Data, and Security in Massive IoT: Current Landscape and Future Directions"
+S3,W7125391838,2026,34,1,to screen,,A high-output dynamic bistable electromagnetic energy harvester for ultra-low-frequency rotational excitations
+S3,W7155068573,2026,31,0,failed automated screen,,Bio-inspired magnetically triggered snap-through mechanism for enhanced mechanical-to-electrical energy conversion
+S3,W7133982107,2026,30,1,to screen,,Triboelectric Nanogenerators for Thermal Management Application: Current Progress and Future Prospects
+S3,W4415397892,2026,30,1,to screen,,Developing real-time IoT-enabled next-generation fire alarm systems using SrBi 4 Ti 4 O 15 /PDMS flexible triboelectric nanogenerators
+S3,W7125829086,2026,25,1,to screen,,Multi‐Domain Energy Harvesting with Mode‐Dependent Magneto‐Mechano‐Electric Coupling
+S3,W7155442280,2026,24,1,to screen,,Advances in High‐Performance Energy Harvesting TENG and its Applications
+S3,W7151816170,2026,23,1,to screen,,Bioinspired Flexible and Stretchable Coil Structure from Ti 3 C 2 T x MXene / AgNPs ‐Functionalized Piezoelectric Nanofibers for Enhanced Energy Harvesting
+S3,W7135060850,2026,22,1,to screen,,Origami-structured triboelectric nanogenerator for energy and information co-harvesting from a single hand tap
+S3,W7147482144,2026,17,1,to screen,,"Flexible self-powered electronics: Materials design, structure engineering, and multifunctional integration"
+S3,W7130829979,2026,17,1,to screen,,Self‐Powered Phototriggered Memristor Array with pW‐Level Computing for Monolithic in‐Sensor Vision
+S3,W7131095266,2026,17,1,to screen,,AI-Optimized VLSI Architecture for Energy-Efficient and Sustainable IoT Systems
+S3,W7128470654,2026,17,1,to screen,,A review on energy harvesting for sustainable IoT monitoring systems
+S3,W7124874101,2026,17,1,to screen,,Physical Layer Challenge-Response Authentication Between Ambient Backscatter Devices
+S3,W7171951024,2026,16,1,screened earlier: include,W7171951024,Renewable Energy Power Supply Scheme for Wireless Network Nodes: A Comprehensive Survey
+S3,W4414619632,2026,16,1,to screen,,Flexible thermoelectric materials and devices for sensing applications
+S3,W7152478115,2026,15,1,to screen,,"High‐Performance Transparent, Deformable, and Recoverable Biomimetic Stevia–PVA Hydrogel Triboelectric Nanogenerator with Machine Learning‐Assisted Motion Recognition"
+S3,W7154740421,2026,14,1,to screen,,Ultra‐Robust and Hyperelastic Triboelectric Webbing for Self‐Powered Rehabilitation Sensing with Invisible and Embedded Design
+S3,W7153293317,2026,14,1,screened earlier: include,W7153293317,A battery-free wireless epidermal sensor network for continuous systolic blood pressure monitoring
+S3,W7127321603,2026,14,1,to screen,,A Comprehensive Review on Sustainable Triboelectric Energy Harvesting Using Biowaste-Derived Materials
+S3,W7165481216,2026,13,1,screened earlier: include,W7165481216,Predictive power management for intermittent IoT devices using lightweight machine learning under uncertain energy harvest
+S3,W7159860873,2026,13,1,to screen,,Design and implementation of a low-cost IoT-enabled dual-axis photovoltaic tracking system with experimental and simulation-based validation
+S3,W7134140838,2026,13,1,to screen,,Physically Large Apertures for Wireless Power Transfer: Performance and Regulatory Aspects
+S3,W7131901456,2026,12,1,to screen,,ViPSN 2.0: A Reconfigurable Battery-Free IoT Platform for Vibration Energy Harvesting
+S3,W7128694374,2026,12,1,screened earlier: include,W7128694374,Energy Management and Wakeup for IoT Networks Powered by Energy Harvesting
+S3,W7125613818,2026,12,1,to screen,,"The sentient infrastructure paradigm: a review of novel sensors, digital twins, and AI for civil structural health monitoring"
+S3,W7124679310,2026,12,1,to screen,,"Hybrid textile nanogenerators for wearable energy harvesting: synergistic mechanisms, challenges, and future directions"
+S3,W7118190650,2026,12,1,to screen,,Vapor Deposition Engineering for Thin-Film Microbatteries: From Nanoscale Ionics to Interface-Integrated Architectures
+S3,W7152986905,2026,11,1,to screen,,Advanced flexible composite films of Ti₃C₂Tₓ MXene-CCTO-PVDF for high-performance TENG-based self-powered sensor applications
+S3,W7131384055,2026,11,1,to screen,,Humidity-Adaptive Triboelectric Contact/Noncontact Sensing and Energy Harvesting Enabled by Plant-Ash- and Ammonium-Salt-Coengineered Cellulose Aerogel
+S3,W7160046525,2026,10,1,to screen,,Nature-Driven Biodegradable Composite Film-Based Triboelectric Nanogenerator for Self-Powered Sports Activity Monitoring Applications
+S3,W7143524385,2026,10,0,failed automated screen,,"Nanomaterial-Enabled Smart Textiles: A Decade of Innovation, Challenges, and Future Frontiers Beyond Wearables"
+S3,W7133549454,2026,10,1,to screen,,All-cellulose triboelectric nanogenerators for sustainable energy harvesting and self-powered sensing in smart home applications
+S3,W7131882122,2026,10,1,to screen,,"A Survey on Ambient IoT: Use Cases, Standardization, Enabling Technologies, and Research Directions"
+S3,W7122484034,2026,10,1,to screen,,"5.8 GHz Microstrip Patch Antennas for Wireless Power Transfer: A Comprehensive Review of Design, Optimization, Applications, and Future Trends"
+S3,W7119535310,2026,10,1,to screen,,Industrially Scalable Production of Triboelectric Nanogenerators for Energy Harvesters and Self-Powered Sensors for Motion Sensing
+S3,W7123501624,2026,10,1,to screen,,"Fully solution-processed semi-transparent, flexible, self-powered broadband photodetector based on two-dimensional PbI2 nanoplates"
+S3,W7161058740,2026,9,1,to screen,,A self-powered microsystem with efficient power management for continuous wireless sensing
+S3,W7152414411,2026,9,1,to screen,,"Improving the Seebeck coefficient of flexible thermoelectric sensors: Material design, structure engineering and beyond"
+S3,W7139114741,2026,9,1,to screen,,TENG‐Based Wearable Sensors for Continuous Self‐Powered Health Monitoring
+S3,W7129021887,2026,9,1,to screen,,Underexplored Dimensions of Emerging Indoor Photovoltaics
+S3,W7126065470,2026,9,1,to screen,,Throughput Maximization for Backscatter Communication in Cell-Free Symbiotic Radio Networks With Hybrid CSR-PSR
+S3,W7140113350,2026,9,1,to screen,,Smart-Edge RF Harvesting and Reconfigurable Antenna Array for Sustainable IoT Communication
+S3,W7125811676,2026,9,1,to screen,,"Nanogenerators for energy harvesting: a holistic review of mechanisms, materials, and emerging applications"
+S3,W7131835211,2026,9,1,to screen,,"Wireless Power Transfer and IoT in EV Charging: Opportunities, Challenges, and Future Directions"
+S3,W7163577295,2026,8,1,to screen,,Hybrid High‐Entropy Vibration Energy Harvester for Self‐Powered Sensing in Smart Railways
+S3,W7165914476,2026,8,1,screened earlier: include,W7165914476,Triboelectric Nanogenerator‐Enabled Wireless Self‐Powered Sensing System Leveraging Radio Frequency
+S3,W7155613639,2026,8,1,to screen,,Liquid metal-enabled energy harvesting for self-powered flexible electronics
+S3,W7140673714,2026,8,1,to screen,,A Compact Phase‐Aligned Hybrid Energy Harvester for Efficient Low‐Frequency Energy Harvesting
+S3,W7129144608,2026,8,1,to screen,,"A Comprehensive Review of Tsetlin Machines: Concepts, Applications, Analysis, and the Future"
+S3,W7128950905,2026,8,1,to screen,,Surface Charge Engineering Toward Flexible Moisture‐Induced Energy Harvesting
+S3,W7128420506,2026,8,1,to screen,,High Performance Triboelectric Nanogenerators of Reduced Graphene Oxide-Based Poly(vinyl alcohol) Nanocomposites toward Biomechanical Energy Harvesting and an IoT System for Human–Machine Interface Application
+S3,W7120195872,2026,8,1,to screen,,Recent Advances on Self‐Powered Metal Halide Perovskite Photodetectors
+S3,W4415885377,2026,8,1,to screen,,From Active to Battery-Free: Rydberg Atomic Quantum Receivers for Self-Sustained SWIPT-MIMO Networks
+S3,W7158922709,2026,7,1,to screen,,Precise Microstructural and Stoichiometric Control Advances Flexible Ag 2 Te Thin‐Film Thermoelectrics for Wearable Energy Harvesting
+S3,W7155059860,2026,7,1,to screen,,Powering the future of electronics: A comprehensive review of triboelectric nanogenerators
+S3,W7154326609,2026,7,0,failed automated screen,,"An ultra-stretchable, self-healable, and recyclable ionic conductive hydrogel for multi-functional electronics with integrated IoT functionality"
+S3,W7133777520,2026,7,1,screened earlier: include,W7133777520,Batteryless IoT Sensing Using Thermoelectric Energy Harvesting from Industrial Motor Waste Heat
+S3,W7128701960,2026,7,1,to screen,,Tailoring electrode topology and strain distribution in flexible piezoelectric nanogenerators for efficient low-frequency biomechanical energy scavenging
+S3,W7128405060,2026,7,1,to screen,,Silver-modified KNN perovskite: A lead-free route to high-performance energy storage and piezoelectric energy harvesting
+S4,W4389817457,2023,54,1,to screen,,A triboelectric-piezoelectric hybrid nanogenerator for rotational energy harvesting based on bistable cantilever beam
+S4,W3157821116,2021,52,1,to screen,,Multiscale surface modified magneto-mechano-triboelectric nanogenerator enabled by eco-friendly NaCl imprinting stamp for self-powered IoT applications
+S4,W4405118815,2021,1,1,to screen,,Efficient Energy Harvesting Systems - IOT
+S4,W2977342985,2019,5,1,to screen,,A Line-Array Technique for Wireless Power Transfer Toward a 100 $\mu$ m $\times100$ $\mu$ m Coil Antenna
+S4,W4362510019,2023,6,1,to screen,,Soil pH periodic assortment with smart irrigation using aerial triboelectric nanogenerator
+S4,W4410503615,2025,0,1,to screen,,A study of the degradation of indoor DSSCs after bufexamic acid treatment
+S4,W2995668883,2019,182,1,to screen,,A universal and passive power management circuit with high efficiency for pulsed triboelectric nanogenerator
+S4,W7171469196,2026,0,1,to screen,,Electric-Field-Assisted Enhanced Charge Storage in hBN-based Triboelectric Nanogenerator for Electronics Applications
+S4,W2888612364,2018,34,0,to screen,,Energy-Efficient Clustering for Wireless Sensor Devices in Internet of Things
+S4,W4213087966,2022,108,1,screened earlier: include,W4213087966,A Novel Adaptive Cluster Based Routing Protocol for Energy-Harvesting Wireless Sensor Networks
+S4,W4404954344,2024,8,1,to screen,,Defending Against EMI Attacks on Just-In-Time Checkpoint for Resilient Intermittent Systems
+S4,W4400917471,2024,7,1,to screen,,A dynamic model of wrist-worn rotational electret energy harvester: Theoretical investigation and experimental validations
+S4,W4396832350,2024,5,1,to screen,,Understanding the Needs of Novice Developers in Creating Self-Powered IoT
+S4,W7165779683,2026,0,1,to screen,,Humidity-Enhanced Output: From Humidity Resistance to Active Boosting in a Hydrophobic-Hydrophilic Triboelectric Nanogenerator
+S4,W4403044303,2024,99,1,to screen,,Printed-scalable microstructure BaTiO3/ecoflex nanocomposite for high-performance triboelectric nanogenerators and self-powered human-machine interaction
+S4,W4285591380,2022,66,1,to screen,,Smart Leaky‐Wave Antennas for Iridescent IoT Wireless Networks
+S4,W7213661720,2026,0,0,to screen,,"Communication-Layer Beamforming for Low-Power and Self-Sustainable Internet of Things Systems: A Systematic Review of Active, Reconfigurable Intelligent Surface-Assisted, and Symbiotic Paradigms"
+S4,W4392175351,2023,0,1,to screen,,Integrated Communication and Control for UAV Assisted Wireless Power Transfer
+S4,W3134050110,2020,5,1,to screen,,A Wireless Energy and Thermoelectric Energy Harvesting System for Low Power Passive Sensor Network
+S4,W2806507524,2018,0,1,to screen,,Enhanced performance of bistable energy harvesters using auxiliary magnet oscillators
+S4,W3089104935,2020,31,0,to screen,,Significant Off-Stoichiometry Effect Leading to the N-Type Conduction and Ferromagnetic Properties in Titanium Doped Fe2val Thin Films
+S4,W4387124842,2023,34,0,to screen,,Metal/bacteria cellulose nanofiber bilayer membranes for high-performance hydrovoltaic electric power generation
+S4,W4410737804,2025,3,1,to screen,,Urine-Powered Batteryless Sensor Node With Printed Harvesters and Sensors for Smart Diapers
+S4,W4317418640,2022,4,1,to screen,,Empirical Characterization of Solar Panel Outlay and Dimension for Net-Zero Energy IoT System
+S4,W4378842868,2023,21,1,to screen,,Optimization of Core Size and Harvested Power for Magnetic Energy Harvesters based on Cascaded Magnetics
+S4,W4413383065,2025,1,1,to screen,,"Impact of Design Parameters on Cantilever Beam-Based Energy Harvesters for Low-Power, Low-Frequency Applications"
+S4,W4401701874,2024,3,1,to screen,,Malaysian Rainwater Harvesting System for In-House Power Generation
+S4,W4226050716,2022,0,1,to screen,,Symbiotic Ambient Backscatter IoT Transmission over NOMA-Enabled Network
+S4,W4414648121,2025,0,1,to screen,,Out-of-Band Leakage Suppression in Packet-Based WPT via Waveform Shaping and Null-Steering
+S4,W2980386547,2018,0,1,to screen,,Compact circular polarization filtenna for wireless power transfer applications
+S4,W4225550150,2022,10,1,to screen,,Energy Harvesting in Immersed Tunnel for Powering Wireless Sensor Nodes for Corrosion Monitoring
+S4,W7163577295,2026,8,1,to screen,,Hybrid High‐Entropy Vibration Energy Harvester for Self‐Powered Sensing in Smart Railways
+S4,W4210395222,2022,30,1,to screen,,Simulation and Implementation of Distributed Microwave Wireless Power Transfer System
+S4,W3041035543,2020,30,1,to screen,,"Compact, Flexible Harmonic Transponder Sensor With Multiplexed Sensing Capabilities for Rapid, Contactless Microfluidic Diagnosis"
+S4,W7161110936,2026,5,1,to screen,,Enhancing performance of a spherical FIV piezoelectric energy harvester by tandem cube effects
+S4,W4414287520,2025,12,1,to screen,,Self‐Powered Bionic Auditory‐Tactile Bimodal Perceptual Platform Based on Triboelectricity Empowered Ionotronic Neuromorphic Transistors
+S4,W3004852990,2020,13,1,to screen,,A Review of Methods for the Electromagnetic Characterization of Textile Materials for the Development of Wearable Antennas
+S4,W2966846775,2019,49,0,to screen,,Exploiting novel concepts for visible light communications: from light-based IoT to living surfaces
+S4,W2905348404,2018,8,1,to screen,,Fast Interference-Aware Scheduling of Multiple Wireless Chargers
+S4,W7163195669,2026,0,1,to screen,,Sustainable energy harvesting via a scalable Janus photonic metamaterial for thermoelectric generation
+S4,W7147462979,2026,0,1,to screen,,CyberNest: Continuous Cyber Threat Intelligence for IoT Ecosystems via Multi-Layer Anomaly Fusion and Physical-Layer Forensic Correlation
+S4,W4318449991,2023,57,1,to screen,,Multilayered Helical Spherical Triboelectric Nanogenerator with Charge Shuttling for Water Wave Energy Harvesting
+S4,W4213420138,2022,8,0,to screen,,A Fuzzy Logic Approach for Self-managing Energy Efficiency in IoT Nodes
+S4,W4206709723,2022,1,0,to screen,,MmWave technology and Terahertz technology IoT communications
+S4,W2797738566,2018,0,1,to screen,,Prolong Lifespan of Wireless Sensor Network with Optimized Information Compression Algorithm and Magnetic Resonant Concept
+S4,W4383503445,2023,1,1,to screen,,Wireless Power Transfer with Coupling Enhanced by High-Q Resonators for 5G IoT
+S4,W2944828448,2019,15,1,to screen,,Energy-Neutral Wireless-Powered Networks
+S4,W3136368336,2021,2,1,to screen,,Luminescent Waveguides In-situ Integrated with Organic Solar Cells for Internet of Things
+S4,W7164183774,2026,0,1,to screen,,Integrated digital metasurface-enabled agile wireless power transfer system
+S4,W4416581230,2025,2,1,to screen,,Mechanoluminescence of Polymer–Organic Composites under Strain and Hydrostatic Pressure
+S4,W2984945604,2019,26,1,to screen,,Evaluation of Space Time Beamforming Algorithm to Realize Maintenance-Free IoT Sensors With Wireless Power Transfer System in 5.7-GHz Band
+S4,W7131349967,2026,3,1,to screen,,Integrated stability and efficiency enhancement of VIV harvester via adaptive angle of attack modulation
+S4,W4312229875,2022,1,1,to screen,,Energy Harvesting Aware for Delay-Efficient Data Aggregation in Battery-Free IoT Sensors
+S4,W7196950877,2026,0,1,to screen,,Battery-Aware Scheduling for Multi-Receiver Laser Wireless Power Transfer in IoT Systems
+S4,W7167712304,2026,2,1,to screen,,ALFA: A Software Architecture for Bounded Incremental Firmware Updates in Energy‐Constrained LoRa‐Based IoT Systems
+S4,W7220363475,2026,0,0,to screen,,Sensor-Less Dynamic Line Rating of Aerial Bundled Conductors Using Physics-Informed Neural Networks for Enhanced PV Hosting Capacity
+S4,W4403691590,2024,8,1,to screen,,Performing Magnetic Boundary Modulation to Broaden the Operational Wind Speed Range of a Piezoelectric Cantilever-Type Wind Energy Harvester
+S4,W4414757865,2025,5,1,screened earlier: include,W4414757865,Everything You Wanted to Know About Secure Energy Harvesting Techniques for IoT Devices: A Review
+S4,W4399459011,2024,23,0,to screen,,Computational analysis of starch for sustainable power generation towards integrated wearable IoT
+S4,W4210494063,2021,10,1,to screen,,Efficient Multiple Charging Base Stations Assignment for Far-Field Wireless-Charging in Green IoT
+S4,W4224243455,2022,25,1,to screen,,Robust and flexible triboelectric nanogenerator using non-Newtonian fluid characteristics towards smart traffic and human-motion detecting system
+S4,W4396829399,2024,1,1,to screen,,Piezoelectric Flexible Devices
+S4,W3184926670,2021,40,1,to screen,,ViPSN-Pluck: A Transient-Motion-Powered Motion Detector
+S4,W3012855118,2019,0,1,to screen,,[EMBARGOED] UHF Energy Harvesting and Power Management
+S4,W7238990117,2018,0,1,to screen,,INDO-NORWEGIAN COLLABORATION THESIS: Design of Software and Data Analytics for Self-powered Wireless IoT Devices
+S4,W4404391034,2024,21,1,to screen,,Intelligent Wireless Charging Path Optimization for Critical Nodes in Internet of Things-Integrated Renewable Sensor Networks
+S4,W4385734327,2023,14,1,to screen,,ARCH: Adaptive Resource Allocation for Cooperative Transmission in Hybrid SWIPT-Enabled Wireless Powered Sensor Networks
+S4,W4404685630,2024,4,1,to screen,,Forest 5.0: Internet of Things‐Based Transformation of Forests
+S4,W4406405588,2025,21,1,to screen,,Photo-Rechargeable Sodium-Ion Batteries with a Two-Dimensional MoSe 2 Crystal Cathode
+S4,W7225162603,2026,0,0,to screen,,Plant-based materials to produce electricity by hydrovoltaic technologies: a review
+S4,W4390511624,2024,52,1,to screen,,Indoor Energy Harvesting With Perovskite Solar Cells for IoT Applications─A Full Year Monitoring Study
+S4,W4393184637,2024,10,1,to screen,,Deep Learning Aided Secure Transmission in Wirelessly Powered Untrusted Relaying in the Face of Hardware Impairments
+S4,W7161808291,2026,0,1,to screen,,Harnessing Kinetic Wind Thrust Using Archimedean Wind Turbine
+S4,W2997659853,2019,0,1,to screen,,Wireless power and intelligent harvesting for internet of things (IoT)
+S4,W4411093924,2025,0,1,to screen,,
+S4,W2984005951,2020,4,1,to screen,,Softwarization in Future Mobile Networks and Energy Efficient Networks
+S4,W7165481216,2026,13,1,screened earlier: include,W7165481216,Predictive power management for intermittent IoT devices using lightweight machine learning under uncertain energy harvest
+S4,W7168025758,2026,1,1,to screen,,A comprehensive review of intelligent low power internet of things communication technologies for sustainable smart buildings
+S4,W4386025544,2023,9,1,to screen,,Opportunistic Backscatter Communication Protocol Underlying Energy Harvesting IoT Networks
+S4,W4408671990,2025,0,0,to screen,,Device-Free Localization in Passive UHF RFID Scenarios
+S4,W4417400936,2026,0,1,to screen,,Wideband RCN-Based RF Rectifier for Multisource Wireless Energy Harvesting
+S4,W2971207281,2019,43,1,to screen,,A Vibration Energy Harvester and Power Management Solution for Battery-Free Operation of Wireless Sensor Nodes
+S4,W7160383659,2026,0,1,to screen,,A Compact Dual-Band Meander-Grid Rectenna for Wireless Power Transfer and Communication in 5G Networks
+S4,W4287539114,2021,1,1,to screen,,Energy-Efficient Wireless Connectivity and Wireless Charging For Internet-of-Things (IoT) Applications
+S4,W7118068322,2026,0,1,to screen,,"Novel Photon Energy Harvesting Market Outlook 2024-2030: Innovations, Applications, and Growth Drivers"
+S4,W3087225066,2019,0,1,to screen,,SmartVista Open Day Workshop
+S4,W4404607414,2024,51,1,screened earlier: include,W4404607414,A Comprehensive Review on Techniques and Challenges of Energy Harvesting from Distributed Renewable Energy Sources for Wireless Sensor Networks
+S4,W4404101845,2024,4,1,to screen,,Battery-free Wireless Sensors for IoT applications
+S4,W4288434534,2022,20,1,to screen,,Energy Efficient Transmission Design for NOMA Backscatter-Aided UAV Networks with Imperfect CSI
+S4,W4415156944,2025,0,1,to screen,,Energy-Efficient Wireless Power Transfer System for IoT Devices
+S4,W4403500587,2024,14,1,to screen,,Highly stretchable carbon-based triboelectric nanogenerator textiles woven using coaxial fibres via direct ink writing
+S4,W2998214612,2019,1,1,to screen,,Cyber Physical System Security Model For Remote Sensing Device Protection: A Technical Review
+S4,W4388159847,2023,33,1,to screen,,"Electrospun Nanofibers for Biomedical, Sensing, and Energy Harvesting Functions"
+S4,W3020027756,2020,25,1,to screen,,Empowering Wireless Sensor Networks with RF Energy Harvesting
+S4,W4308844488,2022,1,1,to screen,,An Energy Harvesting Technology for MPU-based IoT Device
+S4,W4393711969,2022,0,1,to screen,,Battery-less Environment Sensor Using Thermoelectric Energy Harvesting From Soil-Ambient Air Temperature Differences
+S4,W7156160828,2026,0,1,to screen,,Mechanisms and Optimization Design of Flow-Induced Vibration Energy Harvesting: A Review
+S4,W4391095051,2023,1,1,to screen,,Multi-Objective Remora Optimization Algorithm for Efficient Routing in Cognitive Wireless Sensor Network
+S4,W7238320176,2026,0,1,to screen,,Hybrid LSKF: LR‐SVM‐kNN Fusion for MUs Detection in Cognitive Radio‐Aided Industrial Internet of Things
+S4,W7127438089,2025,0,1,to screen,,Design of a Dual-Band MIMO Rectenna with Class-E Rectifier for Wireless Power Transfer
+S4,W4285240126,2022,3,1,to screen,,Parameter Optimization of Nonlinear Piezoelectric Energy Harvesting System for IoT Applications
+S4,W7165766178,2026,0,1,to screen,,Hybrid RIS‐Assisted UAV‐IoT Communications With Wireless Power Transfer Employing Reinforcement Learning
+S4,W4386210626,2023,40,1,to screen,,Wearable triboelectric nanogenerator for real-time IoT-supported security applications
+S4,W4306630499,2022,6,1,to screen,,Self-powered acceleration sensors arrayed by swarm intelligence for table tennis umpiring system
+S4,W4386322279,2023,5,1,to screen,,Multi-Charge Storage Layer Model of High-Charge-Density Triboelectric Nanogenerator
+S4,W4409563298,2025,9,1,to screen,,"Acoustic energy harvesting: Innovations in harvesters, efficiency enhancement techniques, and future applications"
+S4,W4226320706,2022,13,1,to screen,,"A Wireless Communication Network With a Ballistocardiography Experiment on the ISS: Scenario, Components and Preflight Demonstration"
+S4,W4367852094,2023,1,1,to screen,,Long-Range Self-Powered IoT Devices for Agriculture Aquaponics
+S4,W4414248954,2025,7,1,to screen,,Berry curvature driven transverse thermoelectric generation in topological magnets
+S4,W4366966853,2022,1,1,to screen,,TT-Mote: An Architecture towards Perpetual Wireless Sensor Networks
+S4,W2984519403,2019,4,1,to screen,,Efficient Simulation Method for Wireless Power Transfer
+S4,W2950068233,2019,33,1,to screen,,Towards Digital Manufacturing of Smart Multimaterial Fibers
+S4,W4396570984,2024,6,1,to screen,,A compact self-powered inductor-less piezoelectric energy harvesting circuit using gyrator
+S4,W3113280746,2020,45,1,to screen,,Reconfigurable Multistage RF Rectifier Topology for 900 MHz ISM Energy-Harvesting Applications
+S4,W3208653716,2021,9,1,to screen,,Concentrated perovskite photovoltaics enable minimization of energy loss below 0.5 eV under artificial light‐emitting diode illumination
+S4,W4387218973,2023,24,1,to screen,,Combined energy supply and management of self-powered wireless sensors based on radioisotope thermoelectric generator for multiple scenarios
+S4,W4406146364,2025,22,1,to screen,,Triboelectric Bending Sensors for AI‐Enabled Sign Language Recognition
+S4,W3013639278,2020,248,1,to screen,,AI-Based Joint Optimization of QoS and Security for 6G Energy Harvesting Internet of Things
+S4,W2944341345,2018,15,1,screened earlier: exclude,W2944341345,Design and Implementation of an Ultra-Low Power Wake-up Radio for Wireless IoT Devices
+S4,W4292826522,2022,4,1,to screen,,"Novel Additive Manufacturing-Enabled RF Devices for 5G/mmWave, IoT, Smart Skins, and Wireless Sensing Applications"
+S4,W4392132624,2024,0,1,to screen,,Design and Development of Energy Harvesting System for Wireless Local Area Network
+S4,W4280566532,2022,9,1,screened earlier: include,W4280566532,Robustness of predictive energy harvesting systems: Analysis and adaptive prediction scaling
+S4,W7225404016,2026,0,1,to screen,,Quantum-Resistant Lightweight Cryptography for Ultra-Low-Power IoT Nodes
+S4,W4411318861,2025,6,1,to screen,,Bio-inspired tridirectional energy harvesting system for efficient ultralow-frequency self-powered monitoring
+S4,W4399369267,2024,0,1,to screen,,3D Printing Conducting Polymers for Flexible Supercapacitors
+S4,W7167583945,2026,0,0,to screen,,Recent advances in PVDF composite for IoT and E-skin applications: a step forward for a smarter future
+S4,W4399057107,2024,31,1,to screen,,"Wearable, battery-free, wireless multiplexed printed sensors for heat stroke prevention with mussel-inspired bio-adhesive membranes"
+S4,W4406098646,2025,6,1,to screen,,Ambient Backscatter- and Simultaneous Wireless Information and Power Transfer-Enabled Switch for Indoor Internet of Things Systems
+S4,W3091871971,2020,0,1,to screen,,Beamforming and Power Allocation in Dynamic TDD Based H2H/M2M Networks with Energy Harvesting
+S4,W4401009968,2024,16,1,to screen,,Performance Analysis of IoT Networks with UAV-assisted NOMA-based WPT-MEC
+S4,W4390733689,2024,4,1,to screen,,"A novel fluid-based modeling approach using extended Hybrid Petri nets for power consumption monitoring in wireless autonomous IoT devices, with energy harvesting capability and triple sleeping strategy"
+S4,W4311655466,2022,2,1,to screen,,Triboelectric nanogenerators for wind energy harvesting
+S4,W4367016615,2023,46,1,to screen,,Intelligent Reflecting Surface Assisted Secure Computation of Wireless Powered MEC System
+S4,W3216913262,2021,17,1,to screen,,Comparing Backscatter Communication and Energy Harvesting in Massive IoT Networks
+S4,W2912608308,2019,5,1,to screen,,Secrecy Performance in the Internet of Things: Optimal Energy Harvesting Time Under Constraints of Sensors and Eavesdroppers
+S4,W7213513162,2026,0,1,to screen,,"A Comprehensive Survey on Underwater IoT: Communication, Energy Harvesting, and Security Trade-offs"
+S4,W2796511012,2018,2,1,to screen,,EH-DBR: Energy Harvesting Depth Based Routing for Underwater Sensor Networks
+S4,W4416289341,2025,8,1,to screen,,Energy Transfer and Data Collection from Batteryless Sensors in Low-altitude Wireless Networks
+S4,W2891693645,2018,18,1,to screen,,Battery and supercapacitor imperfections modeling and comparison for RF energy harvesting wireless sensor network
+S4,W3156511085,2020,2,1,to screen,,Secrecy Outage Performance and Deep Learning Evaluation of Multihop Energy Harvesting IoT Networks over Nakagami-m Fading Channels
+S4,W3203491409,2021,8,1,to screen,,On the outage performance of energy harvesting NOMA-based simultaneous cooperate and transmit IoT networks
+S4,W4230847990,2019,0,1,to screen,,Triboelectric Nanogenerators (Adv. Funct. Mater. 41/2019)
+S4,W4407633938,2025,6,1,to screen,,On-chip solar power source for self-powered smart microsensors in bulk CMOS process
+S4,W7237507671,2026,0,1,to screen,,Flexible self-powered piezoelectric pressure sensors based on chitosan for wearable health monitoring
+S4,W7214759124,2026,0,0,to screen,,Advancements and Challenges in Multimodal RFID Sensors: From Industrial IoT to Smart Applications
+S4,W3191141874,2021,25,1,to screen,,"Green IoT: Design Goals, Challenges and Energy Solutions"
+S4,W7162790706,2026,0,1,to screen,,Application of functional nanotextiles in energy harvesting
+S4,W4391992846,2023,3,1,to screen,,RF Energy Harvesting Rectenna Using Triple Slotted Elliptical Patch Antenna And Small Rectifier: Empowering IoT Applications
+S4,W4297954106,2022,6,1,to screen,,Energy Harvesting: Enabling IoT Transformations
+S4,W2949928350,2019,1,1,to screen,,Special Section on Sensors Applications Symposium

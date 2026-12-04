@@ -1,0 +1,18 @@
+Freeze record, 2026-11-25T09:41:01
+SHA-256 of the frozen hypothesis file and confirmation code:
+
+d74dc32ad6d7dbdeae386d3a249e6abf8338a5f9df0e588665ec3ae1396c4c85  hypotheses/H_PART2.md
+59bedfb06554b56d3673feedbd931b9b7355b849c82dd2c23ef46844e2eb0631  src/eval/confirm.py
+54e35e70f64a6b82bb21942a178634ff95e3f661c326f4b326b98fabfcb7ad3f  src/eval/confirm_verdicts.py
+517d07e7dd91439df5a80816671cad45ea0042b2b642cf87c4065c39d1f49b27  src/eval/sim2.py
+21062217ab6361f12efc9d7eef317e43e8dfb48fc14ec59bc2b76f6f7d89490a  src/eval/predictors.py
+2c2202f9a3cb3c87818ec233c7c3918b961fcb58077aa07ca248d7b72589b594  src/eval/learn_predictors.py
+4016c6832195bc570002642df2f2ed765d89349d9b11173e5dea913e053acd60  src/eval/bound_lp.py
+011c1acfe6a8584c51eecd983dea93476e8cd3112b425553110e34878e64a7e0  src/eval/seasonal.py
+2b9fe40ddeef6b85cda5345c0d84f09f65e055a52c782d85781bf7addbcf1999  src/eval/pilot.py
+4600968b7a6f5eddf6036f7808055dbfec63cf502f0b128340f838694ec3392f  src/eval/gate_wcma.py
+
+Addendum 2026-11-25T10:04:34 (before any indoor or thermal outcome was computed):
+ce731c8283cfdcec372e0ffd3036120dbbcf15de20ed0c492fa7c63083808c09  hypotheses/DEVIATIONS.md
+e4e0e05b4241bedd6405a6a5d0ae2313c265ccd7a493a24a9f0e820708b8060f  src/eval/confirm_other.py
+bb6dfe37bfa59c4f80934a45253588097dbf6703211fdb23bbfceb860ff9491a  src/eval/confirm_verdicts_other.py

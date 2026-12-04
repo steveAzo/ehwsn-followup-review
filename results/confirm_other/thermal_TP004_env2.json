@@ -1,0 +1,7 @@
+{
+ "kind": "thermal",
+ "name": "TP004_env2",
+ "days": 19,
+ "gap_share": 0.0,
+ "skipped": "too short"
+}

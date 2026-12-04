@@ -1,0 +1,35 @@
+C:\Users\User\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\lib\_nanfunctions_impl.py:1406: RuntimeWarning: All-NaN slice encountered
+  return _nanquantile_unchecked(
+Audit reliability, blind subset n = 20
+
+                           field  n  agreement  kappa  ci_low  ci_high  jaccard
+                    A5 baselines 20       0.80  0.655   0.328    0.915      NaN
+       A7 tuned on reported data 20       0.80  0.583   0.143    0.898      NaN
+     A9 implementable as written 20       0.85  0.679   0.326    1.000      NaN
+                    A8 code part 20       1.00    NaN     NaN      NaN      NaN
+                    A8 data part 20       0.90  0.817   0.518    1.000      NaN
+              A10 sites (0/1/2+) 20       0.90  0.806   0.554    1.000      NaN
+    A1 harvest model (exact set) 20       0.85    NaN     NaN      NaN     0.85
+             A1 label iid_random 20       0.95  0.875   0.583    1.000      NaN
+           A1 label trace_public 20       1.00  1.000   1.000    1.000      NaN
+      A1 label stochastic_memory 20       1.00  1.000   1.000    1.000      NaN
+              A1 label trace_own 20       1.00  1.000   1.000    1.000      NaN
+             A1 label not_stated 20       0.90  0.608  -0.071    1.000      NaN
+               A1 label hardware 20       1.00  1.000   1.000    1.000      NaN
+               A1 label constant 20       0.95  0.643   0.000    1.000      NaN
+                   A1 label none 20       0.90 -0.053  -0.136    0.000      NaN
+A2 harvest source(s) (exact set) 20       0.90    NaN     NaN      NaN     0.95
+          A2 label outdoor_solar 20       1.00  1.000   1.000    1.000      NaN
+                     A2 label RF 20       1.00  1.000   1.000    1.000      NaN
+           A2 label indoor_light 20       0.95  0.773   0.000    1.000      NaN
+            A2 label unspecified 20       1.00  1.000   1.000    1.000      NaN
+             A2 label water_flow 20       1.00  1.000   1.000    1.000      NaN
+      A2 label vibration_kinetic 20       1.00  1.000   1.000    1.000      NaN
+    A4 storage model (exact set) 20       0.85    NaN     NaN      NaN     0.85
+        A4 label finite_capacity 20       0.95  0.898   0.667    1.000      NaN
+             A4 label not_stated 20       0.85  0.571  -0.000    1.000      NaN
+        A4 label ideal_unbounded 20       0.95  0.828   0.000    1.000      NaN
+                A4 label leakage 20       1.00  1.000   1.000    1.000      NaN
+             A4 label efficiency 20       0.95  0.643   0.000    1.000      NaN
+             A3 duration (exact) 20       0.50    NaN     NaN      NaN      NaN
+          A6 all metrics defined 20       0.85  0.700   0.375    1.000      NaN

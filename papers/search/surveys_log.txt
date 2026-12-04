@@ -1,0 +1,286 @@
+### energy harvesting wireless sensor networks survey  (total 31533)
+- [2020] c=222 | Energy harvesting in wireless sensor networks: A taxonomic survey | International Journal of Energy Research | https://doi.org/10.1002/er.5816 | pdf=-
+- [2021] c=193 | Survey of Energy Harvesting Technologies for Wireless Sensor Networks | IEEE Access | https://doi.org/10.1109/access.2021.3083697 | pdf=Y
+- [2018] c=156 | Solar energy harvesting wireless sensor network nodes: A survey | Journal of Renewable and Sustainable Energy | https://doi.org/10.1063/1.5006619 | pdf=-
+- [2020] c=243 | Renewable energy harvesting schemes in wireless sensor networks: A Survey | Information Fusion | https://doi.org/10.1016/j.inffus.2020.07.005 | pdf=-
+- [2022] c=102 | Wireless power transfer and energy harvesting in distributed sensor networks: Survey, opportunities, and challenges | International Journal of Distributed Sensor Networks | https://doi.org/10.1177/15501477211067740 | pdf=-
+- [2022] c=66 | A survey on RF energy harvesting techniques for lifetime enhancement of wireless sensor networks | Sustainable Computing Informatics and Systems | https://doi.org/10.1016/j.suscom.2022.100836 | pdf=-
+- [2019] c=4 | Solar Energy Harvesting in Wireless Sensor Networks: A Survey | International Conference on Computing for Sustainable Global Development | None | pdf=-
+- [2020] c=9 | Modified Clustering Algorithms for Energy Harvesting Wireless Sensor Networks- A Survey | International Arab Conference on Information Technology (ACIT) | https://doi.org/10.1109/acit50332.2020.9300078 | pdf=-
+- [2025] c=1 | A Comprehensive Survey of Energy Harvesting Strategies for Wireless Sensor Networks: Methods, Challenges and Future Directions | International Conference on Signal Processing, Computing and Control (ISPCC) | https://doi.org/10.1109/ispcc66872.2025.11039546 | pdf=-
+- [2018] c=763 | Machine learning algorithms for wireless sensor networks: A survey | Information Fusion | https://doi.org/10.1016/j.inffus.2018.09.013 | pdf=-
+- [2018] c=468 | Energy-Harvesting Wireless Sensor Networks (EH-WSNs): A Review | ACM Transactions on Sensor Networks | https://doi.org/10.1145/3183338 | pdf=Y
+- [2018] c=71 | Protocols for Wireless Sensor Networks: A Survey | Journal of Telecommunications and Information Technology | https://doi.org/10.26636/jtit.2018.117417 | pdf=-
+- [2018] c=169 | Beamforming in Wireless Energy Harvesting Communications Systems: A Survey | IEEE Communications Surveys & Tutorials | https://doi.org/10.1109/comst.2018.2797886 | pdf=-
+- [2020] c=93 | A survey and taxonomy on energy management schemes in wireless sensor networks | Journal of Systems Architecture | https://doi.org/10.1016/j.sysarc.2020.101782 | pdf=-
+- [2018] c=9 | ENERGY HARVESTING TECHNIQUES IN WIRELESS SENSOR NETWORKS | Facta Universitatis Series Automatic Control and Robotics | https://doi.org/10.22190/fuacr1802117n | pdf=Y
+- [2022] c=88 | Battery-Free Wireless Sensor Networks: A Comprehensive Survey | IEEE Internet of Things Journal | https://doi.org/10.1109/jiot.2022.3222386 | pdf=-
+- [2020] c=10 | Review of MAC Protocols for Energy Harvesting Wireless Sensor Network (EH-WSN) | Intelligent systems reference library | https://doi.org/10.1007/978-3-030-39119-5_10 | pdf=-
+- [2019] c=88 | An Energy-Efficient Cluster Head Selection Scheme for Energy-Harvesting Wireless Sensor Networks | Sensors | https://doi.org/10.3390/s20010187 | pdf=-
+- [2020] c=48 | A Survey of Energy and Spectrum Harvesting Technologies and Protocols for Next Generation Wireless Networks | IEEE Access | https://doi.org/10.1109/access.2020.3046770 | pdf=Y
+- [2020] c=45 | A review on solar forecasting and power management approaches for energy‐harvesting wireless sensor networks | International Journal of Communication Systems | https://doi.org/10.1002/dac.4366 | pdf=-
+- [2022] c=70 | Energy Sustainability in Wireless Sensor Networks: An Analytical Survey | Journal of Low Power Electronics and Applications | https://doi.org/10.3390/jlpea12040065 | pdf=Y
+- [2021] c=106 | Energy Harvesting Strategies for Wireless Sensor Networks and Mobile Devices: A Review | Electronics | https://doi.org/10.3390/electronics10060661 | pdf=Y
+- [2019] c=105 | Localization of Energy Harvesting Empowered Underwater Optical Wireless Sensor Networks | IEEE Transactions on Wireless Communications | https://doi.org/10.1109/twc.2019.2906309 | pdf=Y
+- [2023] c=34 | Wireless Underground Sensor Networks: A Comprehensive Survey and Tutorial | ACM Computing Surveys | https://doi.org/10.1145/3625388 | pdf=Y
+- [2024] c=68 | Renewable Energy Harvesting for Wireless Sensor Networks in Precision Agriculture | The International journal of networked and distributed computing | https://doi.org/10.1007/s44227-023-00017-6 | pdf=Y
+### energy harvesting wireless sensor network review  (total 45080)
+- [2018] c=468 | Energy-Harvesting Wireless Sensor Networks (EH-WSNs): A Review | ACM Transactions on Sensor Networks | https://doi.org/10.1145/3183338 | pdf=Y
+- [2021] c=106 | Energy Harvesting Strategies for Wireless Sensor Networks and Mobile Devices: A Review | Electronics | https://doi.org/10.3390/electronics10060661 | pdf=Y
+- [2024] c=102 | Energy harvesting techniques for wireless sensor networks: A systematic literature review | Energy Strategy Reviews | https://doi.org/10.1016/j.esr.2024.101617 | pdf=-
+- [2018] c=291 | Energy Harvesting Sources, Storage Devices and System Topologies for Environmental Wireless Sensor Networks: A Review | Sensors | https://doi.org/10.3390/s18082446 | pdf=Y
+- [2018] c=311 | Energy Harvesting Technologies for Achieving Self-Powered Wireless Sensor Networks in Machine Condition Monitoring: A Review | Sensors | https://doi.org/10.3390/s18124113 | pdf=Y
+- [2021] c=91 | Review of energy harvesting techniques in wireless sensor-based pipeline monitoring networks | Renewable and Sustainable Energy Reviews | https://doi.org/10.1016/j.rser.2021.112046 | pdf=-
+- [2019] c=133 | Energy Harvesting Techniques for Wireless Sensor Networks/Radio-Frequency Identification: A Review | Symmetry | https://doi.org/10.3390/sym11070865 | pdf=Y
+- [2019] c=13 | A review on energy harvesting and storage for rechargeable wireless sensor networks | IOP Conference Series Materials Science and Engineering | https://doi.org/10.1088/1757-899x/508/1/012120 | pdf=Y
+- [2021] c=1 | A Review on Transmission Control Strategies in Energy Harvesting Wireless Sensor Networks | IEEE Advanced Information Management, Communicates, Electronic and Automation Control Conference (IMCEC) | https://doi.org/10.1109/imcec51613.2021.9482374 | pdf=-
+- [2023] c=15 | Energy harvesting for devices in wireless sensor networks: A Review | EAI Endorsed Transactions on Internet of Things | https://doi.org/10.4108/eetiot.v9i2.2953 | pdf=Y
+- [2020] c=4 | A Review of Routing Protocols in Energy Harvesting Wireless Sensor Networks | Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering | https://doi.org/10.1007/978-3-030-62205-3_19 | pdf=-
+- [2024] c=53 | A Comprehensive Review on Techniques and Challenges of Energy Harvesting from Distributed Renewable Energy Sources for Wireless Se | Control Systems and Optimization Letters | https://doi.org/10.59247/csol.v2i1.60 | pdf=Y
+- [2020] c=77 | Hybrid Energy Harvesting for Maximizing Lifespan and Sustainability of Wireless Sensor Networks: A Comprehensive Review & Proposed | International Conference on Computational Intelligence for Smart Power System and Sustainable Energy (CISPSSE) | https://doi.org/10.1109/cispsse49931.2020.9212287 | pdf=-
+- [2019] c=3 | A Review on Solar Energy Harvesting Wireless Sensor Network | International Journal of Computer Sciences and Engineering | https://doi.org/10.26438/ijcse/v7i2.398404 | pdf=Y
+- [2020] c=15 | Review of Energy Harvesting in LoRa based Wireless Sensor Network | International Conference on Advances in Computing, Communication Control and Networking (ICAC3N) | https://doi.org/10.1109/icacccn51052.2020.9362892 | pdf=-
+- [2020] c=10 | Review of MAC Protocols for Energy Harvesting Wireless Sensor Network (EH-WSN) | Intelligent systems reference library | https://doi.org/10.1007/978-3-030-39119-5_10 | pdf=-
+- [2022] c=16 | Towards Improved Lifespan for Wireless Sensor Networks: A Review of Energy Harvesting Technologies and Strategies | European Journal of Electrical Engineering and Computer Science | https://doi.org/10.24018/ejece.2022.6.1.396 | pdf=Y
+- [2020] c=45 | A review on solar forecasting and power management approaches for energy‐harvesting wireless sensor networks | International Journal of Communication Systems | https://doi.org/10.1002/dac.4366 | pdf=-
+- [2018] c=28 | Energy Harvesting Techniques for Powering Wireless Sensor Networks in Aircraft Applications: A Review | Energy, environment, and sustainability | https://doi.org/10.1007/978-981-13-3290-6_4 | pdf=-
+- [2025] c=1 | Review of RF Energy Harvesting for Autonomous ZigBee-Based Wireless Sensor Network | Lecture notes in networks and systems | https://doi.org/10.1007/978-3-032-01536-5_36 | pdf=-
+- [2026] c=0 | A review of energy harvesting techniques for low-power IoT and wireless sensor networks | Intellectual Journal of Energy Harvesting and Storage | https://doi.org/10.11591/ehs.v4i1.pp46-57 | pdf=Y
+- [2023] c=0 | A comprehensive review An Optimization of the different green energy harvesting sources for the Wireless sensor networks (WSN’s) | Journal of Advances and Scholarly Researches in Allied Education | https://doi.org/10.29070/7zfj4584 | pdf=Y
+- [2025] c=26 | Powering Underwater Robotics Sensor Networks Through Ocean Energy Harvesting and Wireless Power Transfer Methods: Systematic Revie | Journal of Marine Science and Engineering | https://doi.org/10.3390/jmse13091728 | pdf=-
+- [2020] c=222 | Energy harvesting in wireless sensor networks: A taxonomic survey | International Journal of Energy Research | https://doi.org/10.1002/er.5816 | pdf=-
+- [2020] c=243 | Renewable energy harvesting schemes in wireless sensor networks: A Survey | Information Fusion | https://doi.org/10.1016/j.inffus.2020.07.005 | pdf=-
+### energy harvesting Internet of Things survey  (total 45064)
+- [2018] c=104 | MEMS based energy harvesting for the Internet of Things: a survey | Microsystem Technologies | https://doi.org/10.1007/s00542-018-3763-z | pdf=-
+- [2020] c=51 | A survey – Energy harvesting sources and techniques for internet of things devices | Materials Today Proceedings | https://doi.org/10.1016/j.matpr.2020.04.115 | pdf=-
+- [2018] c=0 | A Survey on Wireless Energy Harvesting Protocols for Internet of things | SSRN Electronic Journal | None | pdf=-
+- [2024] c=1 | A Short Survey on Energy Efficiency, Harvesting, and Management for Internet of Things | International Innovative Research Journal of Engineering and Technology | https://doi.org/10.32595/iirjet.org/v10i2.2024.199 | pdf=Y
+- [2020] c=365 | Design architectures for energy harvesting in the Internet of Things | Renewable and Sustainable Energy Reviews | https://doi.org/10.1016/j.rser.2020.109901 | pdf=-
+- [2021] c=500 | Energy Harvesting Techniques for Internet of Things (IoT) | IEEE Access | https://doi.org/10.1109/access.2021.3064066 | pdf=Y
+- [2019] c=292 | Towards a Green and Self-Powered Internet of Things Using Piezoelectric Energy Harvesting | IEEE Access | https://doi.org/10.1109/access.2019.2928523 | pdf=Y
+- [2019] c=409 | Sensing, Computing, and Communications for Energy Harvesting IoTs: A Survey | IEEE Communications Surveys & Tutorials | https://doi.org/10.1109/comst.2019.2962526 | pdf=Y
+- [2021] c=38 | Energy Harvesting in Nanosystems: Powering the Next Generation of the Internet of Things | Frontiers in Nanotechnology | https://doi.org/10.3389/fnano.2021.633931 | pdf=Y
+- [2020] c=222 | Energy harvesting in wireless sensor networks: A taxonomic survey | International Journal of Energy Research | https://doi.org/10.1002/er.5816 | pdf=-
+- [2024] c=243 | RF Energy Harvesting Techniques for Battery-Less Wireless Sensing, Industry 4.0, and Internet of Things: A Review | IEEE Sensors Journal | https://doi.org/10.1109/jsen.2024.3352402 | pdf=Y
+- [2018] c=162 | A Survey of NFC Sensors Based on Energy Harvesting for IoT Applications | Sensors | https://doi.org/10.3390/s18113746 | pdf=Y
+- [2019] c=0 | A Literature Review on Energy Harvesting for Internet of Things Applications | Lecture notes in electrical engineering | https://doi.org/10.1007/978-981-13-5802-9_55 | pdf=-
+- [2018] c=195 | Review—Power Sources for the Internet of Things | Journal of The Electrochemical Society | https://doi.org/10.1149/2.0181808jes | pdf=Y
+- [2019] c=1424 | Blockchain for Internet of Things: A Survey | IEEE Internet of Things Journal | https://doi.org/10.1109/jiot.2019.2920987 | pdf=Y
+- [2020] c=99 | A Hybrid Energy Harvesting Design for On-Body Internet-of-Things (IoT) Networks | Sensors | https://doi.org/10.3390/s20020407 | pdf=Y
+- [2018] c=1566 | 5G Internet of Things: A survey | Journal of Industrial Information Integration | https://doi.org/10.1016/j.jii.2018.01.005 | pdf=Y
+- [2021] c=145 | Task Scheduling for Energy-Harvesting-Based IoT: A Survey and Critical Analysis | IEEE Internet of Things Journal | https://doi.org/10.1109/jiot.2021.3086186 | pdf=Y
+- [2020] c=213 | Wireless technologies for smart agricultural monitoring using internet of things devices with energy harvesting capabilities | Computers and Electronics in Agriculture | https://doi.org/10.1016/j.compag.2020.105338 | pdf=Y
+- [2021] c=1769 | 6G Internet of Things: A Comprehensive Survey | IEEE Internet of Things Journal | https://doi.org/10.1109/jiot.2021.3103320 | pdf=Y
+- [2021] c=11 | Smart Energy Harvesting for Internet of Things Networks | Sensors | https://doi.org/10.3390/s21082755 | pdf=Y
+- [2018] c=156 | Solar energy harvesting wireless sensor network nodes: A survey | Journal of Renewable and Sustainable Energy | https://doi.org/10.1063/1.5006619 | pdf=-
+- [2019] c=62 | Advances and Opportunities in Passive Wake-Up Radios with Wireless Energy Harvesting for the Internet of Things Applications | Sensors | https://doi.org/10.3390/s19143078 | pdf=-
+- [2023] c=11 | Energy harvesting schemes for internet of things: a review | Indonesian Journal of Electrical Engineering and Computer Science | https://doi.org/10.11591/ijeecs.v29.i2.pp1088-1094 | pdf=Y
+- [2018] c=259 | Analytics for the Internet of Things: A Survey | ACM Computing Surveys | https://doi.org/10.1145/3204947 | pdf=Y
+### batteryless intermittent computing survey  (total 441)
+- [2025] c=0 | Batteryless Systems for IoT: A Survey of Circuit and System Design for Intermittent Computing | IEEE International Midwest Symposium on Circuits and Systems (MWSCAS) | https://doi.org/10.1109/mwscas53549.2025.11244474 | pdf=-
+- [2024] c=15 | DIAC: Design Exploration of Intermittent-Aware Computing Realizing Batteryless Systems | Design, Automation, and Test in Europe | https://doi.org/10.23919/date58400.2024.10546737 | pdf=Y
+- [2020] c=105 | Reliable Timekeeping for Intermittent Computing | International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS) | https://doi.org/10.1145/3373376.3378464 | pdf=Y
+- [2024] c=101 | The Internet of Batteryless Things | Communications of the ACM | https://doi.org/10.1145/3624718 | pdf=Y
+- [2019] c=5 | On Distributed Sensor Fusion in Batteryless Intermittent Networks | International Conference on Distributed Computing in Smart Systems and the Internet of Things (DCOSS-IoT) | https://doi.org/10.1109/dcoss.2019.00096 | pdf=Y
+- [2023] c=26 | Fine-grained Hardware Acceleration for Efficient Batteryless Intermittent Inference on the Edge | ACM Transactions on Embedded Computing Systems | https://doi.org/10.1145/3608475 | pdf=Y
+- [2024] c=6 | A Survey of Prototyping Platforms for Intermittent Computing Research | International Workshop on Energy Harvesting & Energy-Neutral Sensing Systems (ENSsys) | https://doi.org/10.1145/3698384.3699612 | pdf=Y
+- [2026] c=0 | INTERMITTENT-COMPUTING-AWARE DEEP LEARNING FOR BATTERYLESS IOT NODES: JOINT OPTIMIZATION OF INFERENCE SCHEDULING AND ENERGY HARVES | Genetics and Molecular Research | https://doi.org/10.4238/egrqyx26 | pdf=Y
+- [2024] c=6 | Adaptive Transmissions for Batteryless Periodic Sensing | IoT | https://doi.org/10.3390/iot5020017 | pdf=Y
+- [2025] c=0 | Intermittent Power, Continuous Protection: Security and Privacy for Batteryless Devices in IoT | None | https://doi.org/10.1145/3722566.3727628 | pdf=Y
+- [2019] c=78 | Efficient intermittent computing with differential checkpointing | ACM SIGPLAN/SIGBED Conference on Languages, Compilers, and Tools for Embedded Systems (LCTES) | https://doi.org/10.1145/3316482.3326357 | pdf=Y
+- [2025] c=3 | Adaptive Computing in Memory Meets Conventional Batteryless Platforms | ACM Transactions on Embedded Computing Systems | https://doi.org/10.1145/3765623 | pdf=Y
+- [2020] c=109 | Time-sensitive Intermittent Computing Meets Legacy Software | International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS) | https://doi.org/10.1145/3373376.3378476 | pdf=Y
+- [2022] c=25 | The Case for Approximate Intermittent Computing | ACM/IEEE International Conference on Information Processing in Sensor Networks (IPSN) | https://doi.org/10.1109/ipsn54338.2022.00044 | pdf=Y
+- [2019] c=72 | Transactional concurrency control for intermittent, energy-harvesting computing systems | ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI) | https://doi.org/10.1145/3314221.3314583 | pdf=Y
+- [2025] c=6 | Rethinking Prefetching for Intermittent Computing | Proceedings - International Symposium on Computer Architecture/Proceedings | https://doi.org/10.1145/3695053.3731038 | pdf=Y
+- [2020] c=88 | Batteryless LoRaWAN Communications Using Energy Harvesting: Modeling and Characterization | IEEE Internet of Things Journal | https://doi.org/10.1109/jiot.2020.3019140 | pdf=Y
+- [2021] c=61 | Optimal Energy-Aware Task Scheduling for Batteryless IoT Devices | IEEE Transactions on Emerging Topics in Computing | https://doi.org/10.1109/tetc.2021.3086144 | pdf=Y
+- [2021] c=29 | ALFRED: Virtual Memory for Intermittent Computing | ACM Conference on Embedded Networked Sensor Systems (SenSys) | https://doi.org/10.1145/3485730.3485949 | pdf=Y
+- [2023] c=12 | Amalgamated Intermittent Computing Systems | IEEE/ACM International Conference on Internet-of-Things Design and Implementation (IoTDI) | https://doi.org/10.1145/3576842.3582388 | pdf=Y
+- [2022] c=6 | Secure Communication with Batteryless Sensors | Mediterranean Conference on Embedded Computing (MECO) | https://doi.org/10.1109/meco55406.2022.9797104 | pdf=Y
+- [2022] c=22 | AdaMICA: Adaptive Multicore Intermittent Computing | Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies | https://doi.org/10.1145/3550304 | pdf=Y
+- [2025] c=2 | CheckMate: LLM-Powered Approximate Intermittent Computing | ACM Conference on Embedded Networked Sensor Systems (SenSys) | https://doi.org/10.1145/3715014.3722056 | pdf=-
+- [2023] c=26 | Adaptive Algorithms for Batteryless LoRa-Based Sensors | Sensors | https://doi.org/10.3390/s23146568 | pdf=Y
+- [2024] c=23 | Greentooth: Robust and Energy Efficient Wireless Networking for Batteryless Devices | ACM Transactions on Sensor Networks | https://doi.org/10.1145/3649221 | pdf=Y
+### energy harvesting MAC protocols survey  (total 8531)
+- [2019] c=5 | Receiver-Initiated Energy Harvesting MAC Protocols: Survey | International Conference on Trends in Electronics and Informatics (ICOEI) | https://doi.org/10.1109/icoei.2019.8862714 | pdf=-
+- [2018] c=40 | Recent Advances in MAC Protocols for the Energy Harvesting Based WSN: A Comprehensive Review | Wireless Personal Communications | https://doi.org/10.1007/s11277-018-6028-3 | pdf=-
+- [2021] c=67 | A Comprehensive Review on Energy Harvesting Integration in IoT Systems from MAC Layer Perspective: Challenges and Opportunities | Sensors | https://doi.org/10.3390/s21093097 | pdf=Y
+- [2020] c=10 | Review of MAC Protocols for Energy Harvesting Wireless Sensor Network (EH-WSN) | Intelligent systems reference library | https://doi.org/10.1007/978-3-030-39119-5_10 | pdf=-
+- [2026] c=0 | Energy-Harvesting MAC Protocol Design for WSNs: Markov Models and Simulation | ASU International Conference in Emerging Technologies for Sustainability and Intelligent Systems (ICETSIS) | https://doi.org/10.1109/icetsis68266.2026.11548975 | pdf=-
+- [2018] c=71 | Protocols for Wireless Sensor Networks: A Survey | Journal of Telecommunications and Information Technology | https://doi.org/10.26636/jtit.2018.117417 | pdf=-
+- [2022] c=133 | A Comprehensive Survey on RF Energy Harvesting: Applications and Performance Determinants | Sensors | https://doi.org/10.3390/s22082990 | pdf=Y
+- [2018] c=1 | MAC Protocol Operation in Energy Harvesting for 5G Networks | ICST Transactions on Mobile Communications and Applications | https://doi.org/10.4108/eai.10-1-2018.153554 | pdf=Y
+- [2019] c=159 | MAC Layer Protocols for Internet of Things: A Survey | Future Internet | https://doi.org/10.3390/fi11010016 | pdf=Y
+- [2020] c=154 | MAC Protocols for Terahertz Communication: A Comprehensive Survey | IEEE Communications Surveys & Tutorials | https://doi.org/10.1109/comst.2020.3017393 | pdf=Y
+- [2020] c=47 | Energy-efficient MAC protocols for wireless sensor networks: a survey | International Journal of Sensor Networks | https://doi.org/10.1504/ijsnet.2020.105563 | pdf=Y
+- [2019] c=12 | Slot Self-Allocation Based MAC Protocol for Energy Harvesting Nano-Networks | Sensors | https://doi.org/10.3390/s19214646 | pdf=Y
+- [2023] c=0 | Facebook Prophet Library prediction-based Energy Harvested MAC Protocol (FPEH-MAC) | International Journal of Membrane Science and Technology | https://doi.org/10.15379/ijmst.v10i4.2117 | pdf=Y
+- [2024] c=6 | Efficient data transmission mechanisms in energy harvesting wireless body area networks: A survey | Computer Networks | https://doi.org/10.1016/j.comnet.2024.110769 | pdf=-
+- [2026] c=0 | Joint Energy-Delay Optimization of WuR-Assisted MAC Protocols in Energy Harvesting IoT | American Journal of Electrical Engineering and Technology | https://doi.org/10.71465/ajeet3604 | pdf=Y
+- [2019] c=8 | Management of RF Energy Harvesting: A Survey | International Multi-Conference on Systems, Signals & Devices (SSD) | https://doi.org/10.1109/ssd.2019.8893169 | pdf=-
+- [2019] c=409 | Sensing, Computing, and Communications for Energy Harvesting IoTs: A Survey | IEEE Communications Surveys & Tutorials | https://doi.org/10.1109/comst.2019.2962526 | pdf=Y
+- [2018] c=4 | RE-HARP: RF Energy Harvesting MAC Protocol to Prolong Life Time of CRSNs | Radioengineering | https://doi.org/10.13164/re.2018.0899 | pdf=Y
+- [2023] c=0 | ETI-MAC: An Energy-Harvested Transmitter-Initiated MAC Protocol for Wireless Sensor Networks | Applied Computer Systems | https://doi.org/10.2478/acss-2023-0021 | pdf=Y
+- [2024] c=10 | HENO-MAC: Hybrid Energy Harvesting-based Energy Neutral Operation MAC Protocol for Delay-Sensitive IoT Applications | IEEE Wireless Communications and Networking Conference | https://doi.org/10.1109/wcnc57260.2024.10571258 | pdf=Y
+- [2020] c=48 | A Survey of Energy and Spectrum Harvesting Technologies and Protocols for Next Generation Wireless Networks | IEEE Access | https://doi.org/10.1109/access.2020.3046770 | pdf=Y
+- [2023] c=48 | Machine Learning Prediction Based Adaptive Duty Cycle MAC Protocol for Solar Energy Harvesting Wireless Sensor Networks | IEEE Access | https://doi.org/10.1109/access.2023.3246108 | pdf=Y
+- [2023] c=7 | A new formal approach for performance evaluation of green MAC protocol in energy harvesting WSNs | Telecommunication Systems | https://doi.org/10.1007/s11235-023-01035-z | pdf=-
+- [2023] c=59 | Survey of Reinforcement-Learning-Based MAC Protocols for Wireless Ad Hoc Networks with a MAC Reference Model | Entropy | https://doi.org/10.3390/e25010101 | pdf=Y
+- [2018] c=123 | QTSAC: An Energy-Efficient MAC Protocol for Delay Minimization in Wireless Sensor Networks | IEEE Access | https://doi.org/10.1109/access.2018.2809501 | pdf=-
+### energy harvesting routing protocols survey  (total 31265)
+- [2019] c=5 | A Survey on Energy Harvesting Routing Protocol for WSN | International Conference on Trends in Electronics and Informatics (ICOEI) | https://doi.org/10.1109/icoei.2019.8862780 | pdf=-
+- [2018] c=4 | A Survey of Recent Trends in Wireless Communication Standards, Routing Protocols, and Energy Harvesting Techniques in E-Health App | IGI Global eBooks | https://doi.org/10.4018/978-1-5225-5484-4.ch068 | pdf=-
+- [2023] c=469 | Holistic survey on energy aware routing techniques for IoT applications | Journal of Network and Computer Applications | https://doi.org/10.1016/j.jnca.2023.103584 | pdf=-
+- [2018] c=71 | Protocols for Wireless Sensor Networks: A Survey | Journal of Telecommunications and Information Technology | https://doi.org/10.26636/jtit.2018.117417 | pdf=-
+- [2019] c=68 | Robust and Efficient Energy Harvested-Aware Routing Protocol With Clustering Approach in Body Area Networks | IEEE Access | https://doi.org/10.1109/access.2019.2904322 | pdf=Y
+- [2019] c=35 | Energy harvesting based routing protocol for underwater sensor networks | PLoS ONE | https://doi.org/10.1371/journal.pone.0219459 | pdf=Y
+- [2022] c=108 | A Novel Adaptive Cluster Based Routing Protocol for Energy-Harvesting Wireless Sensor Networks | Sensors | https://doi.org/10.3390/s22041564 | pdf=Y
+- [2019] c=176 | A Survey of Routing Protocols in WBAN for Healthcare Applications | Sensors | https://doi.org/10.3390/s19071638 | pdf=Y
+- [2019] c=409 | Sensing, Computing, and Communications for Energy Harvesting IoTs: A Survey | IEEE Communications Surveys & Tutorials | https://doi.org/10.1109/comst.2019.2962526 | pdf=Y
+- [2023] c=0 | A COMPREHENSIVE SURVEY OF DISTRIBUTED ENERGY-HARVESTING AWARE ROUTING ALGORITHMS FOR IOT NETWORKS | INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT | https://doi.org/10.55041/ijsrem25689 | pdf=Y
+- [2024] c=6 | Efficient data transmission mechanisms in energy harvesting wireless body area networks: A survey | Computer Networks | https://doi.org/10.1016/j.comnet.2024.110769 | pdf=-
+- [2020] c=51 | Energy Harvested and Cooperative Enabled Efficient Routing Protocol (EHCRP) for IoT-WBAN | Sensors | https://doi.org/10.3390/s20216267 | pdf=Y
+- [2021] c=94 | Survey on Recent Advancements in Energy-Efficient Routing Protocols for Underwater Wireless Sensor Networks | IEEE Access | https://doi.org/10.1109/access.2021.3071490 | pdf=Y
+- [2025] c=0 | Energy Harvesting Implementation in WBAN Routing Protocols with Multi-Relay Co-Operation | International Journal of Innovations in Science and Technology | https://doi.org/10.33411/ijist/1624 | pdf=Y
+- [2023] c=0 | Several Categories of Energy Harvested Routing Protocols, Challenges, and Characteristics in WSN: A Review | International Journal on Recent and Innovation Trends in Computing and Communication | https://doi.org/10.17762/ijritcc.v11i11.10067 | pdf=Y
+- [2020] c=48 | A Survey of Energy and Spectrum Harvesting Technologies and Protocols for Next Generation Wireless Networks | IEEE Access | https://doi.org/10.1109/access.2020.3046770 | pdf=Y
+- [2023] c=2 | Survey on Energy-Efficient and Energy-Balanced WSN Routing Protocols | Quaid-e-Awam University Research Journal of Engineering Science & Technology | https://doi.org/10.52584/qrj.2102.02 | pdf=Y
+- [2021] c=193 | Survey of Energy Harvesting Technologies for Wireless Sensor Networks | IEEE Access | https://doi.org/10.1109/access.2021.3083697 | pdf=Y
+- [2019] c=101 | Energy-Efficient Harvested-Aware Clustering and Cooperative Routing Protocol for WBAN (E-HARP) | IEEE Access | https://doi.org/10.1109/access.2019.2930652 | pdf=Y
+- [2019] c=42 | RowBee: A Routing Protocol Based on Cross-Technology Communication for Energy-Harvesting Wireless Sensor Networks | IEEE Access | https://doi.org/10.1109/access.2019.2902902 | pdf=-
+- [2023] c=18 | Location Centric Energy Harvesting Aware Routing Protocol for IoT in Smart Cities | IEEE Access | https://doi.org/10.1109/access.2023.3317268 | pdf=Y
+- [2020] c=17 | A Survey of State-of-the-Art Energy Efficiency Routing Protocols for MANET | International Journal of Interactive Mobile Technologies (iJIM) | https://doi.org/10.3991/ijim.v14i09.13939 | pdf=Y
+- [2026] c=0 | Towards Self-Sustainable and Intelligent WSNs: A Survey of Energy Harvesting and Cognitive Radio Technologies | International Journal of Science and Research (IJSR) | https://doi.org/10.21275/sr26713163150 | pdf=Y
+- [2018] c=12 | LBRP : A Resilient Energy Harvesting Noise Aware Routing Protocol for Under Water Sensor Networks (UWSNS) | International Journal in Foundations of Computer Science & Technology | https://doi.org/10.5121/ijfcst.2018.8501 | pdf=Y
+- [2021] c=13 | Energy‑harvesting and energy aware routing algorithm for heterogeneous energy WSNs | Indonesian Journal of Electrical Engineering and Computer Science | https://doi.org/10.11591/ijeecs.v24.i2.pp910-920 | pdf=Y
+### solar energy prediction sensor nodes review  (total 32497)
+- [2018] c=156 | Solar energy harvesting wireless sensor network nodes: A survey | Journal of Renewable and Sustainable Energy | https://doi.org/10.1063/1.5006619 | pdf=-
+- [2020] c=55 | A Solar Altitude Angle Model for Efficient Solar Energy Predictions | Sensors | https://doi.org/10.3390/s20051391 | pdf=Y
+- [2021] c=165 | Energy-Aware System Design for Autonomous Wireless Sensor Nodes: A Comprehensive Review | Sensors | https://doi.org/10.3390/s21020548 | pdf=Y
+- [2020] c=243 | Renewable energy harvesting schemes in wireless sensor networks: A Survey | Information Fusion | https://doi.org/10.1016/j.inffus.2020.07.005 | pdf=-
+- [2018] c=0 | Adaptive energy management for solar energy harvesting wireless sensor nodes | Bilkent University Institutional Repository (Bilkent University) | None | pdf=Y
+- [2020] c=25 | Feasibility of Harvesting Solar Energy for Self-Powered Environmental Wireless Sensor Nodes | Electronics | https://doi.org/10.3390/electronics9122058 | pdf=Y
+- [2024] c=79 | A novel energy optimization framework to enhance the performance of sensor nodes in Industry 4.0 | Energy Science & Engineering | https://doi.org/10.1002/ese3.1657 | pdf=Y
+- [2022] c=170 | Review of Solar Energetic Particle Prediction Models | Advances in Space Research | https://doi.org/10.1016/j.asr.2022.08.006 | pdf=Y
+- [2022] c=89 | Systematic Review on Impact of Different Irradiance Forecasting Techniques for Solar Energy Prediction | Energies | https://doi.org/10.3390/en15176267 | pdf=Y
+- [2021] c=162 | Energy Solutions for Wearable Sensors: A Review | Sensors | https://doi.org/10.3390/s21113806 | pdf=Y
+- [2019] c=3 | A Review on Solar Energy Harvesting Wireless Sensor Network | International Journal of Computer Sciences and Engineering | https://doi.org/10.26438/ijcse/v7i2.398404 | pdf=Y
+- [2018] c=468 | Energy-Harvesting Wireless Sensor Networks (EH-WSNs): A Review | ACM Transactions on Sensor Networks | https://doi.org/10.1145/3183338 | pdf=Y
+- [2020] c=16 | A Review on Precision Agriculture Using Wireless Sensor Networks Incorporating Energy Forecast Techniques | Wireless Personal Communications | https://doi.org/10.1007/s11277-020-07341-y | pdf=-
+- [2024] c=210 | Hybrid energy system integration and management for solar energy: A review | Energy Conversion and Management X | https://doi.org/10.1016/j.ecmx.2024.100527 | pdf=Y
+- [2018] c=1 | Analyzing the Correlation in the Behavior of Batteries in IoT Nodes, Powered by Solar Energy | NVA (Nasjonalt vitenarkiv) | None | pdf=-
+- [2023] c=1 | Self-triggered Control with Energy Harvesting Sensor Nodes | ACM Transactions on Cyber-Physical Systems | https://doi.org/10.1145/3597311 | pdf=Y
+- [2023] c=41 | An Artificial Neural Network for Solar Energy Prediction and Control Using Jaya-SMC | Electronics | https://doi.org/10.3390/electronics12030592 | pdf=Y
+- [2023] c=26 | Data Acquisition for Estimating Energy-Efficient Solar-Powered Sensor Node Performance for Usage in Industrial IoT | Sustainability | https://doi.org/10.3390/su15097440 | pdf=Y
+- [2022] c=10 | ASARIMA: An Adaptive Harvested Power Prediction Model for Solar Energy Harvesting Sensor Networks | Electronics | https://doi.org/10.3390/electronics11182934 | pdf=Y
+- [2019] c=9 | Accuracy Improvement of Predictive Neural Networks for Managing Energy in Solar Powered Wireless Sensor Nodes | Qucosa (Saxon State and University Library Dresden) | None | pdf=Y
+- [2023] c=48 | Machine Learning Prediction Based Adaptive Duty Cycle MAC Protocol for Solar Energy Harvesting Wireless Sensor Networks | IEEE Access | https://doi.org/10.1109/access.2023.3246108 | pdf=Y
+- [2021] c=127 | Prediction of Solar Irradiance and Photovoltaic Solar Energy Product Based on Cloud Coverage Estimation Using Machine Learning Met | Atmosphere | https://doi.org/10.3390/atmos12030395 | pdf=Y
+- [2022] c=26 | Energy efficient route prediction for solar powered vehicles | Green Energy and Intelligent Transportation | https://doi.org/10.1016/j.geits.2022.100063 | pdf=Y
+- [2022] c=93 | Microcontroller Unit-Based Wireless Sensor Network Nodes: A Review | Sensors | https://doi.org/10.3390/s22228937 | pdf=Y
+- [2022] c=431 | Solar energy harvesting technologies for PV self-powered applications: A comprehensive review | Renewable Energy | https://doi.org/10.1016/j.renene.2022.02.066 | pdf=Y
+### energy management energy harvesting IoT devices review  (total 34653)
+- [2020] c=313 | Energy Harvesting towards Self-Powered IoT Devices | Energies | https://doi.org/10.3390/en13215528 | pdf=Y
+- [2025] c=61 | Advancements in energy harvesting techniques for sustainable IoT devices | Results in Engineering | https://doi.org/10.1016/j.rineng.2025.104820 | pdf=-
+- [2024] c=1 | Energy Harvesting IoT Devices | International Journal For Multidisciplinary Research | https://doi.org/10.36948/ijfmr.2024.v06i04.24842 | pdf=Y
+- [2023] c=14 | Uncertainty-aware Energy Harvest Prediction and Management for IoT Devices | ACM Transactions on Design Automation of Electronic Systems | https://doi.org/10.1145/3606372 | pdf=Y
+- [2021] c=500 | Energy Harvesting Techniques for Internet of Things (IoT) | IEEE Access | https://doi.org/10.1109/access.2021.3064066 | pdf=Y
+- [2025] c=5 | Everything You Wanted to Know About Secure Energy Harvesting Techniques for IoT Devices: A Review | IEEE Sensors Journal | https://doi.org/10.1109/jsen.2025.3614640 | pdf=-
+- [2019] c=409 | Sensing, Computing, and Communications for Energy Harvesting IoTs: A Survey | IEEE Communications Surveys & Tutorials | https://doi.org/10.1109/comst.2019.2962526 | pdf=Y
+- [2022] c=53 | An Energy-Aware Task Scheduler for Energy-Harvesting Batteryless IoT Devices | IEEE Internet of Things Journal | https://doi.org/10.1109/jiot.2022.3185321 | pdf=Y
+- [2025] c=8 | Sustainable Energy Harvesting in IoT Devices: A Review of Piezoelectric and Triboelectric Nanogenerators | Journal of Information Systems Engineering & Management | https://doi.org/10.52783/jisem.v10i39s.7330 | pdf=Y
+- [2025] c=0 | Energy Harvesting Techniques Enabling Self-Powered IoT Devices | International Journal for Research in Applied Science and Engineering Technology | https://doi.org/10.22214/ijraset.2025.76500 | pdf=Y
+- [2024] c=0 | Energy Harvesting Techniques for IOT Devices | Journal of Electrical Systems | None | pdf=Y
+- [2023] c=57 | Thermoelectric energy harvesting for internet of things devices using machine learning: A review | CAAI Transactions on Intelligence Technology | https://doi.org/10.1049/cit2.12259 | pdf=Y
+- [2020] c=46 | Energy per Operation Optimization for Energy-Harvesting Wearable IoT Devices | Sensors | https://doi.org/10.3390/s20030764 | pdf=Y
+- [2019] c=17 | REAP: Runtime Energy-Accuracy Optimization for Energy Harvesting IoT Devices | ACM/IEEE Design Automation Conference (DAC) | https://doi.org/10.1145/3316781.3317892 | pdf=Y
+- [2024] c=11 | Handling Power Depletion in Energy Harvesting IoT Devices | Electronics | https://doi.org/10.3390/electronics13142704 | pdf=Y
+- [2026] c=0 | Advanced Energy Harvesting Approaches for Energy-Efficient IoT Systems | International Journal for Research in Applied Science and Engineering Technology | https://doi.org/10.22214/ijraset.2026.82807 | pdf=Y
+- [2022] c=32 | tinyMAN: Lightweight Energy Manager using Reinforcement Learning for Energy Harvesting Wearable IoT Devices | arXiv (Cornell University) | https://doi.org/10.48550/arxiv.2202.09297 | pdf=Y
+- [2022] c=10 | A Survey on Energy Efficient, Harvesting & Optimization Approaches in IoT system | International Conference on Computing, Communication and Power Technology (IC3P) | https://doi.org/10.1109/ic3p52835.2022.00034 | pdf=-
+- [2023] c=199 | Next-Generation IoT Devices: Sustainable Eco-Friendly Manufacturing, Energy Harvesting, and Wireless Connectivity | IEEE Journal of Microwaves | https://doi.org/10.1109/jmw.2022.3228683 | pdf=Y
+- [2026] c=12 | Energy Management and Wakeup for IoT Networks Powered by Energy Harvesting | IEEE Internet of Things Journal | https://doi.org/10.1109/jiot.2026.3664201 | pdf=-
+- [2021] c=24 | ECO: Enabling Energy-Neutral IoT Devices Through Runtime Allocation of Harvested Energy | IEEE Internet of Things Journal | https://doi.org/10.1109/jiot.2021.3106283 | pdf=Y
+- [2018] c=162 | A Survey of NFC Sensors Based on Energy Harvesting for IoT Applications | Sensors | https://doi.org/10.3390/s18113746 | pdf=Y
+- [2024] c=7 | A Review of Energy Harvesting Techniques for Self-Powered IoT Devices | Wasit Journal of Engineering Sciences | https://doi.org/10.31185/ejuow.vol12.iss4.599 | pdf=Y
+- [2025] c=13 | An Ultra-Low-Leakage Microcontroller With Configurable Power Management for Energy Harvesting IoT Devices | IEEE Access | https://doi.org/10.1109/access.2025.3552943 | pdf=-
+- [2022] c=28 | Zero Energy IoT Devices in Smart Cities Using RF Energy Harvesting | Electronics | https://doi.org/10.3390/electronics12010148 | pdf=Y
+### wireless rechargeable sensor networks survey  (total 14711)
+- [2022] c=117 | A Survey on Mobile Charging Techniques in Wireless Rechargeable Sensor Networks | IEEE Communications Surveys & Tutorials | https://doi.org/10.1109/comst.2022.3189387 | pdf=-
+- [2022] c=43 | A state-of-the-art survey on wireless rechargeable sensor networks: perspectives and challenges | Wireless Networks | https://doi.org/10.1007/s11276-022-03004-x | pdf=-
+- [2018] c=28 | A Survey on Wireless Power Transfer based Charging Scheduling Schemes in Wireless Rechargeable Sensor Networks | IEEE International Conference on Control Science and Systems Engineering (ICCSSE) | https://doi.org/10.1109/ccsse.2018.8724809 | pdf=-
+- [2021] c=9 | A Mobile Charger based on Wireless Power Transfer Technologies: A Survey of Concepts, Techniques, Challenges, and Applications on  | Journal of artificial intelligence and data mining | https://doi.org/10.22044/jadm.2021.9936.2127 | pdf=-
+- [2023] c=0 | A Survey of Methods and Architectures for Deep Convolutional U-Shape Network with Jump Attention-Based Vision Transformer for Inte | International Journal of Electrical Electronics and Computer Systems | https://doi.org/10.65521/ijeecs.v12i1.2620 | pdf=Y
+- [2025] c=0 | A Survey of Methods and Architectures for Deep Convolutional U-Shape Network with Jump Attention-Based Vision Transformer for Inte | Multidisciplinary Journal of Research in Engineering and Technology | https://doi.org/10.65521/mjret.v12i1.1950 | pdf=Y
+- [2020] c=66 | Efficient Wireless Charging Pad Deployment in Wireless Rechargeable Sensor Networks | IEEE Access | https://doi.org/10.1109/access.2020.2975635 | pdf=Y
+- [2022] c=36 | Mobile Charging Strategy for Wireless Rechargeable Sensor Networks | Sensors | https://doi.org/10.3390/s22010359 | pdf=Y
+- [2018] c=18 | Recharging Schedule for Mitigating Data Loss in Wireless Rechargeable Sensor Network | Sensors | https://doi.org/10.3390/s18072223 | pdf=Y
+- [2022] c=88 | Battery-Free Wireless Sensor Networks: A Comprehensive Survey | IEEE Internet of Things Journal | https://doi.org/10.1109/jiot.2022.3222386 | pdf=-
+- [2019] c=44 | Demand‐based charging strategy for wireless rechargeable sensor networks | ETRI Journal | https://doi.org/10.4218/etrij.2018-0126 | pdf=Y
+- [2019] c=84 | Energy-Aware Multiple Mobile Chargers Coordination for Wireless Rechargeable Sensor Networks | IEEE Internet of Things Journal | https://doi.org/10.1109/jiot.2019.2918837 | pdf=Y
+- [2021] c=171 | A short survey of wireless sensor networks | None | https://doi.org/10.29121/web/v18i5/50 | pdf=Y
+- [2025] c=19 | Wireless Rechargeable Sensor Networks: Energy Provisioning Technologies, Charging Scheduling Schemes, and Challenges | IEEE Transactions on Sustainable Computing | https://doi.org/10.1109/tsusc.2025.3549414 | pdf=Y
+- [2018] c=156 | Solar energy harvesting wireless sensor network nodes: A survey | Journal of Renewable and Sustainable Energy | https://doi.org/10.1063/1.5006619 | pdf=-
+- [2020] c=34 | A Novel Epidemic Model for Wireless Rechargeable Sensor Network Security | Sensors | https://doi.org/10.3390/s21010123 | pdf=Y
+- [2018] c=19 | Wireless rechargeable sensor networks with separable charger array | International Journal of Distributed Sensor Networks | https://doi.org/10.1177/1550147718768990 | pdf=Y
+- [2020] c=889 | Applications of Wireless Sensor Networks: An Up-to-Date Survey | Applied System Innovation | https://doi.org/10.3390/asi3010014 | pdf=Y
+- [2024] c=6 | Joint Deployment of Sensors and Chargers in Wireless Rechargeable Sensor Networks | Energies | https://doi.org/10.3390/en17133130 | pdf=Y
+- [2018] c=200 | A Survey on Fault Diagnosis in Wireless Sensor Networks | IEEE Access | https://doi.org/10.1109/access.2018.2794519 | pdf=Y
+- [2021] c=22 | Wireless battery recharging through UAV in wireless sensor networks | Egyptian Informatics Journal | https://doi.org/10.1016/j.eij.2021.05.002 | pdf=Y
+- [2019] c=18 | Joint Power Control and Routing for Rechargeable Wireless Sensor Networks | IEEE Access | https://doi.org/10.1109/access.2019.2937894 | pdf=Y
+- [2021] c=52 | Joint Scheduling and Trajectory Optimization of Charging UAV in Wireless Rechargeable Sensor Networks | IEEE Internet of Things Journal | https://doi.org/10.1109/jiot.2021.3132015 | pdf=Y
+- [2018] c=3 | Efficient and Energy Scheme for Wireless Rechargeable Sensor Network | Indonesian Journal of Electrical Engineering and Computer Science | https://doi.org/10.11591/ijeecs.v9.i2.pp265-266 | pdf=Y
+- [2020] c=166 | Wireless Sensor Network Design Methodologies: A Survey | Journal of Sensors | https://doi.org/10.1155/2020/9592836 | pdf=Y
+### RF energy harvesting wireless powered communication survey  (total 12805)
+- [2023] c=148 | RF Energy Harvesting and Wireless Power Transfer for Energy Autonomous Wireless Devices and RFIDs | IEEE Journal of Microwaves | https://doi.org/10.1109/jmw.2023.3255581 | pdf=Y
+- [2024] c=145 | UAV-Assisted Communications With RF Energy Harvesting: A Comprehensive Survey | IEEE Communications Surveys & Tutorials | https://doi.org/10.1109/comst.2024.3425597 | pdf=-
+- [2022] c=69 | Metasurface-Aided Wireless Power Transfer and Energy Harvesting for Future Wireless Networks | IEEE Access | https://doi.org/10.1109/access.2022.3170106 | pdf=Y
+- [2018] c=54 | RF Energy Harvesting for Ubiquitous, Zero Power Wireless Sensors | International Journal of Antennas and Propagation | https://doi.org/10.1155/2018/8903139 | pdf=Y
+- [2018] c=178 | Sensitive and Nonlinear Far-Field RF Energy Harvesting in Wireless Communications | IEEE Transactions on Wireless Communications | https://doi.org/10.1109/twc.2018.2812889 | pdf=Y
+- [2022] c=317 | A Review on Antenna Technologies for Ambient RF Energy Harvesting and Wireless Power Transfer: Designs, Challenges and Application | IEEE Access | https://doi.org/10.1109/access.2022.3149276 | pdf=Y
+- [2019] c=128 | RF Energy Harvesting Wireless Communications: RF Environment, Device Hardware and Practical Issues | Sensors | https://doi.org/10.3390/s19133010 | pdf=Y
+- [2019] c=144 | Strategies and Techniques for Powering Wireless Sensor Nodes through Energy Harvesting and Wireless Power Transfer | Sensors | https://doi.org/10.3390/s19122660 | pdf=-
+- [2020] c=167 | Modeling and Analysis of Energy Harvesting and Smart Grid-Powered Wireless Communication Networks: A Contemporary Survey | IEEE Transactions on Green Communications and Networking | https://doi.org/10.1109/tgcn.2020.2988270 | pdf=Y
+- [2024] c=25 | Powering the future: A survey of ambient RF‐based communication systems for next‐gen wireless networks | IET Wireless Sensor Systems | https://doi.org/10.1049/wss2.12094 | pdf=Y
+- [2020] c=7 | Wireless Powered Microwave and mmWave based Communication Networks - A Survey | International Conference on Inventive Computation Technologies (ICICT) | https://doi.org/10.1109/icict48043.2020.9112435 | pdf=-
+- [2020] c=16 | Rectenna Systems for RF Energy Harvesting and Wireless Power Transfer | IntechOpen eBooks | https://doi.org/10.5772/intechopen.89674 | pdf=Y
+- [2022] c=12 | Energy Harvesting in wireless communication: A survey | E3S Web of Conferences | https://doi.org/10.1051/e3sconf/202233600074 | pdf=Y
+- [2022] c=133 | A Comprehensive Survey on RF Energy Harvesting: Applications and Performance Determinants | Sensors | https://doi.org/10.3390/s22082990 | pdf=Y
+- [2021] c=193 | Survey of Energy Harvesting Technologies for Wireless Sensor Networks | IEEE Access | https://doi.org/10.1109/access.2021.3083697 | pdf=Y
+- [2021] c=58 | A Novel RF Energy Harvester for Event-Based Environmental Monitoring in Wireless Sensor Networks | IEEE Internet of Things Journal | https://doi.org/10.1109/jiot.2021.3097629 | pdf=-
+- [2024] c=243 | RF Energy Harvesting Techniques for Battery-Less Wireless Sensing, Industry 4.0, and Internet of Things: A Review | IEEE Sensors Journal | https://doi.org/10.1109/jsen.2024.3352402 | pdf=Y
+- [2021] c=11 | RF Energy Harvesting Wireless Networks: Challenges And Opportunities | Indonesian Journal of Electrical Engineering and Informatics (IJEEI) | https://doi.org/10.52549/ijeei.v9i1.2134 | pdf=-
+- [2024] c=5 | Integration of RF Energy Harvesting Modules in IoT Nodes for Sustainable Wireless Communication | National Journal of RF Circuits and Wireless Systems | https://doi.org/10.17051/njrfcs/01.02.06 | pdf=Y
+- [2018] c=34 | RF Energy Harvesting and Information Transmission Based on NOMA for Wireless Powered IoT Relay Systems | Sensors | https://doi.org/10.3390/s18103254 | pdf=Y
+- [2020] c=21 | Impact of Varying Radio Power Density on Wireless Communications of RF Energy Harvesting Systems | IEEE Transactions on Communications | https://doi.org/10.1109/tcomm.2020.3040397 | pdf=Y
+- [2019] c=1 | RF Energy Harvesting using Wireless Sensor Network for Low Power Applications | International Journal of Engineering and Advanced Technology | https://doi.org/10.35940/ijeat.b4913.129219 | pdf=Y
+- [2018] c=202 | RF energy harvesting systems: An overview and design issues | International Journal of RF and Microwave Computer-Aided Engineering | https://doi.org/10.1002/mmce.21633 | pdf=Y
+- [2018] c=834 | Fundamentals of Wireless Information and Power Transfer: From RF Energy Harvester Models to Signal and System Designs | IEEE Journal on Selected Areas in Communications | https://doi.org/10.1109/jsac.2018.2872615 | pdf=Y
+- [2021] c=1 | A Comparative Study of UWB Micro-strip Antenna for Wireless Communication and RF Energy Harvesting | IOP Conference Series Materials Science and Engineering | https://doi.org/10.1088/1757-899x/1116/1/012062 | pdf=Y
+### reinforcement learning energy harvesting sensor survey  (total 12895)
+- [2020] c=68 | ACES: Automatic Configuration of Energy Harvesting Sensors with Reinforcement Learning | ACM Transactions on Sensor Networks | https://doi.org/10.1145/3404191 | pdf=Y
+- [2018] c=33 | Scaling configuration of energy harvesting sensors with reinforcement learning | International Workshop on Energy Harvesting & Energy-Neutral Sensing Systems (ENSsys) | https://doi.org/10.1145/3279755.3279760 | pdf=Y
+- [2020] c=43 | Age-Aware Status Update Control for Energy Harvesting IoT Sensors via Reinforcement Learning | IEEE International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC) | https://doi.org/10.1109/pimrc48278.2020.9217302 | pdf=Y
+- [2019] c=409 | Sensing, Computing, and Communications for Energy Harvesting IoTs: A Survey | IEEE Communications Surveys & Tutorials | https://doi.org/10.1109/comst.2019.2962526 | pdf=Y
+- [2024] c=27 | Reinforcement Learning for Sustainable Energy: A Survey | arXiv (Cornell University) | https://doi.org/10.48550/arxiv.2407.18597 | pdf=Y
+- [2020] c=24 | Reinforcement Learning Framework for Delay Sensitive Energy Harvesting Wireless Sensor Networks | IEEE Sensors Journal | https://doi.org/10.1109/jsen.2020.3044049 | pdf=Y
+- [2020] c=273 | Reinforcement Learning for IoT Security: A Comprehensive Survey | IEEE Internet of Things Journal | https://doi.org/10.1109/jiot.2020.3040957 | pdf=Y
+- [2026] c=1 | Reinforcement Learning Based Energy Harvesting and Data Aggregation in Wireless Sensor Networks | ITM Web of Conferences | https://doi.org/10.1051/itmconf/20268503003 | pdf=Y
+- [2023] c=106 | An Energy-Efficient Routing Protocol with Reinforcement Learning in Software-Defined Wireless Sensor Networks | Sensors | https://doi.org/10.3390/s23208435 | pdf=Y
+- [2020] c=27 | Accelerated Structure-Aware Reinforcement Learning for Delay-Sensitive Energy Harvesting Wireless Sensors | IEEE Transactions on Signal Processing | https://doi.org/10.1109/tsp.2020.2973125 | pdf=Y
+- [2026] c=0 | Reinforcement Learning Based Energy Harvesting and Data Aggregation in Wireless Sensor Networks | Springer Link (Chiba Institute of Technology) | https://doi.org/10.1051/itmconf/20268503003/pdf | pdf=Y
+- [2019] c=79 | Reinforcement Learning (RL)-Based Energy Efficient Resource Allocation for Energy Harvesting-Powered Wireless Body Area Network | Sensors | https://doi.org/10.3390/s20010044 | pdf=Y
+- [2019] c=607 | Learning-Based Computation Offloading for IoT Devices With Energy Harvesting | IEEE Transactions on Vehicular Technology | https://doi.org/10.1109/tvt.2018.2890685 | pdf=Y
+- [2022] c=4 | Status update control based on reinforcement learning in energy harvesting sensor networks | Frontiers in Communications and Networks | https://doi.org/10.3389/frcmn.2022.933047 | pdf=Y
+- [2024] c=29 | A Novel Medium Access Policy Based on Reinforcement Learning in Energy-Harvesting Underwater Sensor Networks | Sensors | https://doi.org/10.3390/s24175791 | pdf=Y
+- [2019] c=2462 | Applications of Deep Reinforcement Learning in Communications and Networking: A Survey | IEEE Communications Surveys & Tutorials | https://doi.org/10.1109/comst.2019.2916583 | pdf=Y
+- [2022] c=71 | Reinforcement-Learning-Based Resource Allocation for Energy-Harvesting-Aided D2D Communications in IoT Networks | IEEE Internet of Things Journal | https://doi.org/10.1109/jiot.2022.3151001 | pdf=Y
+- [2022] c=32 | tinyMAN: Lightweight Energy Manager using Reinforcement Learning for Energy Harvesting Wearable IoT Devices | arXiv (Cornell University) | https://doi.org/10.48550/arxiv.2202.09297 | pdf=Y
+- [2021] c=118 | AoI Minimization in Status Update Control With Energy Harvesting Sensors | IEEE Transactions on Communications | https://doi.org/10.1109/tcomm.2021.3114681 | pdf=Y
+- [2021] c=283 | Machine Learning in Wireless Sensor Networks for Smart Cities: A Survey | Electronics | https://doi.org/10.3390/electronics10091012 | pdf=Y
+- [2019] c=186 | A Trusted Routing Scheme Using Blockchain and Reinforcement Learning for Wireless Sensor Networks | Sensors | https://doi.org/10.3390/s19040970 | pdf=Y
+- [2026] c=4 | Perpetual edge intelligence: adaptive hybrid energy harvesting and reinforcement-learning-based TinyML for autonomous IoT sensors | Discover Electronics | https://doi.org/10.1007/s44291-026-00186-y | pdf=Y
+- [2021] c=16 | Design and Comparison of Reward Functions in Reinforcement Learning for Energy Management of Sensor Nodes | arXiv (Cornell University) | https://doi.org/10.48550/arxiv.2106.01114 | pdf=Y
+- [2020] c=82 | An energy-efficient distributed adaptive cooperative routing based on reinforcement learning in wireless multimedia sensor network | Computer Networks | https://doi.org/10.1016/j.comnet.2020.107313 | pdf=Y
+- [2023] c=20 | Reinforcement Learning for Delay Tolerance and Energy Saving in Mobile Wireless Sensor Networks | IEEE Access | https://doi.org/10.1109/access.2023.3247576 | pdf=Y
