@@ -4,7 +4,8 @@ Code, data, and results for the paper "Energy-Harvesting Wireless Sensor Network
 Evidence Audit, and Independent Re-evaluation" by Kofi Sarpong Adu-Manu and Stephen Kwaku Azongo (Department of Computer Science,
 University of Ghana).
 
-Cite as: see `CITATION.cff`. Licence: MIT for the code; CC BY 4.0 for the results, the corpus, screening, and audit records, the slot
+Archived on Zenodo: doi [10.5281/zenodo.24844793](https://doi.org/10.5281/zenodo.24844793) (all versions; v1.0.0 is
+doi 10.5281/zenodo.24844794). Cite as: see `CITATION.cff`. Licence: MIT for the code; CC BY 4.0 for the results, the corpus, screening, and audit records, the slot
 traces, and the figures (see `LICENSE`). The harvesting traces derive from public datasets under their own licences (see below).
 
 ## In brief

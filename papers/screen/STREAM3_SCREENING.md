@@ -15,4 +15,4 @@ Why: a recall check showed that the corpus held only 27 of the 200 most-cited pa
 - Sheet: `papers/screen/coder2_sample_s3.csv` (decision and exclusion code only). Same excerpt files; the `n` column gives the record number.
 - About 40 minutes.
 
-When both are done, tell Claude; adjudication, the agreement statistics, the updated map, PRISMA diagram, and manuscript numbers follow from the scripts.
+When both are done, run the adjudication scripts; adjudication, the agreement statistics, the updated map, PRISMA diagram, and manuscript numbers follow from the scripts.
