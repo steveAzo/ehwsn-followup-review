@@ -1,0 +1,67 @@
+trace,H,statistic,estimate,lo,hi,threshold,point,robust
+BMS,H2,"max relative duty gain, oracle over EWMA (Kansal)",0.039285365993877386,0.029736285671936515,0.04946923628114481,< 0.05,holds,yes
+BMS,H11a,"battery-reactive minus Kansal duty, ratio 1.2, 72 h",0.0849261980343824,0.06042741474671268,0.10972332238228821,> 0,holds,yes
+BMS,H11b,"Kansal (text) minus battery-reactive duty, ratio 0.3, 24 h, 1%/h",0.09515687217281504,0.08913929930609561,0.10112680656242258,> 0,holds,yes
+BMS,H4,"reactive minus Kansal duty, ratio 0.3, 72 h, 1%/h",-0.19036677821594283,-0.20230065433560374,-0.17767637201004158,< 0,holds,yes
+BMS,H5,max relative difference between Kansal's readings,0.17587448801967978,0.15509620498176618,0.1976111707591014,>= 0.05,holds,yes
+BMS,H7 (duty part),"max relative duty change, rf_learn vs ewma (Kansal, >= 8 h)",0.023631920589087897,0.014446729460181943,0.03317839695452101,< 0.05,holds,yes
+NELHA,H2,"max relative duty gain, oracle over EWMA (Kansal)",0.018623636705504567,0.016171517430164005,0.02117030530021494,< 0.05,holds,yes
+NELHA,H11a,"battery-reactive minus Kansal duty, ratio 1.2, 72 h",0.05123625419214506,0.036856832943455015,0.06645771009075624,> 0,holds,yes
+NELHA,H11b,"Kansal (text) minus battery-reactive duty, ratio 0.3, 24 h, 1%/h",0.10133815921234873,0.09757143978941345,0.10476144380441935,> 0,holds,yes
+NELHA,H4,"reactive minus Kansal duty, ratio 0.3, 72 h, 1%/h",-0.20457902161654062,-0.21083608822056543,-0.19763056010601032,< 0,holds,yes
+NELHA,H5,max relative difference between Kansal's readings,0.15476915349686993,0.13491307788523305,0.1758495801746914,>= 0.05,holds,yes
+NELHA,H7 (duty part),"max relative duty change, rf_learn vs ewma (Kansal, >= 8 h)",0.013726013530996587,0.010048998830990145,0.01949222371722466,< 0.05,holds,yes
+UAT,H2,"max relative duty gain, oracle over EWMA (Kansal)",0.02052615201393236,0.013092892769686514,0.030893801270349193,< 0.05,holds,yes
+UAT,H11a,"battery-reactive minus Kansal duty, ratio 1.2, 72 h",0.04411241595360682,0.028176427394671126,0.062129049650635315,> 0,holds,yes
+UAT,H11b,"Kansal (text) minus battery-reactive duty, ratio 0.3, 24 h, 1%/h",0.08146717500810297,0.06693505621724039,0.0963548062735935,> 0,holds,yes
+UAT,H4,"reactive minus Kansal duty, ratio 0.3, 72 h, 1%/h",-0.16871375896575352,-0.2000962100117003,-0.1381305951805287,< 0,holds,yes
+UAT,H5,max relative difference between Kansal's readings,0.10564957793883221,0.08273844329937956,0.13092013030695418,>= 0.05,holds,yes
+UAT,H7 (duty part),"max relative duty change, mlp_learn vs ewma (Kansal, >= 8 h)",0.009024072091743546,0.00593926144113165,0.033166791188827364,< 0.05,holds,yes
+ULL,H2,"max relative duty gain, oracle over EWMA (Kansal)",0.02842060814517313,0.023034660423425835,0.03427174141863108,< 0.05,holds,yes
+ULL,H11a,"battery-reactive minus Kansal duty, ratio 1.2, 72 h",0.07995523617679778,0.0622439693173927,0.09774493168980336,> 0,holds,yes
+ULL,H11b,"Kansal (text) minus battery-reactive duty, ratio 0.3, 24 h, 1%/h",0.09589160338581457,0.08950053101330004,0.10168936441060178,> 0,holds,yes
+ULL,H4,"reactive minus Kansal duty, ratio 0.3, 72 h, 1%/h",-0.19189795423295108,-0.20419784633833352,-0.17816787845159776,< 0,holds,yes
+ULL,H5,max relative difference between Kansal's readings,0.1787094733854703,0.15747551307958402,0.20076481776167293,>= 0.05,holds,yes
+ULL,H7 (duty part),"max relative duty change, rf_learn vs ewma (Kansal, >= 8 h)",0.03502434330490729,0.022174637410055764,0.0493637542363146,< 0.05,holds,yes
+UNLV,H2,"max relative duty gain, oracle over EWMA (Kansal)",0.012145423343044996,0.009516196323061252,0.014846093826447722,< 0.05,holds,yes
+UNLV,H11a,"battery-reactive minus Kansal duty, ratio 1.2, 72 h",0.028273681805872197,0.014256559195831025,0.043986065214237355,> 0,holds,yes
+UNLV,H11b,"Kansal (text) minus battery-reactive duty, ratio 0.3, 24 h, 1%/h",0.0991757200885457,0.09195154647954165,0.10572479484021652,> 0,holds,yes
+UNLV,H4,"reactive minus Kansal duty, ratio 0.3, 72 h, 1%/h",-0.1998133522256158,-0.21310512947254184,-0.18509599500704432,< 0,holds,yes
+UNLV,H5,max relative difference between Kansal's readings,0.10074626240993759,0.0834328167737266,0.11957173114743563,>= 0.05,holds,yes
+UNLV,H7 (duty part),"max relative duty change, rf_learn vs ewma (Kansal, >= 8 h)",0.014051389891646943,0.009004488320131964,0.01886568897715288,< 0.05,holds,yes
+UOSMRL,H2,"max relative duty gain, oracle over EWMA (Kansal)",0.04553554575169259,0.03632386597969983,0.05399439123669434,< 0.05,holds,no
+UOSMRL,H11a,"battery-reactive minus Kansal duty, ratio 1.2, 72 h",0.07528073312232197,0.05120485984405879,0.09848937521627964,> 0,holds,yes
+UOSMRL,H11b,"Kansal (text) minus battery-reactive duty, ratio 0.3, 24 h, 1%/h",0.08807224929746152,0.07973023772302357,0.09598815660865906,> 0,holds,yes
+UOSMRL,H4,"reactive minus Kansal duty, ratio 0.3, 72 h, 1%/h",-0.17503224065689932,-0.19473674951505662,-0.15436200181102624,< 0,holds,yes
+UOSMRL,H5,max relative difference between Kansal's readings,0.19230633850863596,0.1645913978901683,0.2214344636139083,>= 0.05,holds,yes
+UOSMRL,H7 (duty part),"max relative duty change, rf_learn vs ewma (Kansal, >= 8 h)",0.014786881674831198,0.008276945478570899,0.03664047720379927,< 0.05,holds,yes
+indoor:pos06,H4,"reactive minus Kansal duty, ratio 0.3, 72 h, 1%/h",-0.1793820095104195,-0.19075247889542873,-0.1675591784172628,< 0,holds,yes
+indoor:pos06,H5,max relative difference between Kansal's readings,0.2300630569680371,0.20283477389954746,0.2604272808407542,>= 0.05,holds,yes
+indoor:pos06,H7 (duty part),"max relative duty change, rf_learn vs ewma (Kansal, >= 8 h)",0.06800750321555817,0.04884028894721245,0.0869734659793854,< 0.05,fails,no
+indoor:pos13,H4,"reactive minus Kansal duty, ratio 0.3, 72 h, 1%/h",-0.17540335969195275,-0.1913722776078916,-0.15856766115169096,< 0,holds,yes
+indoor:pos13,H5,max relative difference between Kansal's readings,0.13047193671866975,0.11690561378353058,0.14726718458565857,>= 0.05,holds,yes
+indoor:pos13,H7 (duty part),"max relative duty change, rf_learn vs ewma (Kansal, >= 8 h)",0.04572058813481974,0.028439278433103215,0.07014817780489079,< 0.05,holds,no
+indoor:pos14,H4,"reactive minus Kansal duty, ratio 0.3, 72 h, 1%/h",-0.16811371212883702,-0.1861306348465299,-0.1489463691628857,< 0,holds,yes
+indoor:pos14,H5,max relative difference between Kansal's readings,0.22306044667036756,0.19386117415874463,0.2561531256040082,>= 0.05,holds,yes
+indoor:pos14,H7 (duty part),"max relative duty change, rf_learn vs ewma (Kansal, >= 8 h)",0.06632581846791812,0.03057287943473346,0.10501362339338781,< 0.05,fails,no
+indoor:pos16,H4,"reactive minus Kansal duty, ratio 0.3, 72 h, 1%/h",-0.1716926355777495,-0.19652065398379417,-0.14073212878877486,< 0,holds,yes
+indoor:pos16,H5,max relative difference between Kansal's readings,0.2167165263623154,0.16661339234453526,0.26162573048119375,>= 0.05,holds,yes
+indoor:pos16,H7 (duty part),"max relative duty change, rf_learn vs mean4 (Kansal, >= 8 h)",0.158018661570071,0.11456860732957728,0.20307061347988842,< 0.05,fails,yes
+indoor:pos17,H4,"reactive minus Kansal duty, ratio 0.3, 72 h, 1%/h",-0.16606925281890184,-0.18558251766693093,-0.14516905669298413,< 0,holds,yes
+indoor:pos17,H5,max relative difference between Kansal's readings,0.21657431895204288,0.19238447653509141,0.24118195409663395,>= 0.05,holds,yes
+indoor:pos17,H7 (duty part),"max relative duty change, rf_learn vs ewma (Kansal, >= 8 h)",0.01939968571277404,0.010831097313271157,0.045970431661941515,< 0.05,holds,yes
+indoor:pos18,H4,"reactive minus Kansal duty, ratio 0.3, 72 h, 1%/h",-0.16620014742579858,-0.17701522134843042,-0.15481907072085818,< 0,holds,yes
+indoor:pos18,H5,max relative difference between Kansal's readings,0.02380994122101101,0.017829924445757137,0.035417291971101085,>= 0.05,fails,yes
+indoor:pos18,H7 (duty part),"max relative duty change, rf_learn vs ewma (Kansal, >= 8 h)",0.06485840272784257,0.04717183847170805,0.0844692062627902,< 0.05,fails,no
+thermal:TP004_env1,H4,"reactive minus Kansal duty, ratio 0.3, 72 h, 1%/h",-0.1573905865338721,-0.18420053771074196,-0.12316286445509897,< 0,holds,yes
+thermal:TP004_env1,H5,max relative difference between Kansal's readings,0.029417375637736977,0.020373139411307032,0.05693328392910608,>= 0.05,fails,no
+thermal:TP004_env1,H7 (duty part),"max relative duty change, rf_learn vs ewma (Kansal, >= 8 h)",0.029267850393275206,0.010833169344112395,0.05137210363210928,< 0.05,holds,no
+thermal:TP007_env1,H4,"reactive minus Kansal duty, ratio 0.3, 72 h, 1%/h",-0.037831691887865046,-0.06930937494377787,-0.007669909050399089,< 0,holds,yes
+thermal:TP007_env1,H5,max relative difference between Kansal's readings,0.05833655077112557,0.05570969874237033,0.15440754018751504,>= 0.05,holds,yes
+thermal:TP007_env1,H7 (duty part),"max relative duty change, mlp_learn vs ewma (Kansal, >= 8 h)",0.576597428878177,0.4024974039483564,1.373597253757616,< 0.05,fails,yes
+thermal:TP007_env2,H4,"reactive minus Kansal duty, ratio 0.3, 72 h, 1%/h",-0.14870474371585146,-0.18359957528758986,-0.10727253578567926,< 0,holds,yes
+thermal:TP007_env2,H5,max relative difference between Kansal's readings,0.025922746790971375,0.019309177523052855,0.04186546077124031,>= 0.05,fails,yes
+thermal:TP007_env2,H7 (duty part),"max relative duty change, rf_learn vs ewma (Kansal, >= 8 h)",0.014865413362216745,0.007883814267452195,0.05097288918074253,< 0.05,holds,no
+thermal:TP010_env1,H4,"reactive minus Kansal duty, ratio 0.3, 72 h, 1%/h",-0.14470807131925084,-0.18415860961967587,-0.10214831495191336,< 0,holds,yes
+thermal:TP010_env1,H5,max relative difference between Kansal's readings,0.020859483501571813,0.015014331658126757,0.041822159489594585,>= 0.05,fails,yes
+thermal:TP010_env1,H7 (duty part),"max relative duty change, rf_learn vs mean4 (Kansal, >= 8 h)",0.011694821985572831,0.00793486450575958,0.04218723083900715,< 0.05,holds,yes

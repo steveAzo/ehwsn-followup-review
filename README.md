@@ -63,6 +63,7 @@ python -I src/eval/confirm_verdicts.py > results/CONFIRMATION.md
 python -I src/eval/confirm_verdicts_other.py > results/CONFIRMATION_ALL_TRACES.md
 python -I -W ignore src/eval/trace_qc.py > results/TRACE_QC.md
 sh src/eval/run_sens.sh                     # all post-hoc sensitivity runs (resumable)
+python -I -W ignore src/eval/sens_report.py # results/SENSITIVITY.md and results/sens/bootstrap.csv (about 1 minute)
 python -I src/paper/make_figures.py         # figures; make_tables.py, make_appendix.py, make_qc_table.py for the tables
 ```
 

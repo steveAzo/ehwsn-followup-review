@@ -33,6 +33,7 @@ Each figure and table, its result file, and the script that produces it. All scr
 | Confirmation verdicts (`tab:confirm`) | `results/CONFIRMATION.md`, `results/CONFIRMATION_ALL_TRACES.md`, `results/SENS_excl_UAT.md` | `make_tables.py` |
 | Search report (`tab:queries`), reviews (`tab:reviews`), audited papers (appendix) | `papers/corpus_all.csv`, `papers/audit/audit_final.csv` | `src/paper/make_appendix.py` |
 | Trace quality control (`tab:qc`, `tab:qc2`) | `results/TRACE_QC.md` | `src/paper/make_qc_table.py` |
+| Sensitivity analyses (`tab:sens`) | `results/SENSITIVITY.md` (Section 2) | typed from the file; `src/eval/sens_report.py` |
 
 ## Numbers in the text
 
@@ -42,4 +43,8 @@ Each figure and table, its result file, and the script that produces it. All scr
 | Audit agreement | `results/audit_agreement.txt` | `src/lit/audit_agreement.py` |
 | Field size (about 5,200; upper about 5,800) | `results/population_abstract_sens.md` | `src/lit/population_abstract_sens.py` |
 | OpenAlex coverage (99.8% of post-2018 known items) | `results/known_item_check.md` | `src/lit/known_item_check.py` |
-| Post-hoc sensitivity | `results/sens/` | `src/eval/sensitivity.py`, `src/eval/run_sens.sh` |
+| Post-hoc sensitivity runs | `results/sens/` | `src/eval/sensitivity.py`, `src/eval/run_sens.sh` |
+| Sensitivity verdicts, node variants, test year 2023, slot length (Section 6.3, `tab:sens`) | `results/SENSITIVITY.md`, Section 2 | `src/eval/sens_report.py` |
+| Finer storage and leakage grid (best managers, leakage reversal, LQ-Tracker, Kansal readings) | `results/SENSITIVITY.md`, Section 3 | `src/eval/sens_report.py` |
+| Moving-block bootstrap intervals | `results/SENSITIVITY.md`, Section 4; `results/sens/bootstrap.csv` | `src/eval/sens_report.py` |
+| Base node reproduces the registered grids exactly | `results/SENSITIVITY.md`, Section 1 | `src/eval/sens_report.py` |

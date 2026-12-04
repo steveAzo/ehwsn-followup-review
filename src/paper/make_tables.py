@@ -25,7 +25,7 @@ def main():
     inc = f[f["decision (include/exclude)"].str.lower() == "include"].copy()
     inc["band"] = pd.cut(inc.year.astype(int), [2017, 2020, 2023, 2026], labels=["a", "b", "c"])
     t = pd.crosstab(inc["F1 section"], inc.band)
-    L = [r"\begin{table}[t]", r"\caption{Included papers by section of the 2018 review and by post-2018 theme}", r"\label{tab:map}",
+    L = [r"\begin{table}[tbp]", r"\caption{Included papers by section of the 2018 review and by post-2018 theme}", r"\label{tab:map}",
          r"\begin{tabular}{lrrrrr}", r"\toprule", r"Section or theme & 2018--2020 & 2021--2023 & 2024--2026 & Total & Share (\%) \\", r"\midrule"]
     for k, name in SECTION:
         if k in t.index:
@@ -34,7 +34,7 @@ def main():
     L += [r"\midrule", f"All & {(inc.band == 'a').sum()} & {(inc.band == 'b').sum()} & {(inc.band == 'c').sum()} & {len(inc)} & 100.0 \\\\", r"\bottomrule", r"\end{tabular}", r"\end{table}"]
     open("draft/unused/tab_map_body.tex", "w", encoding="utf-8").write("\n".join(L) + "\n")
     items = inc["F2 agenda items"].map(lambda v: {x.strip() for x in re.split(r"[;,]", v) if x.strip() and x.strip() != "none"})
-    L = [r"\begin{table}[t]", r"\small", r"\caption{Scorecard of the 2018 agenda}", r"\label{tab:agenda}",
+    L = [r"\begin{table}[tbp]", r"\small", r"\caption{Scorecard of the 2018 agenda}", r"\label{tab:agenda}",
          r"\begin{tabularx}{\linewidth}{@{}lYrrrrl@{}}", r"\toprule",
          r"Item & Agenda item & Papers & 2018--20 & 2021--23 & 2024--26 & Rating \\", r"\midrule"]
     for k in SHORT:
@@ -45,7 +45,7 @@ def main():
     L += [r"\bottomrule", r"\end{tabularx}", r"\end{table}"]
     open("draft/tab_agenda_body.tex", "w", encoding="utf-8").write("\n".join(L) + "\n")
     a = pd.read_csv("results/audit_tables.csv")
-    L = [r"\begin{table}[t]", r"\small", r"\caption{Evidence audit of 100 method papers, with 95\% Wilson intervals and counts by period}", r"\label{tab:audit}",
+    L = [r"\begin{table}[tbp]", r"\small", r"\caption{Evidence audit of 100 method papers, with 95\% Wilson intervals and counts by period}", r"\label{tab:audit}",
          r"\begin{tabularx}{\linewidth}{@{}p{0.17\linewidth}Yrrlrrr@{}}", r"\toprule",
          r"Field & Item & Papers & \% & 95\% interval & 2018--20 & 2021--23 & 2024--26 \\", r"\midrule"]
     prev = None
@@ -68,7 +68,7 @@ def diurnal_table():
     names = [("kansal_text", "ewma", "Kansal, text reading (EWMA)"), ("kansal", "ewma", "Kansal, listing reading (EWMA)"),
              ("reactive", "-", "Battery-reactive"), ("rlman", "-", "RLMan (stable reading)"), ("lqtracker", "-", "LQ-Tracker")]
     d = {s: pd.read_csv(f"results/kansal_{s}.csv") for s in ("BMS", "UNLV")}
-    L = [r"\begin{table}[t]", r"\small", r"\caption{Diurnal managers over 24 settings at the exploration sites (Golden / Las Vegas): throughput as a fraction of the free bound, and downtime}", r"\label{tab:diurnal}",
+    L = [r"\begin{table}[tbp]", r"\small", r"\caption{Diurnal managers over 24 settings at the exploration sites (Golden / Las Vegas): throughput as a fraction of the free bound, and downtime}", r"\label{tab:diurnal}",
          r"\begin{tabularx}{\linewidth}{@{}Yccc@{}}", r"\toprule", r"Manager & Median fraction & Worst fraction & Worst downtime \\", r"\midrule"]
     for m, p, label in names:
         cells = []
@@ -101,7 +101,7 @@ def confirm_table():
              "H12": "RLMan's ambiguous line changes downtime by at least 10 points", "H13": "FHC has the best worst day",
              "H14": "Kansal maximises usable energy, with a much lower worst day than FHC", "H15": "LT-ENO stays below 75\% of the bound and wastes at least 10\%",
              "H16": "FHC's published winter scaling does not raise its worst day"}
-    L = [r"\begin{table}[t]", r"\caption{Confirmation verdicts on six outdoor stations (registered), with the post-hoc analysis excluding the station with an instrument outage}",
+    L = [r"\begin{table}[tbp]", r"\caption{Confirmation verdicts on six outdoor stations (registered), with the post-hoc analysis excluding the station with an instrument outage}",
          r"\label{tab:confirm}", r"\begin{tabular}{p{0.06\linewidth}p{0.46\linewidth}p{0.14\linewidth}p{0.14\linewidth}p{0.12\linewidth}}", r"\toprule",
          r"Hypothesis & Statement & Registered verdict & Failing stations & Excluding Tucson \\", r"\midrule"]
     names = {"BMS": "Golden", "UNLV": "Las Vegas", "UOSMRL": "Eugene", "ULL": "Lafayette", "UAT": "Tucson", "NELHA": "Kailua-Kona"}
@@ -153,7 +153,7 @@ def final_table():
              "H12": ("RLMan's ambiguous line changes downtime by at least 10 points", "out"), "H13": ("FHC has the best worst day", "out"),
              "H14": ("Kansal maximises usable energy, with a much lower worst day than FHC", "out"), "H15": ("LT-ENO stays below 75\% of the bound and wastes at least 10\%", "out"),
              "H16": ("FHC's published winter scaling does not raise its worst day", "out")}
-    L = [r"\begin{table}[t]", r"\small", r"\caption{Confirmation verdicts (registered), with the post-hoc analysis excluding the station with an instrument outage}", r"\label{tab:confirm}",
+    L = [r"\begin{table}[tbp]", r"\small", r"\caption{Confirmation verdicts (registered), with the post-hoc analysis excluding the station with an instrument outage}", r"\label{tab:confirm}",
          r"\begin{tabularx}{\linewidth}{@{}lYp{0.1\linewidth}p{0.1\linewidth}p{0.17\linewidth}p{0.1\linewidth}@{}}", r"\toprule",
          r"H & Statement & Traces & Registered verdict & Failing traces & Excluding Tucson \\", r"\midrule"]
     tally = {"reg": 0, "sens": 0}
