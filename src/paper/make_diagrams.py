@@ -8,6 +8,7 @@ import collections
 import csv
 import json
 import os
+import re
 import subprocess
 
 import pymupdf
@@ -55,105 +56,196 @@ def counts():
                 audit=len(audit), coded=coded)
 
 
+PRE_PRISMA = r"""\documentclass[tikz,border=1pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{tgheros}
+\renewcommand{\familydefault}{\sfdefault}
+\usetikzlibrary{arrows.meta,calc}
+% Colours and line work of the official PRISMA 2020 flow-diagram template (Page et al., BMJ 2021;372:n71, CC BY 4.0).
+\definecolor{phdr}{HTML}{FFC000}\definecolor{phdrl}{HTML}{BF9000}
+\definecolor{pbar}{HTML}{9DC3E6}\definecolor{pbarl}{HTML}{41719C}
+\tikzset{
+  pbox/.style={draw=black, line width=0.5pt, fill=white, align=left, inner xsep=3.5pt, inner ysep=3pt, anchor=north west,
+               font=\fontsize{6.4}{7.6}\selectfont},
+  paud/.style={pbox, dash pattern=on 2pt off 1.2pt},
+  parr/.style={-{Triangle[length=3.6pt, width=3pt]}, line width=0.5pt, draw=black},
+  phead/.style={draw=phdrl, fill=phdr, rounded corners=2.5pt, line width=0.5pt, align=center, font=\fontsize{6.8}{8.2}\selectfont\bfseries},
+  pside/.style={draw=pbarl, fill=pbar, rounded corners=2.5pt, line width=0.5pt},
+}
+\makeatletter
+\newdimen\prow
+% \prowbelow{a,b,c}: set \prow to the lowest south anchor of the listed nodes.
+\newcommand\prowbelow[1]{\global\prow=\maxdimen\foreach \n in {#1}{\pgfextracty{\pgf@ya}{\pgfpointanchor{\n}{south}}%
+  \ifdim\pgf@ya<\prow\global\prow=\pgf@ya\fi}}
+\makeatother
+\newcommand\nn[1]{\mbox{(n\,=\,#1)}}
+\newcommand\sub[1]{\par\noindent\hangindent=1.3em\hspace*{0.6em}#1\par}
+\newcommand\subsub[1]{\par\noindent\hangindent=1.9em\hspace*{1.2em}#1\par}
+\begin{document}\hyphenpenalty=10000 \exhyphenpenalty=10000 \sloppy
+"""
+
+REASONS = {"E1": "Device or materials only", "E2": "Grid, building, or vehicle scale", "E3": "Harvesting only in passing",
+           "E4": "Duplicate or superseded", "E5": "Not a research contribution", "X-I1": "Off-topic",
+           "X-I2": "No qualifying contribution", "X-I3": "Not in English or not peer reviewed", "X-ANCHOR": "The 2018 review itself"}
+
+
+def prisma_counts():
+    """Every number in the PRISMA flow, from the screening data, with the balance checks the diagram relies on."""
+    dk, ek = "decision (include/exclude)", "exclusion code (E1-E5)"
+    raw = {f: [json.loads(x)["id"] for x in open(f"papers/search/{f}.jsonl", encoding="utf-8")] for f in
+           ("citing_anchor", "surveys", "topics", "eval_angle", "eval_angle2")}
+    corpus = list(csv.DictReader(open("papers/corpus.csv", encoding="utf-8")))
+    scr = list(csv.DictReader(open("papers/screen/screening_final.csv", encoding="utf-8")))
+    k = dict(q_raw=sum(len(v) for f, v in raw.items() if f != "citing_anchor"), cit_raw=len(raw["citing_anchor"]),
+             unique=len(corpus), auto_out=sum(1 for r in corpus if r["relevant"] != "1"), screened=len(scr))
+    k["dup"] = k["q_raw"] + k["cit_raw"] - k["unique"]
+    ta = [r for r in scr if r["full_text"] != "yes"]
+    ft = [r for r in scr if r["full_text"] == "yes"]
+    k["ta_ex"] = collections.Counter(r[ek].strip() for r in ta if r[dk].strip() == "exclude")
+    k["ft_ex"] = collections.Counter(r[ek].strip() for r in ft if r[dk].strip() == "exclude")
+    k["ta_in"] = sum(1 for r in ta if r[dk].strip() == "include")
+    k["ft_n"], k["ft_in"] = len(ft), sum(1 for r in ft if r[dk].strip() == "include")
+    k["inc12"] = k["ta_in"] + k["ft_in"]
+    assert k["unique"] - k["auto_out"] == k["screened"]
+    assert k["screened"] - sum(k["ta_ex"].values()) - k["ta_in"] == k["ft_n"]
+    assert k["ft_n"] - sum(k["ft_ex"].values()) == k["ft_in"]
+    # Streams 3 and 4: one row per stream draw; a work drawn by both streams has two rows.
+    s34 = list(csv.DictReader(open("papers/recall/stream34_records.csv", encoding="utf-8")))
+    sheet = list(csv.DictReader(open("papers/screen/screening_final_s3.csv", encoding="utf-8")))
+    ids12 = {r["id"] for r in corpus}
+    first = {}
+    for r in s34:
+        first.setdefault(r["id"], r)
+    k["s3_raw"] = sum(1 for r in s34 if r["stream"] == "S3")
+    k["s4_raw"] = sum(1 for r in s34 if r["stream"] == "S4")
+    k["s34_dup_within"] = len(s34) - len(first)
+    k["s34_dup_12"] = sum(1 for i in first if i in ids12)
+    k["s34_auto_out"] = sum(1 for i, r in first.items() if i not in ids12 and r["status"] == "failed automated screen")
+    k["s34_screened"] = len(sheet)
+    k["s34_ex"] = collections.Counter(r[ek].strip() for r in sheet if r[dk].strip() == "exclude")
+    k["s34_in"] = sum(1 for r in sheet if r[dk].strip() == "include")
+    assert len(first) - k["s34_dup_12"] - k["s34_auto_out"] == k["s34_screened"]
+    assert k["s34_screened"] - sum(k["s34_ex"].values()) == k["s34_in"]
+    audit = list(csv.DictReader(open("papers/audit/audit_final.csv", encoding="utf-8")))
+    k["audit"] = len(audit)
+    k["coded"] = sum(1 for r in audit if r.get("A1 harvest model", "").strip())
+    return k
+
+
 def prisma():
-    c = counts()
-    q_hits = sum(v for k, v in c["raw"].items() if k != "citing_anchor")
-    total_raw = q_hits + c["raw"]["citing_anchor"]
-    dup = total_raw - c["corpus"]
-    names = {"E1": "device or materials only", "E2": "grid, building, or vehicle scale", "E3": "harvesting only in passing",
-             "E4": "duplicate or superseded", "E5": "not a research contribution", "X-I1": "off-topic",
-             "X-I3": "not in English or not peer reviewed", "X-ANCHOR": "the 2018 review itself", "X-I2": "no qualifying contribution"}
-    exl = r"\\".join(f"{names.get(k, k)}: {v}" for k, v in sorted(c["exc"].items(), key=lambda kv: -kv[1]) if k)
-    s3 = c["s3"]
-    s3_new = c["s3sheet"]
-    s3_scr_earlier = sum(1 for r in s3 if r["status"].startswith("screened earlier"))
-    s3_fail = sum(1 for r in s3 if "failed automated" in r["status"])
-    done = sum(c["s3dec"][k] for k in ("include", "exclude"))
-    if done < s3_new:
-        s3_line = f"Awaiting screening\\\\(n = {fmt(s3_new - done)})"
-        inc_line = f"Studies included in the review\\\\(n = {fmt(c['inc'])}; streams 3 and 4 pending)"
-    else:
-        ex3 = r"\\".join(f"{names.get(k, k)}: {v}" for k, v in sorted(c["s3exc"].items(), key=lambda kv: -kv[1]) if k)
-        s3_line = f"Excluded (n = {fmt(c['s3dec']['exclude'])}):\\\\{ex3}"
-        inc_line = (f"Studies included in the review (n = {fmt(c['inc'] + c['s3dec']['include'])}: {fmt(c['inc'])} from streams 1 and 2, "
-                    f"{fmt(c['s3dec']['include'])} from streams 3 and 4)")
-    body = rf"""\begin{{tikzpicture}}[node distance=5mm and 6mm, box/.append style={{text width=46mm}}]
-\node[box, fill=tA] (db) {{Records from OpenAlex, 58 structured\\queries, 2018 onward (n = {fmt(q_hits)})}};
-\node[box, fill=tA, right=of db] (cit) {{Records from citation searching:\\works citing the 2018 review (n = {fmt(c['raw']['citing_anchor'])})}};
-\node[box, fill=tA, right=14mm of cit] (s3) {{Streams 3 and 4: boolean OpenAlex query ({fmt(11085)} records); 60 most-cited per year (n = 540) and a random sample (n = 150)}};
-\node[box, below=of $(db)!0.5!(cit)$, text width=60mm] (dedup) {{Records after deduplication (n = {fmt(c['corpus'])})}};
-\node[box, fill=tN, right=of dedup, text width=30mm] (dupx) {{Duplicates removed (n = {fmt(dup)})}};
-\node[box, below=of dedup, text width=60mm] (auto) {{Records passing the automated title and abstract\\screen (n = {fmt(c['rel'])})}};
-\node[box, fill=tN, left=of auto, text width=44mm, xshift=-2mm] (autox) {{Excluded by the automated screen (n = {fmt(c['corpus'] - c['rel'])})}};
-\node[box, below=of auto, text width=60mm] (scr) {{Records screened by the authors (n = {fmt(c['screened'])};\\{fmt(c['fulltext'])} in full text, {fmt(c['screened'] - c['fulltext'])} on title and abstract)}};
-\node[box, fill=tN, below=3mm of autox, text width=44mm, align=left] (scrx) {{Excluded (n = {fmt(sum(c['exc'].values()))}):\\{exl}}};
-\node[box, below=16mm of s3, text width=50mm] (s3d) {{New records screened by the authors after deduplication and the automated screen (n ={fmt(s3_new)}; {s3_scr_earlier} were screened earlier, {s3_fail} failed the automated screen)}};
-\node[box, fill=tN, below=of s3d, text width=50mm, align=left] (s3x) {{{s3_line}}};
-\node[box, fill=tC, below=12mm of scr, text width=60mm] (inc) {{{inc_line}}};
-\node[box, fill=tB, below=of inc, text width=60mm] (frame) {{Audit frame: method papers on prediction, power management, MAC, routing, cross-layer design, and learning-based control (n = 238)}};
-\node[box, fill=tB, below=of frame, text width=60mm] (aud) {{Stratified random audit sample (n = 100);\\coded (n = {c['coded']}), awaiting full text (n = {c['audit'] - c['coded']})}};
-\draw[arr] (db.south) |- ($(dedup.north)+(0,2mm)$) -- (dedup.north);
-\draw[arr] (cit.south) |- ($(dedup.north)+(0,2mm)$) -- (dedup.north);
-\draw[arr] (dedup) -- (dupx);
-\draw[arr] (dedup) -- (auto);
-\draw[arr] (auto) -- (autox);
-\draw[arr] (auto) -- (scr);
-\draw[arr] (scr.west) -- (scr.west -| scrx.east);
-\draw[arr] (scr) -- (inc);
-\draw[arr] (s3) -- (s3d);
-\draw[arr] (s3d) -- (s3x);
-\draw[arr] (s3d.west) -| ($(inc.east)+(10mm,0)$) -- (inc.east);\draw[arr] (inc) -- (frame);
-\draw[arr] (frame) -- (aud);
-\begin{{scope}}[on background layer]
-\foreach \y/\t/\a/\b in {{0/Identification/db/s3, 1/Screening/autox/scrx, 2/Included/inc/aud}} {{}}
-\end{{scope}}
-\node[hdr, rotate=90, anchor=south] at ($(autox.west |- db.center)+(-4mm,-4mm)$) {{Identification}};
-\node[hdr, rotate=90, anchor=south] at ($(autox.west |- scr.north)+(-4mm,6mm)$) {{Screening}};
-\node[hdr, rotate=90, anchor=south] at ($(autox.west |- frame.center)+(-4mm,0)$) {{Included}};
+    k = prisma_counts()
+
+    def reasons(cnt):
+        return "".join(rf"\sub{{{REASONS[c]} (n = {fmt(v)})}}" for c, v in sorted(cnt.items(), key=lambda kv: (-kv[1], kv[0])))
+
+    # Column left edges and widths (cm): stage bar, then main and side boxes of each identification column.
+    xa, xas, xb, xbs, wm, ws = 0.62, 3.22, 7.37, 9.97, 2.30, 3.85
+    gap = 0.42
+    body = rf"""\begin{{tikzpicture}}[x=1cm, y=1cm]
+% Column headers
+\node[phead, anchor=north west, text width={xas + ws - xa - 0.2:.2f}cm, minimum height=0.62cm] (h1) at ({xa:.2f},0)
+  {{Identification of studies via databases and citation searching (streams 1 and 2)}};
+\node[phead, anchor=north west, text width={xbs + ws - xb - 0.2:.2f}cm, minimum height=0.62cm] (h2) at ({xb:.2f},0)
+  {{Identification of studies via a database search added by protocol amendment (streams 3 and 4)}};
+% Identification
+\prowbelow{{h1,h2}}
+\node[pbox, text width={wm - 0.25:.2f}cm, minimum height=1.85cm] (a1) at ({xa:.2f},\prow-0.32cm)
+  {{Records identified from\textsuperscript{{*}}:\sub{{OpenAlex queries (n = {fmt(k['q_raw'])})}}\sub{{Citation searching (n = {fmt(k['cit_raw'])})}}}};
+\node[pbox, text width={ws - 0.25:.2f}cm, minimum height=1.85cm] (a1s) at ({xas:.2f},\prow-0.32cm)
+  {{Records removed before screening:\sub{{Duplicate records removed (n = {fmt(k['dup'])})}}\sub{{Records marked as ineligible by automation tools (n = {fmt(k['auto_out'])})\textsuperscript{{**}}}}}};
+\node[pbox, text width={wm - 0.25:.2f}cm, minimum height=1.85cm] (b1) at ({xb:.2f},\prow-0.32cm)
+  {{Records identified from\textsuperscript{{*}}:\sub{{OpenAlex boolean query:}}\subsub{{stream 3 (n = {fmt(k['s3_raw'])})}}\subsub{{stream 4 (n = {fmt(k['s4_raw'])})}}}};
+\node[pbox, text width={ws - 0.25:.2f}cm, minimum height=1.85cm] (b1s) at ({xbs:.2f},\prow-0.32cm)
+  {{Records removed before screening:\sub{{Duplicate records removed (n = {fmt(k['s34_dup_within'] + k['s34_dup_12'])}):}}\subsub{{drawn by both streams (n = {k['s34_dup_within']})}}\subsub{{already in streams 1 and 2 (n = {k['s34_dup_12']})}}\sub{{Records marked as ineligible by automation tools (n = {k['s34_auto_out']})\textsuperscript{{**}}}}}};
+% Screening
+\prowbelow{{a1,a1s,b1,b1s}}
+\node[pbox, text width={wm - 0.25:.2f}cm] (a2) at ({xa:.2f},\prow-{gap}cm) {{Records screened\\(n = {fmt(k['screened'])})}};
+\node[pbox, text width={ws - 0.25:.2f}cm] (a2s) at ({xas:.2f},\prow-{gap}cm)
+  {{Records excluded on title and abstract, no full text obtained (n = {sum(k['ta_ex'].values())}):{reasons(k['ta_ex'])}}};
+\node[pbox, text width={wm - 0.25:.2f}cm] (b2) at ({xb:.2f},\prow-{gap}cm) {{Records screened\\(n = {fmt(k['s34_screened'])})}};
+\node[pbox, text width={ws - 0.25:.2f}cm] (b2s) at ({xbs:.2f},\prow-{gap}cm)
+  {{Records excluded on title and abstract (n = {sum(k['s34_ex'].values())}):{reasons(k['s34_ex'])}}};
+\prowbelow{{a2,a2s}}
+\node[pbox, text width={wm - 0.25:.2f}cm] (a3) at ({xa:.2f},\prow-{gap}cm) {{Reports sought for retrieval\\(n = {fmt(k['screened'] - sum(k['ta_ex'].values()))})}};
+\node[pbox, text width={ws - 0.25:.2f}cm] (a3s) at ({xas:.2f},\prow-{gap}cm)
+  {{Reports not retrieved (n = {k['ta_in']}): eligibility decided on title and abstract, all included\textsuperscript{{\dag}}}};
+\prowbelow{{a3,a3s}}
+\node[pbox, text width={wm - 0.25:.2f}cm] (a4) at ({xa:.2f},\prow-{gap}cm) {{Reports assessed for eligibility (n = {k['ft_n']})}};
+\node[pbox, text width={ws - 0.25:.2f}cm] (a4s) at ({xas:.2f},\prow-{gap}cm)
+  {{Reports excluded (n = {sum(k['ft_ex'].values())}):{reasons(k['ft_ex'])}}};
+% Included
+\prowbelow{{a4,a4s,b2s}}
+\node[pbox, text width={wm - 0.25:.2f}cm] (a5) at ({xa:.2f},\prow-{gap + 0.05}cm)
+  {{Studies included (n = {k['inc12']}):\sub{{on full text ({k['ft_in']})}}\sub{{on title and abstract ({k['ta_in']})}}}};
+\node[pbox, text width={wm - 0.25:.2f}cm] (b5) at ({xb:.2f},\prow-{gap + 0.05}cm)
+  {{Studies included (n = {k['s34_in']}):\sub{{on title and abstract ({k['s34_in']})}}}};
+\prowbelow{{a5,b5}}
+\node[pbox, text width={wm - 0.25:.2f}cm, line width=0.9pt] (tot) at ({xa:.2f},\prow-{gap}cm)
+  {{Studies included in review (n = {fmt(k['inc12'] + k['s34_in'])})\\Reports of included studies (n = {fmt(k['inc12'] + k['s34_in'])})}};
+\prowbelow{{tot}}
+\node[paud, text width={xas + ws - xa - 0.25:.2f}cm] (frm) at ({xa:.2f},\prow-{gap}cm)
+  {{Evidence audit frame: included method papers of streams 1 and 2 on prediction, power management, MAC, routing, cross-layer design, and learning-based control (n = 238)}};
+\node[paud, text width={xbs + ws - xb - 0.25:.2f}cm, minimum height=0cm] (aud) at ({xb:.2f},\prow-{gap}cm)
+  {{Stratified random audit sample (n = {k['audit']}), all coded from the full text (n = {k['coded']})}};
+% Stage bars
+\foreach \t/\top/\bot in {{Identification/a1/a1, Screening/a2/a4s, Included/a5/frm}} {{
+  \path let \p1 = (\top.north), \p2 = (\bot.south) in
+    node[pside, anchor=north west, minimum width=0.42cm, minimum height=\y1-\y2] (bar\t) at (0,\y1) {{}};
+  \node[rotate=90, font=\fontsize{{6.8}}{{8.2}}\selectfont\bfseries] at (bar\t.center) {{\t}};
+}}
+% Arrows
+\foreach \m/\s in {{a1/a1s, b1/b1s, a2/a2s, b2/b2s, a3/a3s, a4/a4s}} {{\draw[parr] (\m.east) -- (\m.east -| \s.west);}}
+\foreach \u/\v in {{a1/a2, a2/a3, a3/a4, a4/a5, a5/tot, b1/b2, b2/b5}} {{\draw[parr] (\u.south) -- (\v.north);}}
+\draw[parr] (b5.south) |- (tot.east);
+\draw[parr] (tot.south) -- (tot.south |- frm.north);
+\draw[parr] (frm.east |- aud.west) -- (aud.west);
 \end{{tikzpicture}}
 """
-    return body
-
+    return re.sub(r"\(n = ([0-9,]+)\)", lambda m: r"\nn{" + m.group(1) + "}", body)
 
 def design():
-    return r"""\begin{tikzpicture}[node distance=4mm and 5mm, box/.append style={text width=30mm, minimum height=13mm}]
-% Part I
-\node[hdr, text=cA] (p1) {Part I: systematic follow-up review};
-\node[box, fill=tA, below=3mm of p1.south west, anchor=north west] (id) {Identification\\four OpenAlex streams:\\citations, 58 queries,\\influence, random};
-\node[box, fill=tA, right=of id] (sc) {Screening\\dual, blind 15\%\\sample, recorded\\adjudication};
-\node[box, fill=tA, right=of sc] (cd) {Coding\\section, agenda\\item, contribution};
-\node[box, fill=tA, below=of id] (q1) {RQ1\\systematic map\\(1,027 papers)};
-\node[box, fill=tA, right=of q1] (q2) {RQ2\\scorecard of the\\2018 agenda};
-\node[box, fill=tA, right=of q2] (q3) {RQ3\\evidence audit\\(100 sampled\\papers, 10 fields)};
-\draw[arr] (id) -- (sc); \draw[arr] (sc) -- (cd);
-\draw[arr] (cd.south) -- ++(0,-2mm) -| (q1.north);
-\draw[arr] (cd.south) -- ++(0,-2mm) -| (q2.north);
-\draw[arr] (cd) -- (q3);
-% Part II
-\node[hdr, text=cC, anchor=west] (p2) at ($(cd.east |- p1)+(14mm,0)$) {Part II: independent re-evaluation};
-\node[box, fill=tC, below=3mm of p2.south west, anchor=north west] (im) {Implementation\\8 predictors, 6 managers\\from their papers;\\every reading};
-\node[box, fill=tC, right=of im] (ex) {Exploration\\Golden, Las Vegas\\2015--2020};
-\node[box, fill=tG, right=of ex] (fr) {Freeze\\H1--H16 and code\\checksums};
-\node[box, fill=tC, below=of im] (bd) {Clairvoyant LP\\bound per\\configuration};
-\node[box, fill=tC, right=of bd] (cf) {Confirmation\\16 sealed traces,\\each run once};
-\node[box, fill=tG, right=of cf] (vd) {Verdicts\\registered, then\\labelled post hoc};
-\draw[arr] (im) -- (ex); \draw[arr] (ex) -- (fr);
-\draw[arr] (fr.south) -- ++(0,-2mm) -| (cf.north);
-\draw[arr] (bd) -- (cf); \draw[arr] (cf) -- (vd);
-\draw[arr] (im) -- (bd);
-% synthesis
-\node[box, fill=tB, below=9mm of q2, text width=70mm, minimum height=9mm] (syn) {Synthesis: implications, reporting checklist, agenda for the next decade};
-\coordinate (mid) at ($(q3.east)!0.5!(bd.west)$);
-\draw[arr] (q2.south) -- (syn.north -| q2.south);
-\draw[arr] (q3.south) |- (syn.east);
-\draw[arr] (vd.south) |- ([yshift=-2mm]syn.east);
-\draw[arr, dashed] (q3.east) -- node[lab, above, text width=16mm] {audit fields\\define the\\setting} (bd.west);
-\begin{scope}[on background layer]
-\node[fit=(p1)(id)(cd)(q1)(q3), draw=cA!50, rounded corners=3pt, inner sep=3pt] {};
-\node[fit=(p2)(im)(fr)(bd)(vd), draw=cC!60, rounded corners=3pt, inner sep=3pt] {};
-\end{scope}
-\end{tikzpicture}
-"""
+    """Study design, drawn at the text width of the article so that its type prints at true size."""
+    lane, gapx, wbox, hbox, pitch = 6.55, 0.80, 6.55, 1.02, 1.32
+    xb = lane + gapx
+    wrq = (wbox - 2 * 0.22) / 3
+
+    def y(r):
+        return -0.36 - r * pitch
+
+    rows_a = [("Identification", "Four OpenAlex streams: citation search, 58 structured queries, most-cited works, and a random sample"),
+              ("Screening", "All records by one author; a blind 15\\% sample by the other; a reason recorded for every decision"),
+              ("Coding", "Section of the 2018 taxonomy, agenda items addressed, and contribution type")]
+    rows_b = [("Implementation", "Eight predictors and six power managers from their original papers; every reading of an ambiguity"),
+              ("Exploration", "Two outdoor stations, 2015--2020; hypotheses derived"),
+              ("Freeze", "Hypotheses H1--H16 and checksums of the confirmation code fixed"),
+              ("Confirmation", "16 sealed outdoor, indoor, and thermal traces, each run once, scored against a clairvoyant bound"),
+              ("Verdicts", "Registered verdicts; analyses after the freeze labelled post hoc")]
+    out = [r"""\begin{tikzpicture}[x=1cm, y=1cm,
+  sbox/.style={draw=black, line width=0.5pt, fill=white, align=left, inner xsep=4pt, inner ysep=3pt, anchor=north west,
+               font=\fontsize{7.2}{8.6}\selectfont, minimum height=%.2fcm},
+  ttl/.style={font=\fontsize{8}{9.6}\selectfont\bfseries, anchor=south west, inner sep=0pt}]""" % hbox]
+    out.append(rf"\node[ttl] at (0,0) {{Part I: systematic follow-up review}};")
+    out.append(rf"\node[ttl] at ({xb:.2f},0) {{Part II: independent re-evaluation}};")
+    out.append(rf"\draw[line width=0.8pt] (0,-0.12) -- ({lane:.2f},-0.12); \draw[line width=0.8pt] ({xb:.2f},-0.12) -- ({xb + lane:.2f},-0.12);")
+    for i, (t, d) in enumerate(rows_a):
+        out.append(rf"\node[sbox, text width={wbox - 0.28:.2f}cm] (a{i}) at (0,{y(i):.2f}) {{\textbf{{{t}}}\\{d}}};")
+    rq = [("RQ1", "Systematic map of 1,027 papers"), ("RQ2", "Scorecard of the 2018 agenda"), ("RQ3", "Evidence audit of 100 sampled papers")]
+    for j, (t, d) in enumerate(rq):
+        out.append(rf"\node[sbox, text width={wrq - 0.28:.2f}cm] (q{j}) at ({j * (wrq + 0.22):.2f},{y(3):.2f}) {{\textbf{{{t}}}\\{d}}};")
+    for i, (t, d) in enumerate(rows_b):
+        out.append(rf"\node[sbox, text width={wbox - 0.28:.2f}cm] (b{i}) at ({xb:.2f},{y(i):.2f}) {{\textbf{{{t}}}\\{d}}};")
+    ys = y(5) - 0.05
+    out.append(rf"\node[sbox, text width={xb + lane - 0.28:.2f}cm, minimum height=0.62cm, align=center] (syn) at (0,{ys:.2f})"
+               r" {\textbf{Synthesis}: implications, reporting checklist, and an agenda for the next decade};")
+    out.append(r"\foreach \u/\v in {a0/a1, a1/a2, b0/b1, b1/b2, b2/b3, b3/b4} {\draw[parr] (\u.south) -- (\v.north);}")
+    out.append(r"\coordinate (split) at ($(a2.south)+(0,-0.15)$);")
+    out.append(r"\draw[line width=0.5pt] (a2.south) -- (split);")
+    out.append(r"\foreach \q in {q0, q1, q2} {\draw[parr] (split) -| (\q.north);}")
+    out.append(r"\foreach \q in {q0, q1, q2} {\draw[parr] (\q.south) -- (\q.south |- syn.north);}")
+    out.append(r"\draw[parr] (b4.south) -- (b4.south |- syn.north);")
+    out.append(r"\draw[parr, dash pattern=on 2.4pt off 1.6pt] (q2.east |- b3.west) -- (b3.west);")
+    out.append(r"\end{tikzpicture}")
+    return "\n".join(out) + "\n"
 
 
 def node_model():
@@ -212,14 +304,14 @@ def timeline():
 def build(name, body):
     path = f"{FIG}/{name}.tex"
     with open(path, "w", encoding="utf-8") as fh:
-        fh.write(PRE + body + r"\end{document}" + "\n")
+        fh.write((PRE_PRISMA if name in ("diag_prisma", "diag_design") else PRE) + body + r"\end{document}" + "\n")
     r = subprocess.run(["pdflatex", "-interaction=nonstopmode", "-halt-on-error", f"{name}.tex"], cwd=FIG,
                        capture_output=True, text=True, encoding="utf-8", errors="replace")
     if r.returncode:
         print(r.stdout[-2500:])
         raise SystemExit(f"{name}: pdflatex failed")
     doc = pymupdf.open(f"{FIG}/{name}.pdf")
-    doc[0].get_pixmap(dpi=300).save(f"{FIG}/{name}.png")
+    doc[0].get_pixmap(dpi=600 if name in ("diag_prisma", "diag_design") else 300).save(f"{FIG}/{name}.png")
     for ext in ("aux", "log"):
         if os.path.exists(f"{FIG}/{name}.{ext}"):
             os.remove(f"{FIG}/{name}.{ext}")
